@@ -4376,6 +4376,3537 @@
         "라벨을 앞면에 붙이고 먼지 커버를 씌워 보관합니다.",
         "벽면이나 선반(스트럿)에 걸어 사용할 수도 있습니다."
       ]
+    },
+    {
+      "id": "laser-distance-meter-120m",
+      "category": "measure",
+      "name": "FEIDSIDE 120m 디지털 레이저 거리 측정기",
+      "subtitle": "120m 장거리 · ±3mm 고정밀 · 면적·체적·피타고라스 · 백라이트 LCD",
+      "badge": "인기",
+      "price": 23900,
+      "originalPrice": 29900,
+      "costPrice": 15294,
+      "rating": 4.8,
+      "reviewCount": 413,
+      "soldCount": "1.27만",
+      "summary": "120m(393ft)까지 재는 핸드헬드 레이저 거리 측정기입니다. 레이저를 쏘아 거리·면적·체적·피타고라스(간접 높이)를 버튼 몇 번으로 계산하고, 인치/피트/피트+인치/m 단위로 바로 전환됩니다. 한 손에 잡히는 포켓 사이즈에 백라이트 LCD가 있어 실내는 물론 야외 측정·집 꾸미기·건설 견적에도 쓰기 좋습니다.",
+      "highlights": [
+        "120m(393ft) 장거리 레이저 측정, 오차 ±3mm급 고정밀",
+        "거리·면적·체적·피타고라스 간접 측정 등 다중 측정 모드",
+        "인치 / 피트 / 피트+인치 / m 4단위 즉시 전환",
+        "백라이트 LCD로 어두운 현장에서도 숫자가 선명",
+        "포켓 사이즈 경량 바디 — 가방에 넣고 다니기 편함",
+        "실사용 포인트: “늘 줄자를 가방에 들고 다니는데 무거워서 가벼운 거 찾다가 발견했어요. 가격도 더 저렴한데 아주 좋은 상품입니다.”",
+        "실사용 포인트: “포켓 사이즈라 휴대하기 좋고 기능도 다양해서 유용하게 사용하겠네요.”"
+      ],
+      "info": [
+        {
+          "label": "측정 거리",
+          "value": "120m / 393ft"
+        },
+        {
+          "label": "정확도",
+          "value": "±(2mm+5×10⁻⁵D)"
+        },
+        {
+          "label": "측정 모드",
+          "value": "거리 · 연속 · 면적 · 체적 · 피타고라스(2점/3점)"
+        },
+        {
+          "label": "단위",
+          "value": "m / ft / in / ft+in"
+        },
+        {
+          "label": "전원",
+          "value": "AAA 건전지 2개 (미포함)"
+        },
+        {
+          "label": "레이저",
+          "value": "Class 2, ≥0.4mW 및 <1mW"
+        },
+        {
+          "label": "인증",
+          "value": "CE-RoHS, CE-EMC(Electric)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "모델",
+      "options": [
+        "120m / 393ft"
+      ],
+      "images": [
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-01.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-02.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-03.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-04.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-05.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-06.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-07.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-08.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-09.jpg"
+      ],
+      "detailImages": [
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-02.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-03.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-04.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-05.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-06.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-07.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-08.jpg",
+        "assets/products/laser-distance-meter-120m/laser-distance-meter-120m-09.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "뒤쪽 배터리 덮개를 열고 AAA 건전지 2개를 +/− 방향에 맞춰 넣습니다.",
+        "전원 버튼을 눌러 켜고, 단위(M/FT/IN) 버튼으로 원하는 표시 단위를 고릅니다.",
+        "기준면(앞면·뒷면·삼각대)을 고른 뒤 레이저를 벽에 겨냥하고 측정 버튼을 한 번 누릅니다.",
+        "모드 버튼으로 면적·체적·피타고라스 모드를 선택해 두 번째·세 번째 측정을 이어서 누르면 결과가 계산됩니다."
+      ],
+      "temuId": "601105241544786",
+      "temuUrl": "https://www.temu.com/kr/g-601105241544786.html",
+      "sourceTitle": "FEIDSIDE 120M/393FT 디지털 레이저 거리 측정기, 고정밀 레이저 측정 도구, 면적/체적/간접 측정, 인치/피트/피트+인치/m"
+    },
+    {
+      "id": "stud-finder-5in1",
+      "category": "measure",
+      "name": "5-in-1 스터드 파인더 벽 스캐너 (LCD 디스플레이)",
+      "subtitle": "목재·금속·AC 전선 감지 · 최대 60mm 깊이 · 백라이트 LCD · 배터리 포함",
+      "badge": "베스트",
+      "price": 27900,
+      "originalPrice": 34900,
+      "costPrice": 16723,
+      "rating": 4.7,
+      "reviewCount": 554,
+      "soldCount": "4.08만",
+      "summary": "벽 속에 숨은 목재 스터드·금속 파이프·AC 활선을 감지해 위치와 가장자리를 LCD로 알려주는 5-in-1 벽 스캐너입니다. 스터드 중심/가장자리, 금속, AC 전선 모드를 버튼으로 전환하고 소리·표시등·화면으로 결과를 보여 줍니다. 못질·선반 설치·벽걸이 TV·배관 작업 전에 벽을 뚫기 전 꼭 확인해야 할 위치를 잡아 줍니다. 배터리가 포함되어 바로 사용할 수 있습니다.",
+      "highlights": [
+        "목재(스터드)·금속·AC 전선을 한 대로 감지하는 5-in-1 스캐너",
+        "백라이트 HD LCD에 중심·가장자리·방향 표시등으로 위치를 직관적으로",
+        "최대 60mm 깊이 감지, 소리(버저) 알림 겸용",
+        "배터리 포함 구성 — 받자마자 사용 가능",
+        "선반·벽걸이 TV·액자·화장실 타월바 등 못질 전 필수 점검",
+        "실사용 포인트: “전기가 흐르는 선은 잘 잡네요. 나무나 스틸은 범위가 조금 넓은 듯.”",
+        "실사용 포인트: “사용하기 쉽고 작업을 쉽게 만들어 줍니다. 어두운 곳에서도 잘 보이는 제품입니다.”"
+      ],
+      "info": [
+        {
+          "label": "감지 대상",
+          "value": "목재 스터드 · 금속 · AC 활선"
+        },
+        {
+          "label": "감지 깊이",
+          "value": "최대 60mm (목재 기준)"
+        },
+        {
+          "label": "표시",
+          "value": "백라이트 LCD + LED 표시등 + 버저 알림"
+        },
+        {
+          "label": "모드",
+          "value": "스터드 중심/가장자리 · 금속 · AC 전선 (5-in-1)"
+        },
+        {
+          "label": "전원",
+          "value": "9V 건전지 (포함)"
+        },
+        {
+          "label": "인증",
+          "value": "CE-EMC(Electric), CE-RoHS"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "본체 + 배터리 포함"
+      ],
+      "images": [
+        "assets/products/stud-finder-5in1/stud-finder-5in1-01.jpg",
+        "assets/products/stud-finder-5in1/stud-finder-5in1-02.jpg",
+        "assets/products/stud-finder-5in1/stud-finder-5in1-03.jpg",
+        "assets/products/stud-finder-5in1/stud-finder-5in1-04.jpg",
+        "assets/products/stud-finder-5in1/stud-finder-5in1-05.jpg",
+        "assets/products/stud-finder-5in1/stud-finder-5in1-06.jpg",
+        "assets/products/stud-finder-5in1/stud-finder-5in1-07.jpg",
+        "assets/products/stud-finder-5in1/stud-finder-5in1-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/stud-finder-5in1/stud-finder-5in1-02.jpg",
+        "assets/products/stud-finder-5in1/stud-finder-5in1-03.jpg",
+        "assets/products/stud-finder-5in1/stud-finder-5in1-04.jpg",
+        "assets/products/stud-finder-5in1/stud-finder-5in1-05.jpg",
+        "assets/products/stud-finder-5in1/stud-finder-5in1-06.jpg",
+        "assets/products/stud-finder-5in1/stud-finder-5in1-07.jpg",
+        "assets/products/stud-finder-5in1/stud-finder-5in1-08.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "뒷면에 9V 배터리를 끼우고 전원 버튼을 눌러 켭니다.",
+        "MODE 버튼으로 목재 스터드 → 금속 → AC 전선 모드 중 원하는 감지 모드를 고릅니다.",
+        "벽면에 본체를 평평하게 밀착한 채 천천히 옆으로 움직입니다.",
+        "신호음·화면 표시가 가장 강한 지점에서 CENTER 표시가 나오면 그 자리를 연필로 표시합니다."
+      ],
+      "temuId": "601099587614931",
+      "temuUrl": "https://www.temu.com/kr/g-601099587614931.html",
+      "sourceTitle": "배터리 포함 스터드 파인더 벽 스캐너 - 5 in 1 스터드 감지기 (지능형 마이크로프로세서 칩 및 HD LCD 디스플레이 포함)"
+    },
+    {
+      "id": "moisture-meter-habotest",
+      "category": "measure",
+      "name": "HABOTEST 디지털 목재 수분 측정기 HT73",
+      "subtitle": "5가지 재질 그룹 · 3색 백라이트 LCD · ±2% 정밀도 · 여분 프로브 포함",
+      "badge": "",
+      "price": 18900,
+      "originalPrice": 23900,
+      "costPrice": 11256,
+      "rating": 4.8,
+      "reviewCount": 61,
+      "soldCount": "2,702",
+      "summary": "핀을 목재·벽체에 대어 함수율(%)을 3색 백라이트 LCD로 보여 주는 디지털 수분 측정기입니다. 목재(2그룹)·시멘트/콘크리트·석고·벽돌 등 5가지 재질 그룹별 보정값을 내장해 장작, 바닥재, 석고보드, 벽면 결로 부위를 한눈에 확인할 수 있습니다. 녹색은 건조, 주황은 습기 시작, 빨강은 보수 필요 구간을 직관적으로 표시하고 여분 프로브와 렌치가 함께 들어 있습니다.",
+      "highlights": [
+        "목재·시멘트·석고·벽돌 등 5가지 재질 그룹 보정 내장",
+        "녹색(건조)→주황(주의)→빨강(보수) 3색 백라이트 LCD",
+        "핀 타입 프로브 교체 가능, ±2% 정밀도",
+        "여분 프로브·프로브 교체 렌치 포함",
+        "장작·원목·바닥재·석고보드·지하실 습기 점검에 적합",
+        "실사용 포인트: “크기가 작고 쓰기 쉬워요. 벽을 뜯어낼 필요 없이 습기가 많은 부분을 바로 찾았어요. 예비 프로브까지 들어 있어 가성비가 좋아요.”"
+      ],
+      "info": [
+        {
+          "label": "측정 범위",
+          "value": "0.0 ~ 99.9% RH (재질별 8~57% 등)"
+        },
+        {
+          "label": "정밀도",
+          "value": "±2.0%"
+        },
+        {
+          "label": "재질 그룹",
+          "value": "연목/경목 · 시멘트/콘크리트 · 석고 · 벽돌 (5그룹)"
+        },
+        {
+          "label": "디스플레이",
+          "value": "3색 백라이트 LCD, MAX 홀드"
+        },
+        {
+          "label": "전원",
+          "value": "AAA 건전지 2개 (미포함)"
+        },
+        {
+          "label": "구성",
+          "value": "본체 + 여분 프로브 + 교체 렌치"
+        },
+        {
+          "label": "인증",
+          "value": "CE-RoHS, CE-EMC(Electric)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "HT73 본체 + 여분 프로브"
+      ],
+      "images": [
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-01.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-02.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-03.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-04.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-05.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-06.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-07.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-08.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-09.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-02.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-03.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-04.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-05.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-06.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-07.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-08.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-09.jpg",
+        "assets/products/moisture-meter-habotest/moisture-meter-habotest-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "뒤쪽 덮개를 열고 AAA 건전지 2개를 넣은 뒤 전원 버튼을 켭니다.",
+        "재질 선택 버튼으로 측정할 재질 그룹(연목·경목·시멘트·석고·벽돌)을 고릅니다.",
+        "프로브 끝을 측정 부위에 수직으로 눌러 꽂고, 화면의 함수율(%)과 색상 구간을 읽습니다.",
+        "측정 후 프로브를 닦아 두고, 프로브가 닳으면 렌치로 풀어 여분 프로브로 교체합니다."
+      ],
+      "temuId": "601105757285390",
+      "temuUrl": "https://www.temu.com/kr/g-601105757285390.html",
+      "sourceTitle": "디지털 목재 습도 측정기, 핀 타입 & 고정밀, 3색 LCD 백라이트 디스플레이, MAX 측정 기능 포함"
+    },
+    {
+      "id": "sound-meter-uni-t-ut353",
+      "category": "measure",
+      "name": "UNI-T UT353 미니 디지털 소음계",
+      "subtitle": "30~130dB · A/C 가중 · FAST/SLOW 모드 · MAX/MIN 홀드 · 150mm 포켓 사이즈",
+      "badge": "브랜드",
+      "price": 33900,
+      "originalPrice": 42900,
+      "costPrice": 20650,
+      "rating": 4.9,
+      "reviewCount": 32,
+      "soldCount": "709",
+      "summary": "UNI-T의 미니 디지털 소음계 UT353입니다. 30~130dB 범위를 0.1dB 단위로 측정하고, FAST/SLOW 응답 모드와 A/C 가중, MAX/MIN 홀드, 백라이트를 지원합니다. 150mm 손바닥 크기로 소음 측정·층간 소음 확인·기기 소음 점검·사무실/공장 환경 점검에 간편하게 사용할 수 있습니다.",
+      "highlights": [
+        "UNI-T 정품 — 30~130dB, 0.1dB 표시",
+        "A/C 가중 및 FAST(125ms)·SLOW(1000ms) 2단 응답",
+        "최대·최소값(MAX/MIN) 홀드, 백라이트 LCD",
+        "150×52×27mm 미니 사이즈, 4×AAA 배터리(별매)",
+        "자동 전원 차단 기능",
+        "실사용 포인트: “정확하고 다양한 용도로 사용할 수 있어요. 강력 추천합니다!”"
+      ],
+      "info": [
+        {
+          "label": "측정 범위",
+          "value": "30 ~ 130dB"
+        },
+        {
+          "label": "분해능",
+          "value": "0.1dB, 정확도 ±1.5dB"
+        },
+        {
+          "label": "가중치",
+          "value": "A 가중 / C 가중 전환"
+        },
+        {
+          "label": "응답",
+          "value": "FAST / SLOW"
+        },
+        {
+          "label": "기능",
+          "value": "MAX/MIN 홀드, 백라이트, 자동 전원 차단"
+        },
+        {
+          "label": "크기",
+          "value": "150 × 52 × 27mm"
+        },
+        {
+          "label": "전원",
+          "value": "AAA 건전지 4개 (미포함)"
+        },
+        {
+          "label": "인증",
+          "value": "CE-EMC(Electric), CE-RoHS"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "모델",
+      "options": [
+        "UT353"
+      ],
+      "images": [
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-01.jpg",
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-02.jpg",
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-03.jpg",
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-04.jpg",
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-05.jpg",
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-06.jpg",
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-07.jpg",
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-02.jpg",
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-03.jpg",
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-04.jpg",
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-05.jpg",
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-06.jpg",
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-07.jpg",
+        "assets/products/sound-meter-uni-t-ut353/sound-meter-uni-t-ut353-08.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "뒤쪽 덮개를 열고 AAA 건전지 4개를 넣은 뒤 전원 버튼을 켭니다.",
+        "FAST/SLOW 버튼으로 응답 속도를 고르고, A/C 가중을 원하는 모드로 맞춥니다.",
+        "마이크(상단 폼 캡)가 소리 방향을 향하도록 들고 측정 지점에서 1~2초 기다립니다.",
+        "MAX/MIN 버튼으로 최대·최소값을 고정해 확인하고, HOLD로 화면 값을 멈춰 둘 수 있습니다."
+      ],
+      "temuId": "601099525816614",
+      "temuUrl": "https://www.temu.com/kr/g-601099525816614.html",
+      "sourceTitle": "UNI-T UT353 소음 측정기 DB 미터 30 ~ 130dB 미니 오디오 사운드 레벨 미터 데시벨 모니터"
+    },
+    {
+      "id": "anemometer-habotest",
+      "category": "measure",
+      "name": "HABOTEST 디지털 풍속계 (풍속·온도·습도·풍량)",
+      "subtitle": "0.7~30m/s · MAX/MIN · 3색 LCD 백라이트 · CFM/CMM 풍량 · 9단위 전환",
+      "badge": "인기",
+      "price": 24900,
+      "originalPrice": 31900,
+      "costPrice": 14614,
+      "rating": 4.8,
+      "reviewCount": 154,
+      "soldCount": "3,701",
+      "summary": "풍속·기온·상대습도·풍량을 한 대로 재는 산업용 디지털 풍속계입니다. 0.7~30m/s를 비롯해 km/h, ft/s, knots, mph, CFM/CMM/CMS 등 9가지 단위로 전환되며 MAX/MIN 홀드와 3색 백라이트 화면으로 실외·실내 공기 흐름을 점검할 수 있습니다. 에어컨·환풍기 바람 세기, 캠핑·레저, 공조 설비 점검에 쓰기 좋습니다.",
+      "highlights": [
+        "풍속(0.7~30m/s) + 기온 + 상대습도 + 풍량(CFM/CMM/CMS) 측정",
+        "m/s·km/h·ft/s·ft/m·노트·mph 등 9단위 전환",
+        "MAX/MIN 홀드, 3색 LCD 백라이트 디스플레이",
+        "배터리(AAA) 별매, 저전압 알림",
+        "에어컨·환풍기·드라이어 바람 점검, 캠핑·레저 활용",
+        "실사용 포인트: “화면과 수치가 선명하게 잘 보이고 배경 조명도 좋아서 읽기 편해요. 저속에서도 감도가 괜찮습니다.”"
+      ],
+      "info": [
+        {
+          "label": "풍속 범위",
+          "value": "0.7 ~ 30 m/s (±5%)"
+        },
+        {
+          "label": "기타 측정",
+          "value": "온도 · 상대습도 · 풍량(CFM/CMM/CMS)"
+        },
+        {
+          "label": "단위",
+          "value": "m/s, km/h, ft/s, ft/m, knots, mph, CFM, CMM, CMS"
+        },
+        {
+          "label": "기능",
+          "value": "MAX/MIN 홀드, 백라이트, 자동 전원 차단"
+        },
+        {
+          "label": "전원",
+          "value": "AAA 건전지 3개 (미포함)"
+        },
+        {
+          "label": "작동 전압",
+          "value": "≤36V"
+        },
+        {
+          "label": "인증",
+          "value": "CE-RoHS, CE-EMC(Electric)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "모델",
+      "options": [
+        "풍속계 본체"
+      ],
+      "images": [
+        "assets/products/anemometer-habotest/anemometer-habotest-01.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-02.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-03.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-04.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-05.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-06.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-07.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-08.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-09.jpg"
+      ],
+      "detailImages": [
+        "assets/products/anemometer-habotest/anemometer-habotest-02.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-03.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-04.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-05.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-06.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-07.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-08.jpg",
+        "assets/products/anemometer-habotest/anemometer-habotest-09.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "뒤쪽 배터리 덮개를 열고 AAA 건전지 3개를 넣은 뒤 전원 버튼을 켭니다.",
+        "단위 버튼을 여러 번 눌러 원하는 풍속·풍량 단위를 고릅니다.",
+        "팬(임펠러) 부분을 측정 기류에 수직으로 향하게 하고 일정 시간(=) 유지해 값을 읽습니다.",
+        "MAX/MIN 버튼으로 최대·최소값을 확인하고, 사용 후 전원을 꺼서 배터리를 아낍니다."
+      ],
+      "temuId": "601105769890981",
+      "temuUrl": "https://www.temu.com/kr/g-601105769890981.html",
+      "sourceTitle": "산업용 디지털 풍속계, 전문가용 풍속, 기온, 상대습도, 공기 유량 측정, M/s Km/s Ft/s Ft/m 노트 Mil/h CFM CMM CMS 게이지, MAX/MIN 기능, 3색 LCD 백라이트"
+    },
+    {
+      "id": "micrometer-0-25mm",
+      "category": "measure",
+      "name": "0-25mm 외측 마이크로미터 (0.01mm)",
+      "subtitle": "탄소강 바디 · 래칫 스톱 · 0.01mm 정밀 눈금 · 보관 케이스",
+      "badge": "가성비",
+      "price": 12900,
+      "originalPrice": 16900,
+      "costPrice": 7258,
+      "rating": 4.8,
+      "reviewCount": 220,
+      "soldCount": "3,862",
+      "summary": "0~25mm 범위를 0.01mm 눈금으로 재는 외측 마이크로미터입니다. 탄소강 바디에 래칫 스톱과 잠금 레버가 있어 일정한 힘으로 정확하게 조이고, 베벨(드럼) 눈금으로 축 지름·판 두께를 읽습니다. 작은 부품·시계 수리·기계 가공·학습용 측정에 쓰기 좋고 플라스틱 보관 케이스가 포함됩니다.",
+      "highlights": [
+        "0~25mm 측정, 0.01mm 분해능 정밀 눈금",
+        "탄소강 바디 + 래칫 스톱 + 잠금 레버",
+        "비틀림·마모 방지 스핀들, 부드러운 나사 조작감",
+        "플라스틱 보관 케이스 포함",
+        "정확도 영점 확인 후 시계부품·기계 부품 두께 측정에 적합",
+        "실사용 포인트: “측정값이 정확히 0에 맞춰지고 움직임이 아주 부드러워요. 케이스에 담겨 와서 좋습니다.”"
+      ],
+      "info": [
+        {
+          "label": "측정 범위",
+          "value": "0 ~ 25mm"
+        },
+        {
+          "label": "분해능",
+          "value": "0.01mm"
+        },
+        {
+          "label": "정밀도",
+          "value": "±0.004mm"
+        },
+        {
+          "label": "재질",
+          "value": "탄소강, 크롬 도금 프레임"
+        },
+        {
+          "label": "구성",
+          "value": "마이크로미터 + 보관 케이스"
+        },
+        {
+          "label": "상품 ID",
+          "value": "VJ10042388"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "범위",
+      "options": [
+        "0-25mm (1세트)"
+      ],
+      "images": [
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-01.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-02.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-03.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-04.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-05.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-06.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-07.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-08.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-09.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-02.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-03.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-04.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-05.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-06.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-07.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-08.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-09.jpg",
+        "assets/products/micrometer-0-25mm/micrometer-0-25mm-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "래칫 스톱으로 턱을 닫아 영점(0.00)이 맞는지 확인합니다. 어긋나면 렌치로 보정합니다.",
+        "잠금 레버를 풀고 래칫 스톱을 돌려 스핀들을 측정값보다 조금 크게 벌립니다.",
+        "측정할 부품을 양 턱 사이에 대고 래칫 스톱을 '딸깍' 소리가 나며 헛돌 때까지 천천히 돌립니다.",
+        "잠금 레버를 잠그고 드럼·슬리브의 주눈금과 회전눈금을 더해 0.01mm 단위로 읽습니다."
+      ],
+      "temuId": "601104787830757",
+      "temuUrl": "https://www.temu.com/kr/g-601104787830757.html",
+      "sourceTitle": "회색/파란색 교육용 버전 0-25mm 미크로미터, 영어 나사산 눈금, 캘리퍼스 게이지, 1세트. 외부 미크로미터, 0.01mm 분해능, 0~25mm 범위, 래칫 정지장치"
+    },
+    {
+      "id": "airaj-spirit-level",
+      "category": "measure",
+      "name": "AIRAJ 고정밀 자석 수평계 (230/300mm)",
+      "subtitle": "강철 프레임 · 자석 베이스 · 45°/90°/180° 기포관 · 2mm 정밀도",
+      "badge": "베스트",
+      "price": 7900,
+      "originalPrice": 10900,
+      "costPrice": 2554,
+      "rating": 4.8,
+      "reviewCount": 394,
+      "soldCount": "6,243",
+      "summary": "AIRAJ의 고정밀 자석 수평계입니다. 강철 프레임에 자석이 박혀 있어 철제 선반·문틀·보일러에 그대로 붙여 수평을 잡을 수 있고, 45°/90°/180° 세 방향 기포관으로 벽면·천장·경사면 수평을 한 번에 확인합니다. 230mm와 300mm 두 가지 길이로 제공되며 정밀도 2mm급으로 가정 수리·목공·설비 시공에 쓰기 좋습니다.",
+      "highlights": [
+        "강철 프레임 정밀 수평계, 0.5~2mm 정밀도",
+        "자석 베이스로 철제 표면·배관에 부착 사용",
+        "45° / 90° / 180° 3방향 기포관",
+        "230mm·300mm 두 가지 길이 선택",
+        "수평 조정·측정·표시·절단 작업에 적합",
+        "실사용 포인트: “가격 대비 퀄리티가 좋네요. 원하는 사이즈로 골랐는데 딱 좋고 가성비 최고입니다.”"
+      ],
+      "info": [
+        {
+          "label": "재질",
+          "value": "강철(알루미늄 프레임), 자석 베이스"
+        },
+        {
+          "label": "정밀도",
+          "value": "2mm급"
+        },
+        {
+          "label": "기포관",
+          "value": "45° / 90° / 180° 3방향"
+        },
+        {
+          "label": "길이",
+          "value": "230mm / 300mm"
+        },
+        {
+          "label": "전원",
+          "value": "필요 없음"
+        },
+        {
+          "label": "브랜드",
+          "value": "AIRAJ"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "길이",
+      "options": [
+        "230mm",
+        "300mm"
+      ],
+      "images": [
+        "assets/products/airaj-spirit-level/airaj-spirit-level-01.jpg",
+        "assets/products/airaj-spirit-level/airaj-spirit-level-02.jpg",
+        "assets/products/airaj-spirit-level/airaj-spirit-level-03.jpg",
+        "assets/products/airaj-spirit-level/airaj-spirit-level-04.jpg",
+        "assets/products/airaj-spirit-level/airaj-spirit-level-05.jpg",
+        "assets/products/airaj-spirit-level/airaj-spirit-level-06.jpg",
+        "assets/products/airaj-spirit-level/airaj-spirit-level-07.jpg",
+        "assets/products/airaj-spirit-level/airaj-spirit-level-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/airaj-spirit-level/airaj-spirit-level-02.jpg",
+        "assets/products/airaj-spirit-level/airaj-spirit-level-03.jpg",
+        "assets/products/airaj-spirit-level/airaj-spirit-level-04.jpg",
+        "assets/products/airaj-spirit-level/airaj-spirit-level-05.jpg",
+        "assets/products/airaj-spirit-level/airaj-spirit-level-06.jpg",
+        "assets/products/airaj-spirit-level/airaj-spirit-level-07.jpg",
+        "assets/products/airaj-spirit-level/airaj-spirit-level-08.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "측정할 면에 수평계 밑면을 수평이 되도록 올려 놓습니다.",
+        "기포관의 기포가 두 기준선 가운데에 오면 수평이 맞은 것입니다.",
+        "철제 선반·문틀처럼 자석이 붙는 곳은 자석 베이스로 붙여 양손을 자유롭게 씁니다.",
+        "45°·180° 기포관을 함께 봐서 경사면·천장 수평 여부를 확인합니다."
+      ],
+      "temuId": "601104866600727",
+      "temuUrl": "https://www.temu.com/kr/g-601104866600727.html",
+      "sourceTitle": "AIRAJ 230/300mm 고정밀 수평계, 자석 수준기, 휴대용 수평 자, 균형 경사계, 견고하고 변형에 강함"
+    },
+    {
+      "id": "hotu-digital-level",
+      "category": "measure",
+      "name": "HOTU LCD 디지털 수평기 (자석 베이스)",
+      "subtitle": "백라이트 LCD · 0.1° 정밀 · 자석 베이스 · 0°/90° 전환 · AAA×2",
+      "badge": "",
+      "price": 16900,
+      "originalPrice": 21900,
+      "costPrice": 9847,
+      "rating": 4.8,
+      "reviewCount": 22,
+      "soldCount": "1,432",
+      "summary": "LCD에 각도를 숫자로 보여 주는 HOTU 디지털 수평기입니다. 자석 베이스가 있어 철제 선반·문틀·파이프에 붙여 0.1° 단위로 기울기를 확인할 수 있고, 0°/90° 기준 전환과 백라이트로 어두운 현장에서도 읽기 쉽습니다. 목공·가구 설치·기계 세팅·액자 걸기 등 수평과 각도를 동시에 잡을 때 편합니다.",
+      "highlights": [
+        "각도를 0.1° 단위 LCD로 표시(백라이트)",
+        "자석 베이스 — 철제 표면에 바로 부착",
+        "0° / 90° 기준 전환(캘리브레이션) 지원",
+        "기포관 병행 표시로 직관적 수평 확인",
+        "AAA 건전지 2개 사용(미포함), 포켓 사이즈",
+        "실사용 포인트: “이 정도 품질이라니 정말 기뻐요. 잘 작동하고 유용해요.”"
+      ],
+      "info": [
+        {
+          "label": "디스플레이",
+          "value": "백라이트 LCD (0.1° 단위)"
+        },
+        {
+          "label": "기능",
+          "value": "0°/90° 기준 전환, 데이터 홀드"
+        },
+        {
+          "label": "부착",
+          "value": "자석 베이스"
+        },
+        {
+          "label": "전원",
+          "value": "AAA 건전지 2개 (미포함)"
+        },
+        {
+          "label": "전원 모드",
+          "value": "배터리 전원, ≤36V"
+        },
+        {
+          "label": "크기",
+          "value": "포켓 사이즈(약 150mm급)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "색상",
+      "options": [
+        "레드"
+      ],
+      "images": [
+        "assets/products/hotu-digital-level/hotu-digital-level-01.jpg",
+        "assets/products/hotu-digital-level/hotu-digital-level-02.jpg",
+        "assets/products/hotu-digital-level/hotu-digital-level-03.jpg",
+        "assets/products/hotu-digital-level/hotu-digital-level-04.jpg",
+        "assets/products/hotu-digital-level/hotu-digital-level-05.jpg",
+        "assets/products/hotu-digital-level/hotu-digital-level-06.jpg",
+        "assets/products/hotu-digital-level/hotu-digital-level-07.jpg",
+        "assets/products/hotu-digital-level/hotu-digital-level-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/hotu-digital-level/hotu-digital-level-02.jpg",
+        "assets/products/hotu-digital-level/hotu-digital-level-03.jpg",
+        "assets/products/hotu-digital-level/hotu-digital-level-04.jpg",
+        "assets/products/hotu-digital-level/hotu-digital-level-05.jpg",
+        "assets/products/hotu-digital-level/hotu-digital-level-06.jpg",
+        "assets/products/hotu-digital-level/hotu-digital-level-07.jpg",
+        "assets/products/hotu-digital-level/hotu-digital-level-08.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "뒤쪽 덮개를 열고 AAA 건전지 2개를 넣은 뒤 전원 버튼을 켭니다.",
+        "평평한 곳에 올려 놓고 ZERO(0°) 버튼을 눌러 기준을 맞춥니다.",
+        "측정할 면에 밑면을 대거나 자석으로 철제면에 붙여 LCD 각도를 읽습니다.",
+        "90° 기준이 필요하면 기준 전환 버튼을 눌러 0°/90° 모드를 바꿉니다."
+      ],
+      "temuId": "605726885956912",
+      "temuUrl": "https://www.temu.com/kr/g-605726885956912.html",
+      "sourceTitle": "HOTU 디지털 수평기, LCD 백라이트로 읽기 쉬우며 휴대 가능 - 자석 받침대, 배터리 작동, AAA 배터리 미포함"
+    },
+    {
+      "id": "mini-angle-grinder-cordless",
+      "category": "power",
+      "name": "무선 미니 앵글 그라인더 10500RPM (충전식)",
+      "subtitle": "10500RPM · 손바닥 미니 사이즈 · 충전식 배터리 · 녹 제거·연마·절단 · 5컬러",
+      "badge": "인기",
+      "price": 28900,
+      "originalPrice": 36900,
+      "costPrice": 17432,
+      "rating": 4.8,
+      "reviewCount": 5,
+      "soldCount": "562",
+      "summary": "한 손에 쥐는 무선 미니 앵글 그라인더입니다. 최대 10500RPM으로 녹 제거, 용접부 연마, 작은 금속·플라스틱 절단, 표면 마감까지 처리하며, 충전식 배터리와 공구가 함께 들어 있어 콘센트 없이 작업할 수 있습니다. 손목 부담이 적은 소형 바디로 배관·자동차·가정 유지보수에 쓰기 좋고 5가지 색상 중 선택할 수 있습니다.",
+      "highlights": [
+        "최대 10500RPM 고속 회전 — 연마·절단·녹 제거",
+        "충전식 배터리(1B) + 공구 포함 구성",
+        "손바닥에 들어오는 미니 사이즈, 한 손 사용",
+        "5가지 컬러(오렌지·그레이·블루·그린·레드)",
+        "가정 DIY·배관·자동차·표면 마감용",
+        "실사용 포인트: “이 회전력은 정말 대단해요! 엄청 강력해서 뭐든지 잘라낼 수 있을 것 같아요.”"
+      ],
+      "info": [
+        {
+          "label": "회전 속도",
+          "value": "최대 10500RPM (무부하)"
+        },
+        {
+          "label": "전원",
+          "value": "충전식 리튬 배터리 (배터리 1개 + 충전 케이블 포함)"
+        },
+        {
+          "label": "작동 전압",
+          "value": "≤36V"
+        },
+        {
+          "label": "용도",
+          "value": "금속 연마·절단·녹 제거·표면 마감"
+        },
+        {
+          "label": "색상",
+          "value": "오렌지 / 그레이 / 블루 / 그린 / 레드"
+        },
+        {
+          "label": "인증",
+          "value": "CE-MD, CE-EMC(Electric)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "색상",
+      "options": [
+        "오렌지",
+        "그레이",
+        "블루",
+        "그린",
+        "레드"
+      ],
+      "images": [
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-01.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-02.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-03.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-04.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-05.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-06.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-07.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-08.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-09.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-02.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-03.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-04.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-05.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-06.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-07.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-08.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-09.jpg",
+        "assets/products/mini-angle-grinder-cordless/mini-angle-grinder-cordless-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "배터리를 완충한 뒤 본체에 끼우고, 작업에 맞는 연마석·절단석을 스핀들에 단단히 고정합니다.",
+        "안전경과 장갑을 착용하고, 작업물을 단단히 고정한 뒤 스위치를 켜서 회전을 확인합니다.",
+        "연마석을 작업물에 살짝 대고 좌우로 천천히 움직이며 녹·용접부·모서리를 다듬습니다.",
+        "작업 후 전원을 끄고 회전이 완전히 멈춘 뒤 시트에 배터리를 보관합니다. 연속 사용 시 배터리 발열에 주의하세요."
+      ],
+      "temuId": "607301343757556",
+      "temuUrl": "https://www.temu.com/kr/g-607301343757556.html",
+      "sourceTitle": "무선 미니 앵글 그라인더 10500RPM, 충전식 배터리, 연마 녹 제거, DIY 가정 유지보수 및 표면 마감"
+    },
+    {
+      "id": "impact-wrench-600nm",
+      "category": "power",
+      "name": "600N·m 브러시리스 임팩트 렌치 1/2인치 (마끼다 18V 호환)",
+      "subtitle": "600N·m 고토크 · 브러시리스 모터 · 오토스탑 · 1/2인치 · 베어툴(배터리 미포함)",
+      "badge": "하이토크",
+      "price": 40900,
+      "originalPrice": 52900,
+      "costPrice": 24522,
+      "rating": 4.7,
+      "reviewCount": 45,
+      "soldCount": "660",
+      "summary": "최대 600N·m의 고토크를 내는 브러시리스 무선 임팩트 렌치(1/2인치)입니다. 브러시리스 모터로 발열과 마모가 적고, 자동 정지(오토스탑)와 3단 속도 조절을 지원합니다. 마끼다 18V 배터리와 호환되는 베어툴(본체만) 구성으로, 자동차 휠 너트·서스펜션 볼트·대형 볼트 분해에 힘을 덜고 작업할 수 있습니다.",
+      "highlights": [
+        "최대 600N·m 토크 — 휠 너트·대형 볼트 분해",
+        "브러시리스 모터로 높은 효율과 긴 수명",
+        "1/2인치 스퀘어 드라이브, 정·역회전 및 오토스탑",
+        "마끼다 18V 배터리 호환(배터리·충전기 미포함)",
+        "3단 속도 조절, LED 작업등",
+        "실사용 포인트: “600N·m 고토크라 웬만한 볼트는 힘들이지 않고 쉽게 풀리네요. 브러시리스 모터라 힘도 좋고 작동도 깔끔합니다.”",
+        "실사용 포인트: “마끼다 18V 호환 배터리 잘 장착되고, 정상 작동하고 오토스탑 기능 잘 됩니다. ※ 버튼은 강하게 눌러야 됨.”"
+      ],
+      "info": [
+        {
+          "label": "최대 토크",
+          "value": "600 N·m"
+        },
+        {
+          "label": "드라이브",
+          "value": "1/2인치 스퀘어"
+        },
+        {
+          "label": "모터",
+          "value": "브러시리스"
+        },
+        {
+          "label": "속도",
+          "value": "3단 (정·역회전)"
+        },
+        {
+          "label": "기능",
+          "value": "오토스탑, LED 라이트"
+        },
+        {
+          "label": "전원",
+          "value": "마끼다 18V 배터리 호환 (베어툴, 배터리·충전기 미포함)"
+        },
+        {
+          "label": "인증",
+          "value": "CE-MD, CE-EMC(Electric), CE-RoHS"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "본체만 (배터리 미포함)"
+      ],
+      "images": [
+        "assets/products/impact-wrench-600nm/impact-wrench-600nm-01.jpg",
+        "assets/products/impact-wrench-600nm/impact-wrench-600nm-02.jpg",
+        "assets/products/impact-wrench-600nm/impact-wrench-600nm-03.jpg",
+        "assets/products/impact-wrench-600nm/impact-wrench-600nm-04.jpg",
+        "assets/products/impact-wrench-600nm/impact-wrench-600nm-05.jpg",
+        "assets/products/impact-wrench-600nm/impact-wrench-600nm-06.jpg"
+      ],
+      "detailImages": [
+        "assets/products/impact-wrench-600nm/impact-wrench-600nm-02.jpg",
+        "assets/products/impact-wrench-600nm/impact-wrench-600nm-03.jpg",
+        "assets/products/impact-wrench-600nm/impact-wrench-600nm-04.jpg",
+        "assets/products/impact-wrench-600nm/impact-wrench-600nm-05.jpg",
+        "assets/products/impact-wrench-600nm/impact-wrench-600nm-06.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "마끼다 18V 호환 배터리를 본체에 '딸깍' 소리가 나게 끝까지 끼웁니다.",
+        "작업할 볼트에 맞는 1/2인치 임팩트 소켓을 끼우고 방향(정/역) 스위치를 설정합니다.",
+        "속도 버튼으로 1~3단을 고른 뒤 방아쇠를 세게 눌러 볼트에 맞춥니다. 볼트가 헛돌면 토크를 낮추세요.",
+        "작업이 끝나면 방아쇠에서 손을 떼고 회전이 멈춘 뒤 배터리를 분리해 보관합니다."
+      ],
+      "temuId": "607021130724663",
+      "temuUrl": "https://www.temu.com/kr/g-607021130724663.html",
+      "sourceTitle": "600N.m 브러시리스 전동 렌치 고토크 1/2인치 무선 임팩트 렌치/드라이버 다기능 자동차 수리 도구 Makita 18V 배터리용, 도구만 포함 배터리 미포함"
+    },
+    {
+      "id": "disc-sander-cordless",
+      "category": "power",
+      "name": "MAMIDW 브러시리스 무선 디스크 샌더 (마끼다 18V 호환)",
+      "subtitle": "11000RPM · 가변 속도 · 125mm 랜덤 오비탈 · 베어툴(배터리 미포함)",
+      "badge": "",
+      "price": 63900,
+      "originalPrice": 79900,
+      "costPrice": 44080,
+      "rating": 4.7,
+      "reviewCount": 26,
+      "soldCount": "678",
+      "summary": "11000RPM 브러시리스 모터를 쓰는 무선 랜덤 오비탈 디스크 샌더입니다. 125mm 샌딩 패드를 써서 목재·금속·도장면을 고르게 갈아내고, 가변 속도로 거친 샌딩부터 마감 샌딩까지 맞춰 쓸 수 있습니다. 마끼다 18V 배터리와 호환되는 베어툴 구성으로 이미 배터리를 가진 분에게 경제적입니다.",
+      "highlights": [
+        "브러시리스 모터, 최대 11000RPM 가변 속도",
+        "125mm 랜덤 오비탈 샌딩 패드",
+        "마끼다 18V 배터리 호환(베어툴, 배터리 미포함)",
+        "목재 표면·도장면·퍼티 연마, 가구 리폼",
+        "먼지 배출구 연결로 집진기와 함께 사용 가능",
+        "실사용 포인트: “내 밀워키(마끼다) 배터리와 호환되는 가변 속도 샌더예요. 무선이라서 정말 편리해요!”"
+      ],
+      "info": [
+        {
+          "label": "모터",
+          "value": "브러시리스, 최대 11000RPM"
+        },
+        {
+          "label": "패드",
+          "value": "125mm 랜덤 오비탈"
+        },
+        {
+          "label": "속도",
+          "value": "가변 속도(트리거 조절)"
+        },
+        {
+          "label": "전원",
+          "value": "마끼다 18V 배터리 호환 (베어툴, 배터리 미포함)"
+        },
+        {
+          "label": "포함",
+          "value": "본체(베어 도구)"
+        },
+        {
+          "label": "인증",
+          "value": "CE-RoHS, CE-MD, CE-EMC(Electric)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "본체만 (배터리 미포함)"
+      ],
+      "images": [
+        "assets/products/disc-sander-cordless/disc-sander-cordless-01.jpg",
+        "assets/products/disc-sander-cordless/disc-sander-cordless-02.jpg",
+        "assets/products/disc-sander-cordless/disc-sander-cordless-03.jpg",
+        "assets/products/disc-sander-cordless/disc-sander-cordless-04.jpg",
+        "assets/products/disc-sander-cordless/disc-sander-cordless-05.jpg",
+        "assets/products/disc-sander-cordless/disc-sander-cordless-06.jpg",
+        "assets/products/disc-sander-cordless/disc-sander-cordless-07.jpg",
+        "assets/products/disc-sander-cordless/disc-sander-cordless-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/disc-sander-cordless/disc-sander-cordless-02.jpg",
+        "assets/products/disc-sander-cordless/disc-sander-cordless-03.jpg",
+        "assets/products/disc-sander-cordless/disc-sander-cordless-04.jpg",
+        "assets/products/disc-sander-cordless/disc-sander-cordless-05.jpg",
+        "assets/products/disc-sander-cordless/disc-sander-cordless-06.jpg",
+        "assets/products/disc-sander-cordless/disc-sander-cordless-07.jpg",
+        "assets/products/disc-sander-cordless/disc-sander-cordless-08.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "마끼다 18V 호환 배터리를 본체에 끝까지 끼우고 125mm 샌딩 디스크를 패드에 붙입니다.",
+        "방아쇠를 누르지 않은 상태에서 속도 다이얼을 목재 거친 갈이(고속)~마감(중속)으로 맞춥니다.",
+        "샌딩 패드를 작업면에 평평하게 대고 방아쇠를 눌러 원을 그리듯 천천히 이동합니다.",
+        "작업 후 전원을 끄고 회전이 멈춘 뒤 먼지를 털어내고 배터리를 분리합니다."
+      ],
+      "temuId": "601105483166164",
+      "temuUrl": "https://www.temu.com/kr/g-601105483166164.html",
+      "sourceTitle": "11000RPM 브러시리스 무선 디스크 랜덤 관성 샌더 목공 샌딩 연마 도구 (Milwauke 18V 배터리용, 배터리 미포함)"
+    },
+    {
+      "id": "delta-sander-posenpro",
+      "category": "power",
+      "name": "POSENPRO 130W 델타 샌더 (삼각 디테일 샌더)",
+      "subtitle": "13500RPM · 먼지 수집함 · 사포 12장 포함 · 후크앤루프 · 230~240V",
+      "badge": "",
+      "price": 48900,
+      "originalPrice": 62900,
+      "costPrice": 29640,
+      "rating": 5.0,
+      "reviewCount": 1,
+      "soldCount": "108",
+      "summary": "코너·틈새를 갈아내는 130W 삼각(델타) 디테일 샌더입니다. 13500RPM 고속 회전으로 목재 모서리, 가구 틈, 문틀 주변을 깔끔하게 마감하며, 후크앤루프 샌딩 베이스로 사포를 쉽게 교체합니다. 먼지 수집함과 사포 12장(60/80/120/180방), 2m VDE 코드가 포함됩니다. 230~240V 유럽식 Type F 플러그로 국내 220V 접지형 콘센트와 호환됩니다.",
+      "highlights": [
+        "130W / 13500RPM 삼각 디테일(델타) 샌더",
+        "먼지 수집함 + 진공 청소기 연결 가능",
+        "후크앤루프 샌딩 베이스, 사포 12장 포함",
+        "2m VDE 코드, 230-240V Type F 플러그(국내 220V 호환)",
+        "1.0kg 경량 바디, 코너·틈새 마감용",
+        "실사용 포인트: “사포 12장과 먼지통이 함께 와서 바로 쓸 수 있습니다.”"
+      ],
+      "info": [
+        {
+          "label": "전력",
+          "value": "130W"
+        },
+        {
+          "label": "회전 속도",
+          "value": "13500RPM"
+        },
+        {
+          "label": "샌딩 패드",
+          "value": "삼각형(델타) 후크앤루프"
+        },
+        {
+          "label": "포함",
+          "value": "삼각 샌더 + 사포 12장(60/80/120/180방) + 먼지 수집함 + 사용설명서"
+        },
+        {
+          "label": "전원",
+          "value": "230-240V, Type F 플러그, 2m VDE 코드"
+        },
+        {
+          "label": "무게",
+          "value": "1.0kg"
+        },
+        {
+          "label": "인증",
+          "value": "CE-LVD, CE-EMC, CE-RoHS"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "130W 삼각 샌더 키트 (사포 12장 포함)"
+      ],
+      "images": [
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-01.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-02.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-03.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-04.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-05.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-06.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-07.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-08.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-09.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-02.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-03.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-04.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-05.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-06.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-07.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-08.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-09.jpg",
+        "assets/products/delta-sander-posenpro/delta-sander-posenpro-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "사포를 후크앤루프 패드에 눌러 붙이고, 먼지 수집함을 뒤쪽 배출구에 끼웁니다.",
+        "전원 코드를 220V 접지형 콘센트에 꽂습니다. (유럽식 Type F 플러그)",
+        "삼각 패드를 작업면에 평평하게 대고 전원을 켜서 좌우로 옅게 움직입니다.",
+        "작업 후 전원을 끄고 먼지 수집함을 분리해 먼지를 버린 뒤 사포를 교체합니다."
+      ],
+      "temuId": "607182661758346",
+      "temuUrl": "https://www.temu.com/kr/g-607182661758346.html",
+      "sourceTitle": "POSENPRO 130W 델타 샌더, 13500RPM 휴대용 삼각 디테일 팜 샌더 (먼지 수집 상자 포함), 후크 앤 루프 샌딩 베이스, 2M VDE 코드, 230-240V"
+    },
+    {
+      "id": "cordless-jigsaw-snuok",
+      "category": "power",
+      "name": "SNUOK 18V 브러시리스 무선 직소 (배터리 포함)",
+      "subtitle": "26mm 스트로크 · 0~45° 베벨 · 3단 속도 · 3000mAh Type-C · 마끼다 18V 호환",
+      "badge": "풀세트",
+      "price": 146900,
+      "originalPrice": 184900,
+      "costPrice": 89408,
+      "rating": 5.0,
+      "reviewCount": 5,
+      "soldCount": "44",
+      "summary": "18V 브러시리스 모터와 3000mAh 배터리(Type-C 충전)가 함께 들어 있는 무선 직소입니다. 26mm 긴 스트로크로 두꺼운 목재도 빠르게 절단하고, 0~45° 베벨 커팅과 3단 속도 조절로 곡선·경사 컷까지 처리합니다. 마끼다 18V 배터리와도 호환되는 풀세트 구성(싱글/듀얼 배터리)입니다.",
+      "highlights": [
+        "18V 브러시리스 모터 + 3000mAh 배터리(Type-C 충전)",
+        "26mm 스트로크, 0~45° 베벨 컷팅, 3단 속도",
+        "최대 135mm 목재 절단(두께에 따라 다름)",
+        "마끼다 18V 배터리 호환 — 기존 배터리도 사용 가능",
+        "싱글 배터리 키트 / 듀얼 배터리 세트 선택",
+        "실사용 포인트: “톱은 상태 좋게 도착했고 제대로 작동합니다.”"
+      ],
+      "info": [
+        {
+          "label": "전압",
+          "value": "18V"
+        },
+        {
+          "label": "모터",
+          "value": "브러시리스"
+        },
+        {
+          "label": "스트로크",
+          "value": "26mm"
+        },
+        {
+          "label": "속도",
+          "value": "3단 (800~3500SPM)"
+        },
+        {
+          "label": "베벨",
+          "value": "0~45°"
+        },
+        {
+          "label": "배터리",
+          "value": "3000mAh Type-C 충전 (전용 충전기 포함)"
+        },
+        {
+          "label": "호환",
+          "value": "마끼다 18V 배터리 호환"
+        },
+        {
+          "label": "인증",
+          "value": "CE-RoHS, CE-MD, CE-EMC"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "싱글 배터리 키트",
+        "듀얼 배터리 세트"
+      ],
+      "images": [
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-01.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-02.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-03.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-04.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-05.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-06.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-07.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-08.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-09.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-02.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-03.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-04.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-05.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-06.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-07.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-08.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-09.jpg",
+        "assets/products/cordless-jigsaw-snuok/cordless-jigsaw-snuok-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "배터리를 완충한 뒤 본체에 끝까지 끼우고, 절단할 재질에 맞는 직소 블레이드를 잠금장치에 물립니다.",
+        "속도 다이얼로 1~3단을 고르고, 경사 절단이 필요하면 베벨 각도를 0~45°로 조절합니다.",
+        "밑판을 자재에 밀착한 채 방아쇠를 눌러 천천히 선을 따라 절단합니다.",
+        "작업 후 전원을 끄고 블레이드가 완전히 멈춘 뒤 배터리를 분리해 보관합니다."
+      ],
+      "temuId": "606094927720497",
+      "temuUrl": "https://www.temu.com/kr/g-606094927720497.html",
+      "sourceTitle": "SNUOK 18V 브러시리스 제이삭, 26mm 스트로크, 3000mAh 배터리 (Type-C 충전), 0-45° 베벨 커팅 & 3단 속도, 마키타 18V 배터리 호환"
+    },
+    {
+      "id": "cordless-jigsaw-mayezi",
+      "category": "power",
+      "name": "Mayezi 무선 직소 20mm 스트로크 (마끼다 18V 호환, 베어툴)",
+      "subtitle": "20mm 스트로크 · 45° 기울기 · 목재·금속·플라스틱 절단 · 베어툴",
+      "badge": "",
+      "price": 56900,
+      "originalPrice": 72900,
+      "costPrice": 34200,
+      "rating": 5.0,
+      "reviewCount": 3,
+      "soldCount": "33",
+      "summary": "20mm 스트로크의 무선 직소로, 최대 45°까지 기울여 정밀한 곡선·경사 절단을 합니다. 목재·금속·플라스틱 모두 대응하며, 마끼다 18V 배터리와 호환되는 베어툴(본체만) 구성이라 이미 마끼다 배터리를 보유한 분에게 알맞습니다. 좁은 공간에서의 컷아웃, 선반·창틀 시공에 쓰기 좋습니다.",
+      "highlights": [
+        "20mm 스트로크, 45° 각도 절단",
+        "목재·금속·플라스틱 등 다양한 재질 절단",
+        "마끼다 18V 배터리 호환(베어툴, 배터리 미포함)",
+        "베이스 플레이트 각도 조절로 경사 컷 가능",
+        "잠금 스위치·방진 설계",
+        "실사용 포인트: “받아보니 만족스럽고 성능도 좋습니다.”"
+      ],
+      "info": [
+        {
+          "label": "스트로크",
+          "value": "20mm"
+        },
+        {
+          "label": "각도",
+          "value": "0~45° 기울기 절단"
+        },
+        {
+          "label": "재질",
+          "value": "목재 · 금속 · 플라스틱"
+        },
+        {
+          "label": "전원",
+          "value": "마끼다 18V 배터리 호환 (베어툴, 배터리 미포함)"
+        },
+        {
+          "label": "포함",
+          "value": "본체(도구만), 블레이드"
+        },
+        {
+          "label": "인증",
+          "value": "CE-EMC, CE-MD, CE-RoHS"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "본체만 (배터리 미포함)"
+      ],
+      "images": [
+        "assets/products/cordless-jigsaw-mayezi/cordless-jigsaw-mayezi-01.jpg",
+        "assets/products/cordless-jigsaw-mayezi/cordless-jigsaw-mayezi-02.jpg",
+        "assets/products/cordless-jigsaw-mayezi/cordless-jigsaw-mayezi-03.jpg",
+        "assets/products/cordless-jigsaw-mayezi/cordless-jigsaw-mayezi-04.jpg",
+        "assets/products/cordless-jigsaw-mayezi/cordless-jigsaw-mayezi-05.jpg",
+        "assets/products/cordless-jigsaw-mayezi/cordless-jigsaw-mayezi-06.jpg",
+        "assets/products/cordless-jigsaw-mayezi/cordless-jigsaw-mayezi-07.jpg"
+      ],
+      "detailImages": [
+        "assets/products/cordless-jigsaw-mayezi/cordless-jigsaw-mayezi-02.jpg",
+        "assets/products/cordless-jigsaw-mayezi/cordless-jigsaw-mayezi-03.jpg",
+        "assets/products/cordless-jigsaw-mayezi/cordless-jigsaw-mayezi-04.jpg",
+        "assets/products/cordless-jigsaw-mayezi/cordless-jigsaw-mayezi-05.jpg",
+        "assets/products/cordless-jigsaw-mayezi/cordless-jigsaw-mayezi-06.jpg",
+        "assets/products/cordless-jigsaw-mayezi/cordless-jigsaw-mayezi-07.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "마끼다 18V 호환 배터리를 본체에 끝까지 끼웁니다.",
+        "재질에 맞는 블레이드를 클램프에 단단히 고정하고, 면판(베이스) 각도를 0° 또는 원하는 각도로 맞춥니다.",
+        "속도 조절 다이얼을 작업에 맞게 설정하고, 밑판을 자재에 밀착한 뒤 방아쇠를 눌러 절단합니다.",
+        "작업 후 전원을 끄고 블레이드가 완전히 정지한 것을 확인한 뒤 배터리를 분리합니다."
+      ],
+      "temuId": "606402957433439",
+      "temuUrl": "https://www.temu.com/kr/g-606402957433439.html",
+      "sourceTitle": "Mayezi 무선 직소 전동 곡선 톱, 20mm 스트로크 길이, 45° 기울기 기능, 목재, 금속, 플라스틱 절단용 (도구만 해당) Makita 18V 배터리와 호환"
+    },
+    {
+      "id": "heat-gun-topforza",
+      "category": "power",
+      "name": "TOPFORZA 1200W 열풍기 (2단 온도·노즐 4개)",
+      "subtitle": "1200W · 300℃/600℃ 2단 · 과열 보호 · 노즐 4개 포함 · 220~240V",
+      "badge": "베스트",
+      "price": 31900,
+      "originalPrice": 40900,
+      "costPrice": 19286,
+      "rating": 4.7,
+      "reviewCount": 372,
+      "soldCount": "1.2만",
+      "summary": "1200W 출력에 300℃/600℃ 2단 온도 조절이 되는 열풍기(히트건)입니다. 과열 보호 회로와 빠른 가열을 지원하며, 집게·노즐 등 4가지 노즐이 들어 있어 PVC 수축, 페인트 제거, 차량 필름, 공예, 포장 열수축까지 폭넓게 씁니다. 220~240V 유럽식 플러그로 국내 220V 접지형 콘센트와 호환됩니다.",
+      "highlights": [
+        "1200W, 300℃ / 600℃ 2단 온도 설정",
+        "과열 보호 회로 + 빠른 가열",
+        "노즐 4개 포함 — 수축 튜브·페인트 제거·필름·공예용",
+        "220~240V, Type F 플러그(국내 220V 접지 콘센트 호환)",
+        "최초 사용 시 10분간 연기(마이카 시트 습기)는 정상",
+        "실사용 포인트: “온도를 300도와 600도로 선택할 수 있어 좋습니다. 제품에 만족스럽고 배송도 빨랐어요.”"
+      ],
+      "info": [
+        {
+          "label": "전력",
+          "value": "1200W"
+        },
+        {
+          "label": "온도",
+          "value": "2단 (300℃ / 600℃)"
+        },
+        {
+          "label": "기류",
+          "value": "약 250~500L/min (단별 상이)"
+        },
+        {
+          "label": "노즐",
+          "value": "4종 포함"
+        },
+        {
+          "label": "전원",
+          "value": "220-240V, Type F 플러그"
+        },
+        {
+          "label": "보호",
+          "value": "과열 보호(온도 제어)"
+        },
+        {
+          "label": "인증",
+          "value": "CE-LVD, CE-EMC, CE-RoHS"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "색상",
+      "options": [
+        "블루",
+        "퍼플"
+      ],
+      "images": [
+        "assets/products/heat-gun-topforza/heat-gun-topforza-01.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-02.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-03.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-04.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-05.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-06.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-07.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-08.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-09.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/heat-gun-topforza/heat-gun-topforza-02.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-03.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-04.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-05.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-06.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-07.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-08.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-09.jpg",
+        "assets/products/heat-gun-topforza/heat-gun-topforza-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "처음 사용 전에는 노즐을 끼우고 220V 접지형 콘센트에 꽂습니다. (최초 10분간 연기는 정상)",
+        "스위치를 I(300℃) 또는 II(600℃)로 켜고 약 30초 예열합니다.",
+        "작업물에 적당한 거리(5~10cm)를 두고 노즐을 움직이며 가열합니다. 가연물·인화물 근처에서 쓰지 마세요.",
+        "사용 후 스위치를 끄고 전원을 뽑은 뒤, 노즐과 본체가 식을 때까지 기다려 보관합니다."
+      ],
+      "temuId": "601099543728613",
+      "temuUrl": "https://www.temu.com/kr/g-601099543728613.html",
+      "sourceTitle": "TOPFORZA 열풍기 1개 1200W 열풍건 이중 온도 설정 열풍건 키트 과부하 온도 제어 빠른 가열 열풍건 (공예, PVC 수축, 페인트 제거, 차량 필름용) 4개의 노즐 포함"
+    },
+    {
+      "id": "heat-gun-hilda-cordless",
+      "category": "power",
+      "name": "HILDA 무선 열풍기 (마끼다 18V/21V 호환, 베어툴)",
+      "subtitle": "최대 532℃ · 노즐 3개 · 190L/min · 마끼다 18V/21V 배터리 · 배터리 별매",
+      "badge": "무선",
+      "price": 37900,
+      "originalPrice": 48900,
+      "costPrice": 23009,
+      "rating": 4.7,
+      "reviewCount": 100,
+      "soldCount": "4,831",
+      "summary": "마끼다 18V/21V 배터리를 그대로 쓰는 무선 열풍기입니다. 최대 532℃(989.6℉) 온도와 190L/min 풍량을 내며, 광각·집게형 등 노즐 3개가 들어 있습니다. 코드가 없어 수축 튜브, 레진 공예, 스티커·라벨 제거, 차량 랩핑 보조처럼 좁은 공간에서도 자유롭게 쓸 수 있습니다. 배터리와 충전기는 포함되지 않는 베어툴입니다.",
+      "highlights": [
+        "최대 532℃(989.6℉), 풍량 190L/min",
+        "마끼다 18V/21V 배터리 호환 (G시리즈 불가)",
+        "노즐 3개 포함(광각·집게형 등)",
+        "코드 없는 무선으로 좁은 곳·차량 실내 작업 편리",
+        "2단 온도 모드(저온/고온), 잠금 스위치",
+        "실사용 포인트: “기존 마키타 배터리와 완벽하게 호환돼서 아주 유용합니다. 성능 좋고 튼튼해요.”"
+      ],
+      "info": [
+        {
+          "label": "최고 온도",
+          "value": "532℃ (989.6℉)"
+        },
+        {
+          "label": "풍량",
+          "value": "190L/min"
+        },
+        {
+          "label": "노즐",
+          "value": "3개 포함"
+        },
+        {
+          "label": "전원",
+          "value": "마끼다 18V/21V 배터리 호환 (배터리·충전기 미포함, G시리즈 불가)"
+        },
+        {
+          "label": "모드",
+          "value": "2단 온도 모드, 잠금 스위치"
+        },
+        {
+          "label": "인증",
+          "value": "CE-EMC, CE-RoHS"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "색상",
+      "options": [
+        "파란색 (마끼다 18V/21V용)"
+      ],
+      "images": [
+        "assets/products/heat-gun-hilda-cordless/heat-gun-hilda-cordless-01.jpg",
+        "assets/products/heat-gun-hilda-cordless/heat-gun-hilda-cordless-02.jpg",
+        "assets/products/heat-gun-hilda-cordless/heat-gun-hilda-cordless-03.jpg",
+        "assets/products/heat-gun-hilda-cordless/heat-gun-hilda-cordless-04.jpg",
+        "assets/products/heat-gun-hilda-cordless/heat-gun-hilda-cordless-05.jpg",
+        "assets/products/heat-gun-hilda-cordless/heat-gun-hilda-cordless-06.jpg",
+        "assets/products/heat-gun-hilda-cordless/heat-gun-hilda-cordless-07.jpg"
+      ],
+      "detailImages": [
+        "assets/products/heat-gun-hilda-cordless/heat-gun-hilda-cordless-02.jpg",
+        "assets/products/heat-gun-hilda-cordless/heat-gun-hilda-cordless-03.jpg",
+        "assets/products/heat-gun-hilda-cordless/heat-gun-hilda-cordless-04.jpg",
+        "assets/products/heat-gun-hilda-cordless/heat-gun-hilda-cordless-05.jpg",
+        "assets/products/heat-gun-hilda-cordless/heat-gun-hilda-cordless-06.jpg",
+        "assets/products/heat-gun-hilda-cordless/heat-gun-hilda-cordless-07.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "마끼다 18V/21V 호환 배터리를 본체에 끝까지 끼우고, 쓸 노즐을 앞쪽에 돌려 끼웁니다.",
+        "온도 모드 스위치로 저온/고온을 고르고 방아쇠를 눌러 가열합니다. 잠금 스위치로 계속 켜 둘 수 있습니다.",
+        "수축 튜브·재료에 5~10cm 거리로 노즐을 향하고 천천히 움직여 가열합니다.",
+        "사용 후 스위치를 끄고 노즐이 식을 때까지 기다린 뒤 배터리를 분리해 보관합니다."
+      ],
+      "temuId": "601104867552349",
+      "temuUrl": "https://www.temu.com/kr/g-601104867552349.html",
+      "sourceTitle": "(배터리/충전기 미포함) 무선 블루 열풍기, HILDA 열풍기 (마키타 18V/21V 배터리 호환), 3가지 노즐 포함, 최대 532°C"
+    },
+    {
+      "id": "auto-suction-paint-roller",
+      "category": "site",
+      "name": "자동 흡입식 페인트 롤러 (내장 저수조, 6인치)",
+      "subtitle": "페인트통에 담그지 않고 손잡이 펌프로 흡입 · 내장 저수조 · 6인치 롤러 · 흘림 방지",
+      "badge": "신박템",
+      "price": 8900,
+      "originalPrice": 11900,
+      "costPrice": 3390,
+      "rating": 4.7,
+      "reviewCount": 1130,
+      "soldCount": "2.23만",
+      "summary": "페인트통에 롤러를 계속 담글 필요 없이 손잡이를 눌러 페인트를 자동으로 흡입하는 롤러입니다. 손잡이 안에 저수조가 들어 있어 한 번 채우면 벽면을 넓게 칠할 수 있고, 흘림·뚝뚝 떨어짐을 줄여 줍니다. 6인치 롤러 헤드로 벽·천장·지붕 도색과 셀프 인테리어에 쓰기 좋습니다.",
+      "highlights": [
+        "손잡이 펌프식 자동 흡입 — 페인트통 담금질 불필요",
+        "내장 페인트 저수조로 흘림·낙하 방지",
+        "6인치 롤러, 파일 높이 1인치",
+        "베란다·벽면·천장 셀프 도색에 편리",
+        "세척 후 재사용 가능",
+        "실사용 포인트: “빠르고 좋아요. 적극 추천합니다.”"
+      ],
+      "info": [
+        {
+          "label": "롤러 크기",
+          "value": "6인치 (약 152mm), 파일 높이 1인치"
+        },
+        {
+          "label": "방식",
+          "value": "자동 흡입식 (내장 페인트 저수조)"
+        },
+        {
+          "label": "재질",
+          "value": "플라스틱, 합성 섬유 롤러"
+        },
+        {
+          "label": "용도",
+          "value": "실내 벽·천장·지붕 라텍스 도색"
+        },
+        {
+          "label": "구성",
+          "value": "롤러 본체 + 6인치 롤러 헤드"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "사이즈",
+      "options": [
+        "6인치 (솔기 있음)"
+      ],
+      "images": [
+        "assets/products/auto-suction-paint-roller/auto-suction-paint-roller-01.jpg",
+        "assets/products/auto-suction-paint-roller/auto-suction-paint-roller-02.jpg",
+        "assets/products/auto-suction-paint-roller/auto-suction-paint-roller-03.jpg",
+        "assets/products/auto-suction-paint-roller/auto-suction-paint-roller-04.jpg",
+        "assets/products/auto-suction-paint-roller/auto-suction-paint-roller-05.jpg",
+        "assets/products/auto-suction-paint-roller/auto-suction-paint-roller-06.jpg"
+      ],
+      "detailImages": [
+        "assets/products/auto-suction-paint-roller/auto-suction-paint-roller-02.jpg",
+        "assets/products/auto-suction-paint-roller/auto-suction-paint-roller-03.jpg",
+        "assets/products/auto-suction-paint-roller/auto-suction-paint-roller-04.jpg",
+        "assets/products/auto-suction-paint-roller/auto-suction-paint-roller-05.jpg",
+        "assets/products/auto-suction-paint-roller/auto-suction-paint-roller-06.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "롤러 헤드를 본체에 끼우고, 페인트를 담은 통에 롤러를 담가 충분히 적십니다.",
+        "손잡이 펌프를 반복해서 눌러 저수조로 페인트를 빨아올립니다.",
+        "벽면에 롤러를 대고 위아래로 밀며 페인트를 고르게 펴 바릅니다. 부족하면 펌프를 몇 번 더 누릅니다.",
+        "사용 후 롤러 헤드를 분리해 물로 깨끗이 헹궈 말립니다."
+      ],
+      "temuId": "601099580034257",
+      "temuUrl": "https://www.temu.com/kr/g-601099580034257.html",
+      "sourceTitle": "자동 흡입식 페인트 롤러, 라텍스 페인트 벽 도장 도구, 자주 담그지 않아도 됨, 가정용 페인트 롤러, 내장형 페인트 저수지"
+    },
+    {
+      "id": "paint-roller-kit-3step",
+      "category": "site",
+      "name": "3단 연장봉 페인트 롤러 키트 (롤러+틈새 브러시)",
+      "subtitle": "7인치 롤러 · 3단 연장봉 · 삼각 틈새 브러시 · 고밀도 브러시 헤드",
+      "badge": "인기",
+      "price": 9900,
+      "originalPrice": 12900,
+      "costPrice": 3971,
+      "rating": 4.7,
+      "reviewCount": 502,
+      "soldCount": "7,968",
+      "summary": "롤러·3단 연장봉·삼각 틈새 브러시가 한 세트로 들어 있는 페인트 도장 키트입니다. 7인치 고밀도 브러시 헤드가 페인트를 고르게 먹여 벽면을 넓게 칠하고, 3단 연장봉으로 높은 천장·벽 상단까지 닿습니다. 모서리와 틈새는 삼각 브러시로 마무리해 번짐 없이 깔끔하게 도색할 수 있습니다.",
+      "highlights": [
+        "7인치 롤러 + 3단 연장봉 + 삼각 틈새 브러시 3종 세트",
+        "고밀도 브러시 헤드로 매끄러운 도장면",
+        "3단 연장으로 천장·높은 벽면도 손쉽게",
+        "삼각 브러시로 모서리·틈새 마감",
+        "셀프 페인팅·인테리어 리폼용",
+        "실사용 포인트: “벽 모서리 페인트칠을 위한 롤러, 3단 스틱, 스패튤라가 함께 제공됩니다. 사용하기 매우 편하고 품질도 좋아요.”"
+      ],
+      "info": [
+        {
+          "label": "롤러 크기",
+          "value": "7인치 (약 178mm)"
+        },
+        {
+          "label": "구성",
+          "value": "롤러 헤드 + 손잡이 + 3단 연장봉 + 삼각 틈새 브러시"
+        },
+        {
+          "label": "재질",
+          "value": "플라스틱, 합성 섬유(고밀도)"
+        },
+        {
+          "label": "용도",
+          "value": "실내 벽·천장·모서리 도장"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "롤러 + 3단 연장봉 + 삼각 브러시 세트"
+      ],
+      "images": [
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-01.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-02.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-03.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-04.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-05.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-06.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-07.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-08.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-09.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-02.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-03.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-04.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-05.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-06.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-07.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-08.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-09.jpg",
+        "assets/products/paint-roller-kit-3step/paint-roller-kit-3step-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "손잡이에 연장봉을 원하는 길이(1~3단)로 조립하고 롤러 헤드를 끼웁니다.",
+        "롤러에 페인트를 고르게 묻혀 벽면 위쪽에서 아래로 'W'자 모양으로 펴 바릅니다.",
+        "높은 곳은 연장봉을 펼쳐 천장·벽 상단까지 칠합니다.",
+        "모서리·틈새는 삼각 브러시에 소량의 페인트를 묻혀 가장자리를 따라 마감합니다."
+      ],
+      "temuId": "605541933896554",
+      "temuUrl": "https://www.temu.com/kr/g-605541933896554.html",
+      "sourceTitle": "1세트 다기능 페인트 롤러 키트 롤러 브러시 + 3단 연장봉 + 삼각형 틈새 브러시 고밀도 브러시 헤드"
+    },
+    {
+      "id": "caulking-gun-newshark",
+      "category": "site",
+      "name": "NEWSHARK 베어링 유리 코킹 건 (360° 회전)",
+      "subtitle": "베어링 내장 · 360° 회전 바디 · 자동 코킹 정지 · 낙수 방지 · 고강도 금속",
+      "badge": "",
+      "price": 12900,
+      "originalPrice": 16900,
+      "costPrice": 6942,
+      "rating": 5.0,
+      "reviewCount": 3,
+      "soldCount": "196",
+      "summary": "금속 베어링을 내장해 밀고 당기는 힘이 부드러운 NEWSHARK 유리 코킹 건입니다. 바디가 360° 회전해 창틀·베란다·욕실 모서리처럼 좁은 공간에서도 각도에 맞게 사용할 수 있고, 자동 코킹 정지와 낙수 방지 기능으로 실리콘 낭비와 흘림을 줄입니다. 330ml 실리콘 카트리지와 호환됩니다.",
+      "highlights": [
+        "금속 베어링 내장 — 부드럽고 힘 덜 드는 코킹",
+        "360° 회전 바디로 좁은 각도에서도 편하게",
+        "자동 코킹 정지, 낙수 방지 구조",
+        "고강도 금속 + 알루미늄 바디",
+        "욕실·주방·창틀·베란다 실리콘 시공용",
+        "실사용 포인트: “마무리가 깔끔하고 쓰기 편합니다.”"
+      ],
+      "info": [
+        {
+          "label": "재질",
+          "value": "금속(알루미늄 바디)"
+        },
+        {
+          "label": "브랜드",
+          "value": "NEWSHARK"
+        },
+        {
+          "label": "기능",
+          "value": "360° 회전, 베어링, 자동 코킹 정지, 낙수 방지"
+        },
+        {
+          "label": "호환",
+          "value": "330ml / 300ml 실리콘 카트리지"
+        },
+        {
+          "label": "구동",
+          "value": "수동(전원 불필요)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "낙수방지 코킹 건 (오렌지)",
+        "베어링 코킹 건 (회색)"
+      ],
+      "images": [
+        "assets/products/caulking-gun-newshark/caulking-gun-newshark-01.jpg",
+        "assets/products/caulking-gun-newshark/caulking-gun-newshark-02.jpg",
+        "assets/products/caulking-gun-newshark/caulking-gun-newshark-03.jpg",
+        "assets/products/caulking-gun-newshark/caulking-gun-newshark-04.jpg",
+        "assets/products/caulking-gun-newshark/caulking-gun-newshark-05.jpg",
+        "assets/products/caulking-gun-newshark/caulking-gun-newshark-06.jpg",
+        "assets/products/caulking-gun-newshark/caulking-gun-newshark-07.jpg"
+      ],
+      "detailImages": [
+        "assets/products/caulking-gun-newshark/caulking-gun-newshark-02.jpg",
+        "assets/products/caulking-gun-newshark/caulking-gun-newshark-03.jpg",
+        "assets/products/caulking-gun-newshark/caulking-gun-newshark-04.jpg",
+        "assets/products/caulking-gun-newshark/caulking-gun-newshark-05.jpg",
+        "assets/products/caulking-gun-newshark/caulking-gun-newshark-06.jpg",
+        "assets/products/caulking-gun-newshark/caulking-gun-newshark-07.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "실리콘 카트리지 끝을 칼로 비스듬히 자르고 노즐을 끼운 뒤 코킹 건에 장착합니다.",
+        "방아쇠를 몇 번 당겨 플런저를 카트리지에 밀착시키고, 바디를 원하는 각도로 돌립니다.",
+        "노즐 끝을 이음부에 대고 방아쇠를 일정하게 당기며 천천히 이동합니다.",
+        "작업 후 방아쇠를 눌러 압력을 풀고, 남은 실리콘은 뚜껑으로 막아 보관합니다."
+      ],
+      "temuId": "607398920081398",
+      "temuUrl": "https://www.temu.com/kr/g-607398920081398.html",
+      "sourceTitle": "NEWSHARK 업그레이드된 베어링 유리 코킹 건, 360° 회전 가능한 고강도 수동 실란트 건, 노동력 절약 자동 코킹 정지"
+    },
+    {
+      "id": "foam-caulking-gun-metal",
+      "category": "site",
+      "name": "전문가용 폼 스프레이 코킹 건 (전체 금속)",
+      "subtitle": "전체 금속 트리거 펌프 · 분사량 미세 조절 · 간편 세척 · 단열·틈새 실링",
+      "badge": "",
+      "price": 8900,
+      "originalPrice": 11900,
+      "costPrice": 3518,
+      "rating": 4.7,
+      "reviewCount": 368,
+      "soldCount": "8.89만",
+      "summary": "전체 금속 트리거 펌프를 쓴 전문가용 폼 스프레이 코킹 건입니다. 방아쇠를 누르는 힘으로 분사량을 미세하게 조절하고, 노즐을 분리해 물로 간편하게 세척할 수 있습니다. 창문·문틀·배관 주위 틈새의 단열 실링, 거품 접착제(폼) 시공에 적합합니다.",
+      "highlights": [
+        "전체 금속 트리거 펌프 — 내구성과 미세 분사량 조절",
+        "간편 세척 구조(노즐 분리)",
+        "누출 방지 실링, 피스톤 밀착 구조",
+        "창틀·문틀·배관 틈새 단열 실링용",
+        "누적 판매 8.8만 개 이상",
+        "실사용 포인트: “분사량 조절이 세밀하게 가능해서 틈새 메우기나 단열 작업을 깔끔하게 마무리할 수 있습니다. 내구성도 튼튼해요.”"
+      ],
+      "info": [
+        {
+          "label": "재질",
+          "value": "금속(스테인리스 노즐), 플라스틱 그립"
+        },
+        {
+          "label": "구동",
+          "value": "수동 트리거식 (전원 불필요)"
+        },
+        {
+          "label": "용도",
+          "value": "폼 실런트/우레탄 폼 건타입 카트리지"
+        },
+        {
+          "label": "구성",
+          "value": "코킹 건 1개"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "은색 1개"
+      ],
+      "images": [
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-01.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-02.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-03.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-04.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-05.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-06.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-07.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-08.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-09.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-02.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-03.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-04.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-05.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-06.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-07.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-08.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-09.jpg",
+        "assets/products/foam-caulking-gun-metal/foam-caulking-gun-metal-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "폼 카트리지를 코킹 건에 끼우고 바닥의 나사를 살짝 풀어 잠근 뒤 캡을 엽니다.",
+        "방아쇠를 당겨 분사량 조절 노브로 거품 양을 조절합니다. 처음에는 작게 시작하세요.",
+        "틈새에 노즐을 넣고 방아쇠를 가볍게 눌러 거품을 필요한 양만큼 주입합니다.",
+        "사용 후 노즐·앞부분을 분리해 세척하고, 카트리지를 빼서 보관합니다."
+      ],
+      "temuId": "601099562112759",
+      "temuUrl": "https://www.temu.com/kr/g-601099562112759.html",
+      "sourceTitle": "전문가용 폼 스프레이 코킹 건, 전체 금속 트리거 펌프, 간편한 세척, 간편한 폼 생성, 효율적인 집수리용"
+    },
+    {
+      "id": "pu-foam-gun-newshark",
+      "category": "site",
+      "name": "NEWSHARK PU 팽창 폼 스프레이 건 (고강도)",
+      "subtitle": "스테인리스 노즐 · 분사량 조절 · 무세척 방식 · 단열·틈새 시공",
+      "badge": "",
+      "price": 13900,
+      "originalPrice": 17900,
+      "costPrice": 7461,
+      "rating": 4.8,
+      "reviewCount": 33,
+      "soldCount": "2,550",
+      "summary": "우레탄 팽창 폼(건타입)을 정밀하게 주입하는 NEWSHARK PU 폼 스프레이 건입니다. 고강도 바디에 스테인리스 노즐, 분사량 조절 노브를 갖춰 문틀·창틀·배관·틈새 단열 시공을 깔끔하게 마무리합니다. 흰색 노즐 팁 5개가 포함되어 막힘을 줄이고, 사용 후 세척제 없이 간편하게 관리할 수 있는 무세척 구조입니다.",
+      "highlights": [
+        "고강도 바디 + 스테인리스 노즐",
+        "분사량 미세 조절 노브",
+        "무세척 방식 — 사용 후 세척 부담 적음",
+        "흰색 노즐 팁 5개 포함",
+        "창·문틀·배관 틈새 단열 시공용",
+        "실사용 포인트: “매우 실용적이고 사용하기 쉽고 직관적이라 어려움 없이 사용할 수 있습니다.”"
+      ],
+      "info": [
+        {
+          "label": "재질",
+          "value": "금속, 플라스틱 (스테인리스 노즐)"
+        },
+        {
+          "label": "브랜드",
+          "value": "NEWSHARK"
+        },
+        {
+          "label": "구동",
+          "value": "수동(전원 불필요)"
+        },
+        {
+          "label": "구성",
+          "value": "폼 건 + 노즐 팁 5개"
+        },
+        {
+          "label": "용도",
+          "value": "우레탄 팽창 폼(건타입) 단열 실링"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "폼 스프레이 건 + 노즐팁 5개"
+      ],
+      "images": [
+        "assets/products/pu-foam-gun-newshark/pu-foam-gun-newshark-01.jpg",
+        "assets/products/pu-foam-gun-newshark/pu-foam-gun-newshark-02.jpg",
+        "assets/products/pu-foam-gun-newshark/pu-foam-gun-newshark-03.jpg",
+        "assets/products/pu-foam-gun-newshark/pu-foam-gun-newshark-04.jpg",
+        "assets/products/pu-foam-gun-newshark/pu-foam-gun-newshark-05.jpg"
+      ],
+      "detailImages": [
+        "assets/products/pu-foam-gun-newshark/pu-foam-gun-newshark-02.jpg",
+        "assets/products/pu-foam-gun-newshark/pu-foam-gun-newshark-03.jpg",
+        "assets/products/pu-foam-gun-newshark/pu-foam-gun-newshark-04.jpg",
+        "assets/products/pu-foam-gun-newshark/pu-foam-gun-newshark-05.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "폼 카트리지를 본체에 끼우고 노즐 팁을 앞쪽에 단단히 돌려 끼웁니다.",
+        "분사량 조절 노브를 돌려 거품 양을 1~3단계로 맞춥니다.",
+        "카트리지를 위로 향하게 들고 방아쇠를 눌러 틈새에 필요한 양만큼 주입합니다.",
+        "사용 후 카트리지를 분리하고 노브를 닫아 두면 다음 사용 시 그대로 쓸 수 있습니다."
+      ],
+      "temuId": "606239060794847",
+      "temuUrl": "https://www.temu.com/kr/g-606239060794847.html",
+      "sourceTitle": "전문가용 팽창 폼 스프레이 건, 고강도 PU 팽창 폼 건, 코킹 건, 스프레이 도포기, 가정 및 산업용"
+    },
+    {
+      "id": "paint-brush-set-5pcs",
+      "category": "site",
+      "name": "타피어형 페인트 브러시 5개 세트",
+      "subtitle": "합성모·나무 손잡이 · 5가지 사이즈 · 벽·캐비닛·창틀·울타리 도장용",
+      "badge": "",
+      "price": 11900,
+      "originalPrice": 15900,
+      "costPrice": 5664,
+      "rating": 4.9,
+      "reviewCount": 388,
+      "soldCount": "2.58만",
+      "summary": "끝이 비스듬하게 다듬어진 타피어형 합성모 브러시 5개 세트입니다. 나무 손잡이에 부드러운 합성모가 페인트를 고르게 머금고, 넓은 면부터 좁은 창틀·모서리까지 사이즈별로 골라 쓸 수 있습니다. 벽·캐비닛·울타리·창틀 등 디테일 도장에 좋습니다.",
+      "highlights": [
+        "타피어형 합성모 5개 세트(사이즈별)",
+        "나무 손잡이 + 합성모로 잔선·잔주름 적음",
+        "모서리·틈새 마감에 좋은 비스듬한 브러시 끝",
+        "벽·캐비닛·울타리·창틀 도장용",
+        "물·오일 기반 페인트 모두 사용 가능",
+        "실사용 포인트: “모서리 작업이나 롤러로 칠한 표면을 매끄럽게 다듬는 데 아주 좋은 브러시예요.”"
+      ],
+      "info": [
+        {
+          "label": "수량",
+          "value": "5개 세트"
+        },
+        {
+          "label": "재질",
+          "value": "나무 손잡이, 합성모(플라스틱 섬유)"
+        },
+        {
+          "label": "용도",
+          "value": "수성·유성 페인트, 바니시 도장"
+        },
+        {
+          "label": "상품 ID",
+          "value": "MK1993406"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "수량",
+      "options": [
+        "5개 세트"
+      ],
+      "images": [
+        "assets/products/paint-brush-set-5pcs/paint-brush-set-5pcs-01.jpg",
+        "assets/products/paint-brush-set-5pcs/paint-brush-set-5pcs-02.jpg",
+        "assets/products/paint-brush-set-5pcs/paint-brush-set-5pcs-03.jpg",
+        "assets/products/paint-brush-set-5pcs/paint-brush-set-5pcs-04.jpg",
+        "assets/products/paint-brush-set-5pcs/paint-brush-set-5pcs-05.jpg",
+        "assets/products/paint-brush-set-5pcs/paint-brush-set-5pcs-06.jpg",
+        "assets/products/paint-brush-set-5pcs/paint-brush-set-5pcs-07.jpg"
+      ],
+      "detailImages": [
+        "assets/products/paint-brush-set-5pcs/paint-brush-set-5pcs-02.jpg",
+        "assets/products/paint-brush-set-5pcs/paint-brush-set-5pcs-03.jpg",
+        "assets/products/paint-brush-set-5pcs/paint-brush-set-5pcs-04.jpg",
+        "assets/products/paint-brush-set-5pcs/paint-brush-set-5pcs-05.jpg",
+        "assets/products/paint-brush-set-5pcs/paint-brush-set-5pcs-06.jpg",
+        "assets/products/paint-brush-set-5pcs/paint-brush-set-5pcs-07.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "페인트를 붓에 1/3 정도만 묻힌 뒤 통 뚜껑 가장자리에 가볍게 털어냅니다.",
+        "넓은 면은 넓은 붓으로, 창틀·모서리는 좁은 붓으로 칠합니다.",
+        "타피어형 끝을 펴서 면과 평행하게 움직이며 붓 자국이 남지 않게 펴 줍니다.",
+        "사용 후 물 또는 신나로 씻은 뒤 브러시를 평평하게 말려 둡니다."
+      ],
+      "temuId": "601100646366456",
+      "temuUrl": "https://www.temu.com/kr/g-601100646366456.html",
+      "sourceTitle": "5개 페인트 브러시 세트, 타피어형 합성 브러시 모와 나무 손잡이, 벽·캐비닛·울타리·창틀 디테일링용"
+    },
+    {
+      "id": "paint-brush-set-12pcs",
+      "category": "site",
+      "name": "2인치 플랫 페인트 브러시 12개 세트",
+      "subtitle": "5.08cm 평붓 12개 · 나무 손잡이 · 금속 페룰 · 도장·공예·바니시용",
+      "badge": "가성비",
+      "price": 8900,
+      "originalPrice": 11900,
+      "costPrice": 3499,
+      "rating": 4.7,
+      "reviewCount": 384,
+      "soldCount": "6,598",
+      "summary": "5.08cm(2인치) 플랫 페인트 브러시 12개 세트입니다. 나무 손잡이와 금속 페룰을 갖춘 평붓으로, 페인트·바니시·목공 접착제 도포, 공예·벽 도장에 두루 씁니다. 12개가 들어 있어 때가 타면 바로 바꿔 쓰기 좋고, 여러 명이 함께 작업할 때도 편합니다.",
+      "highlights": [
+        "2인치(5.08cm) 플랫 브러시 12개",
+        "나무 손잡이 + 금속 페룰",
+        "페인트·바니시·접착제 도포, 공예용",
+        "다량 구성으로 막 쓰기·교체용으로 좋음",
+        "실사용 포인트: “가격이 저렴해서 부담 없이 막 쓰기 좋은 2인치 붓입니다. 가벼운 나무 손잡이라 그립감이 편해요.”"
+      ],
+      "info": [
+        {
+          "label": "수량",
+          "value": "12개"
+        },
+        {
+          "label": "크기",
+          "value": "5.08cm (2인치) 플랫"
+        },
+        {
+          "label": "재질",
+          "value": "나무 손잡이, 금속 페룰, 합성모"
+        },
+        {
+          "label": "상품 ID",
+          "value": "9KM0059KKG"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "수량",
+      "options": [
+        "2인치 × 12개"
+      ],
+      "images": [
+        "assets/products/paint-brush-set-12pcs/paint-brush-set-12pcs-01.jpg",
+        "assets/products/paint-brush-set-12pcs/paint-brush-set-12pcs-02.jpg",
+        "assets/products/paint-brush-set-12pcs/paint-brush-set-12pcs-03.jpg",
+        "assets/products/paint-brush-set-12pcs/paint-brush-set-12pcs-04.jpg",
+        "assets/products/paint-brush-set-12pcs/paint-brush-set-12pcs-05.jpg"
+      ],
+      "detailImages": [
+        "assets/products/paint-brush-set-12pcs/paint-brush-set-12pcs-02.jpg",
+        "assets/products/paint-brush-set-12pcs/paint-brush-set-12pcs-03.jpg",
+        "assets/products/paint-brush-set-12pcs/paint-brush-set-12pcs-04.jpg",
+        "assets/products/paint-brush-set-12pcs/paint-brush-set-12pcs-05.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "사용 전에 브러시 끝을 가볍게 물로 적셔 털어 두면 모가 가지런해집니다.",
+        "페인트를 브러시 길이의 1/3 정도만 묻혀 통 가장자리에 여분을 털어냅니다.",
+        "면에 일정한 방향으로 길게 펴 바르고, 마지막에는 붓을 세워 가볍게 쓸어 마감합니다.",
+        "사용 후 용제(물 또는 신나)로 씻어 페룰 쪽까지 깨끗이 하고 평평하게 말립니다."
+      ],
+      "temuId": "605500661947321",
+      "temuUrl": "https://www.temu.com/kr/g-605500661947321.html",
+      "sourceTitle": "12개 플랫 페인트 브러시 세트 | 5.08cm 나무 손잡이 금속 페인트 브러시 - 다용도 미술·공예·페인팅용"
+    },
+    {
+      "id": "edge-paint-brush",
+      "category": "site",
+      "name": "엣지 페인트 브러시 (색 분리 가이드 일체형)",
+      "subtitle": "가장자리 트리밍 · 모조 양모 브러시 · 색 분리 가드 · 파란색 · 벽·천장 도장",
+      "badge": "베스트",
+      "price": 5900,
+      "originalPrice": 7900,
+      "costPrice": 1204,
+      "rating": 4.7,
+      "reviewCount": 1861,
+      "soldCount": "13.2만",
+      "summary": "브러시 양옆의 가드(색 분리판)로 페인트가 칠하지 않는 면으로 번지지 않게 해 주는 엣지 페인트 브러시입니다. 벽과 천장이 만나는 모서리, 문틀·몰딩 가장자리를 마스킹 없이도 깔끔하게 칠할 수 있습니다. 모조 양모 브러시로 페인트가 고르게 펴지며, 파란색 플라스틱 가드는 분리해 씻어 재사용할 수 있습니다.",
+      "highlights": [
+        "가드(색 분리판) 일체형 — 모서리·천장 경계선 번짐 방지",
+        "마스킹 테이프 없이 가장자리 트리밍 가능",
+        "모조 양모 브러시로 페인트 흡수·도포 균일",
+        "벽·천장·문틀·몰딩·창틀 마감용",
+        "가드 분리 세척·재사용 가능",
+        "실사용 포인트: “페인트 모서리나 접합 부분을 칠할 때 별도 신경 없이 편리하게 사용할 수 있는 도구입니다. 적극 추천합니다.”"
+      ],
+      "info": [
+        {
+          "label": "재질",
+          "value": "목재(손잡이), 모조 양모, ABS"
+        },
+        {
+          "label": "색상",
+          "value": "파란색"
+        },
+        {
+          "label": "기능",
+          "value": "색 분리 가드 일체형 엣지 브러시"
+        },
+        {
+          "label": "상품 ID",
+          "value": "MB184666"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "색상",
+      "options": [
+        "블루"
+      ],
+      "images": [
+        "assets/products/edge-paint-brush/edge-paint-brush-01.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-02.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-03.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-04.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-05.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-06.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-07.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-08.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-09.jpg"
+      ],
+      "detailImages": [
+        "assets/products/edge-paint-brush/edge-paint-brush-02.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-03.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-04.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-05.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-06.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-07.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-08.jpg",
+        "assets/products/edge-paint-brush/edge-paint-brush-09.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "손잡이를 잡고 가드(색 분리판)를 벽면 끝에 맞춰 모서리에 댑니다.",
+        "브러시에 페인트를 소량 묻혀 가드 안쪽에 닿지 않게 가장자리를 따라 슬쩍 칠합니다.",
+        "가드를 밀면서 모서리·천장 경계선을 짧게 나눠 칠하면 번짐이 적습니다.",
+        "사용 후 가드를 분리해 물로 헹구고 브러시를 말려 다음 작업에 재사용합니다."
+      ],
+      "temuId": "601099604615200",
+      "temuUrl": "https://www.temu.com/kr/g-601099604615200.html",
+      "sourceTitle": "1개 파란색 실내 벽·지붕 페인트 브러시, 쉐이드 엣지 모조 양모 색상 분리 브러시, 라텍스 페인트 트림 엣지 분리기"
+    },
+    {
+      "id": "pipe-cutter-scissors-jrf",
+      "category": "hand",
+      "name": "JRF 산업용 금속판·PVC 파이프 커터 가위 (304 스테인리스)",
+      "subtitle": "304 스테인리스 날 · 금속판·PVC 파이프·가죽 절단 · 스프링 개폐 · 논슬립 그립",
+      "badge": "베스트",
+      "price": 9900,
+      "originalPrice": 12900,
+      "costPrice": 4004,
+      "rating": 4.8,
+      "reviewCount": 21065,
+      "soldCount": "46.6만",
+      "summary": "304 스테인리스 스틸 날을 쓴 산업용 전단 가위(JRF)입니다. 얇은 금속판, PVC 파이프, 플라스틱, 가죽, 케이블 등 다양한 재질을 스프링 개폐 방식으로 힘 들이지 않고 자릅니다. 오렌지색 논슬립 그립과 안전 잠금장치가 있고, 누적 판매 46만 개 이상·리뷰 2.1만 건의 스테디셀러입니다.",
+      "highlights": [
+        "304 스테인리스 스틸 날 — 녹슬지 않고 단단함",
+        "금속판·PVC 파이프·가죽·케이블 등 다용도 절단",
+        "스프링 개폐 방식으로 손목 부담 적음",
+        "논슬립 그립 + 안전 잠금장치",
+        "누적 판매 46.6만 개·리뷰 21,065건",
+        "실사용 포인트: “전문 산업용 전단, 스테인리스 스틸 가위 강력하고 튼튼하게 잘 만들었네요. 가격 대비 성능이 뛰어나 추천합니다.”"
+      ],
+      "info": [
+        {
+          "label": "재질",
+          "value": "304 스테인리스 스틸"
+        },
+        {
+          "label": "브랜드",
+          "value": "JRF"
+        },
+        {
+          "label": "모델",
+          "value": "JRF-B0304A / B0305A"
+        },
+        {
+          "label": "용도",
+          "value": "금속판·PVC 파이프·플라스틱·가죽·케이블 절단"
+        },
+        {
+          "label": "개폐 방식",
+          "value": "스프링식"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "모델",
+      "options": [
+        "B0304A",
+        "B0305A"
+      ],
+      "images": [
+        "assets/products/pipe-cutter-scissors-jrf/pipe-cutter-scissors-jrf-01.jpg",
+        "assets/products/pipe-cutter-scissors-jrf/pipe-cutter-scissors-jrf-02.jpg",
+        "assets/products/pipe-cutter-scissors-jrf/pipe-cutter-scissors-jrf-03.jpg",
+        "assets/products/pipe-cutter-scissors-jrf/pipe-cutter-scissors-jrf-04.jpg",
+        "assets/products/pipe-cutter-scissors-jrf/pipe-cutter-scissors-jrf-05.jpg",
+        "assets/products/pipe-cutter-scissors-jrf/pipe-cutter-scissors-jrf-06.jpg",
+        "assets/products/pipe-cutter-scissors-jrf/pipe-cutter-scissors-jrf-07.jpg"
+      ],
+      "detailImages": [
+        "assets/products/pipe-cutter-scissors-jrf/pipe-cutter-scissors-jrf-02.jpg",
+        "assets/products/pipe-cutter-scissors-jrf/pipe-cutter-scissors-jrf-03.jpg",
+        "assets/products/pipe-cutter-scissors-jrf/pipe-cutter-scissors-jrf-04.jpg",
+        "assets/products/pipe-cutter-scissors-jrf/pipe-cutter-scissors-jrf-05.jpg",
+        "assets/products/pipe-cutter-scissors-jrf/pipe-cutter-scissors-jrf-06.jpg",
+        "assets/products/pipe-cutter-scissors-jrf/pipe-cutter-scissors-jrf-07.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "안전 잠금장치를 풀고 가위 날을 벌립니다.",
+        "자르려는 파이프·금속판을 날 안쪽 깊숙이 끼웁니다.",
+        "손잡이를 '꽉' 쥐어 날을 닫으며 자릅니다. 두꺼운 재질은 여러 번 나눠 자릅니다.",
+        "사용 후 날을 닦고 안전 잠금장치를 잠가 보관합니다."
+      ],
+      "temuId": "601099512073661",
+      "temuUrl": "https://www.temu.com/kr/g-601099512073661.html",
+      "sourceTitle": "JRF 가위 금속판 절단기 PVC 파이프 커터 전문 산업용 가위 (304 스테인리스)"
+    },
+    {
+      "id": "tool-set-108pcs",
+      "category": "hand",
+      "name": "108피스 수공구 세트 (소켓 렌치·드라이버)",
+      "subtitle": "크롬 바나듐 강 · 108피스 · 정밀 라쳇 렌치 · 소켓·비트 · 블랙 박스 수납",
+      "badge": "",
+      "price": 75900,
+      "originalPrice": 95900,
+      "costPrice": 45809,
+      "rating": 5.0,
+      "reviewCount": 1,
+      "soldCount": "31",
+      "summary": "크롬 바나듐 강 소켓과 비트, 정밀 라쳇 렌치, 드라이버를 한 박스에 정리한 108피스 수공구 세트입니다. 가정 수리부터 자동차·기계 정비까지 필요한 사이즈가 골고루 들어 있고, 블랙 박스 수납 케이스로 부품을 칸별로 정리할 수 있습니다. 가정·차량용으로 두루 쓰기 좋은 만능 세트입니다.",
+      "highlights": [
+        "108피스 — 소켓·라쳇 렌치·드라이버·비트 올인원",
+        "크롬 바나듐 강(CR-V) 소재로 내구성",
+        "정밀 라쳇 렌치 포함",
+        "블랙 수납 케이스로 칸별 정리",
+        "가정·자동차·기계 수리용",
+        "실사용 포인트: “배송도 빠르고 상품 만족합니다.”"
+      ],
+      "info": [
+        {
+          "label": "구성",
+          "value": "108피스"
+        },
+        {
+          "label": "소재",
+          "value": "크롬 바나듐 강 (CR-V)"
+        },
+        {
+          "label": "포함",
+          "value": "소켓·라쳇 렌치·드라이버·비트·케이스"
+        },
+        {
+          "label": "용도",
+          "value": "자동차·기계·가정 수리"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "108피스 블랙 박스 세트"
+      ],
+      "images": [
+        "assets/products/tool-set-108pcs/tool-set-108pcs-01.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-02.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-03.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-04.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-05.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-06.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-07.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-08.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-09.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/tool-set-108pcs/tool-set-108pcs-02.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-03.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-04.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-05.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-06.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-07.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-08.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-09.jpg",
+        "assets/products/tool-set-108pcs/tool-set-108pcs-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "케이스를 열어 필요한 소켓·비트를 크기 표시에 맞게 골라냅니다.",
+        "라쳇 렌치에 소켓을 끼우고 방향 레버로 조임/풀림을 설정합니다.",
+        "볼트에 소켓을 완전히 끼운 뒤 손잡이를 회전시켜 작업합니다. 힘든 볼트는 비트 드라이버를 함께 사용하세요.",
+        "사용 후 각 부품을 제자리에 끼워 케이스에 정리합니다."
+      ],
+      "temuId": "607428347283771",
+      "temuUrl": "https://www.temu.com/kr/g-607428347283771.html",
+      "sourceTitle": "108피스 수공구 세트, 소켓 렌치, 산업 및 자동차 수리 드라이버 세트, 소켓 포함 정밀 라쳇 렌치"
+    },
+    {
+      "id": "claw-hammer-airaj",
+      "category": "hand",
+      "name": "AIRAJ 고탄소강 클로 해머 (장도리)",
+      "subtitle": "탄소강 단조 · 50HRC · 이중 슬롯(긴못·짧은못) · 사각 충격면 · 미끄럼 방지 그립",
+      "badge": "베스트",
+      "price": 8900,
+      "originalPrice": 11900,
+      "costPrice": 3781,
+      "rating": 4.8,
+      "reviewCount": 1095,
+      "soldCount": "2.48만",
+      "summary": "AIRAJ의 고탄소강 클로 해머(장도리)입니다. 열처리로 경도 50HRC를 맞춘 단조 헤드에 긴 못·짧은 못을 모두 뽑을 수 있는 이중 슬롯과 자석 홈이 있어 못을 손으로 잡지 않고도 박을 수 있습니다. 반대쪽은 사각 충격면으로 되어 있어 망치 대용으로도 쓸 수 있습니다. 미끄럼 방지 그립으로 힘을 안정적으로 전달합니다.",
+      "highlights": [
+        "고탄소강 단조 헤드 최대 50HRC",
+        "이중 슬롯 — 긴 못·짧은 못 모두 뽑기 가능",
+        "자석 홈으로 못을 끼워 한 손 타격",
+        "사각 충격면(망치 대용) 겸용",
+        "미끄럼 방지 TPR 그립, 숏/롱 손잡이 선택",
+        "실사용 포인트: “측면 슬롯에 못을 끼우면 자석으로 달라붙어 못을 손으로 잡지 않고 박을 수 있어요. 그립감도 훌륭합니다.”"
+      ],
+      "info": [
+        {
+          "label": "재질",
+          "value": "고탄소강(단조), TPR 그립"
+        },
+        {
+          "label": "경도",
+          "value": "약 50HRC"
+        },
+        {
+          "label": "기능",
+          "value": "이중 슬롯, 자석 홈, 사각 충격면"
+        },
+        {
+          "label": "브랜드",
+          "value": "AIRAJ"
+        },
+        {
+          "label": "옵션",
+          "value": "숏/롱 손잡이 (모델 선택)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "모델",
+      "options": [
+        "숏 손잡이",
+        "롱 손잡이"
+      ],
+      "images": [
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-01.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-02.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-03.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-04.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-05.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-06.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-07.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-08.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-09.jpg"
+      ],
+      "detailImages": [
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-02.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-03.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-04.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-05.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-06.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-07.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-08.jpg",
+        "assets/products/claw-hammer-airaj/claw-hammer-airaj-09.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "타격할 면에 못을 대고, 자석 홈에 못을 끼우면 한 손으로도 못을 세울 수 있습니다.",
+        "못 머리를 헤드 타격면으로 수직으로 내려쳐 박습니다.",
+        "뽑을 때는 클로(갈고리)를 못 머리 아래로 밀어 넣고 손잡이를 뒤로 당깁니다.",
+        "사용 후 헤드에 묻은 먼지·녹을 닦고 기름을 살짝 발라 보관합니다."
+      ],
+      "temuId": "601099540984656",
+      "temuUrl": "https://www.temu.com/kr/g-601099540984656.html",
+      "sourceTitle": "AIRAJ 고탄소강 클로 해머 - 내구성 있고 산업 및 가정용으로 안전한 미끄럼 방지 그립, 숏 또는 롱 손잡이"
+    },
+    {
+      "id": "rubber-mallet-sike",
+      "category": "hand",
+      "name": "SIKE 비반동 고무 망치 (타일·바닥 설치용)",
+      "subtitle": "비반동 고무 헤드 · 타일·마루·조립 설치 · 표면 무손상 · 미끄럼 방지 그립",
+      "badge": "인기",
+      "price": 12900,
+      "originalPrice": 16900,
+      "costPrice": 6591,
+      "rating": 4.8,
+      "reviewCount": 1369,
+      "soldCount": "4.36만",
+      "summary": "쇠망치 대신 써서 표면에 흠집을 내지 않는 SIKE 비반동 고무 망치입니다. 고무 헤드가 충격을 부드럽게 흡수해 타일·바닥재·마루·가구 조립 시 자재가 깨지거나 찍히지 않습니다. 무거운 헤드와 미끄럼 방지 그립으로 적은 힘으로도 충격을 전달합니다.",
+      "highlights": [
+        "비반동 고무 헤드 — 충격 흡수, 표면 무손상",
+        "타일·마루·바닥재·가구 조립 설치용",
+        "무거운 헤드 + 미끄럼 방지 그립",
+        "누적 판매 4.36만 개·평점 4.8",
+        "실사용 포인트: “가성비 좋고 튼튼합니다. 품질과 가격 모두 좋은 제품입니다.”"
+      ],
+      "info": [
+        {
+          "label": "재질",
+          "value": "고무 헤드, 강철 코어, TPR 그립"
+        },
+        {
+          "label": "브랜드",
+          "value": "SIKE"
+        },
+        {
+          "label": "헤드 무게",
+          "value": "≤1.5kg"
+        },
+        {
+          "label": "용도",
+          "value": "타일·바닥재·마루·조립 설치"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "고무 망치 1개"
+      ],
+      "images": [
+        "assets/products/rubber-mallet-sike/rubber-mallet-sike-01.jpg",
+        "assets/products/rubber-mallet-sike/rubber-mallet-sike-02.jpg",
+        "assets/products/rubber-mallet-sike/rubber-mallet-sike-03.jpg",
+        "assets/products/rubber-mallet-sike/rubber-mallet-sike-04.jpg",
+        "assets/products/rubber-mallet-sike/rubber-mallet-sike-05.jpg",
+        "assets/products/rubber-mallet-sike/rubber-mallet-sike-06.jpg"
+      ],
+      "detailImages": [
+        "assets/products/rubber-mallet-sike/rubber-mallet-sike-02.jpg",
+        "assets/products/rubber-mallet-sike/rubber-mallet-sike-03.jpg",
+        "assets/products/rubber-mallet-sike/rubber-mallet-sike-04.jpg",
+        "assets/products/rubber-mallet-sike/rubber-mallet-sike-05.jpg",
+        "assets/products/rubber-mallet-sike/rubber-mallet-sike-06.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "타일·마루를 붙인 자리에 고무 헤드를 수직으로 맞댑니다.",
+        "헤드 무게를 이용해 손목으로 가볍게 튕기듯 내려쳐 자리를 고릅니다.",
+        "레벨링 클립·스페이서가 있는 경우 주변을 고르게 두드려 수평을 맞춥니다.",
+        "사용 후 헤드의 모래·시멘트를 털어내고 보관합니다."
+      ],
+      "temuId": "601101067350276",
+      "temuUrl": "https://www.temu.com/kr/g-601101067350276.html",
+      "sourceTitle": "SIKE 2025 신형 설치 망치, 비반동 고무 망치, 표면 손상 없는 설치 도구, 바닥 타일 설치 망치"
+    },
+    {
+      "id": "screwdriver-set-43pcs",
+      "category": "hand",
+      "name": "AMARTISAN 43피스 자석 드라이버 세트",
+      "subtitle": "슬롯·십자·육각·별·정밀 드라이버 · 자석 비트 · 43피스 · 블루 케이스",
+      "badge": "베스트",
+      "price": 22900,
+      "originalPrice": 28900,
+      "costPrice": 13758,
+      "rating": 4.9,
+      "reviewCount": 1931,
+      "soldCount": "6.72만",
+      "summary": "가정·전자제품·자동차 수리에 필요한 드라이버와 비트를 43피스로 담은 AMARTISAN 자석 드라이버 세트입니다. 슬롯·십자·육각·별(토크스) 드라이버와 정밀 드라이버, 비트 홀더가 들어 있고 자석 처리로 비트가 잘 붙습니다. 길고 짧은 드라이버를 함께 써 좁은 곳·깊은 곳 모두 대응합니다.",
+      "highlights": [
+        "43피스 — 슬롯·십자·육각·별 드라이버 + 비트",
+        "자석 처리로 비트 탈락이 적음",
+        "자석 제거 도구(비트 픽업) 포함",
+        "정밀 드라이버 포함 — 전자제품·안경 수리",
+        "누적 판매 6.72만 개·평점 4.9",
+        "실사용 포인트: “여러 가지 다양한 드라이버가 가득 들어 있어 필요한 것이 모두 있어요. 크기별·모양별로 있어 좋습니다.”"
+      ],
+      "info": [
+        {
+          "label": "구성",
+          "value": "43피스 (드라이버 + 비트 + 자석 도구)"
+        },
+        {
+          "label": "소재",
+          "value": "크롬 바나듐 강 (CR-V)"
+        },
+        {
+          "label": "색상",
+          "value": "파란색 케이스"
+        },
+        {
+          "label": "브랜드",
+          "value": "AMARTISAN"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "43피스 세트 (블루)"
+      ],
+      "images": [
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-01.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-02.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-03.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-04.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-05.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-06.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-07.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-08.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-09.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-02.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-03.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-04.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-05.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-06.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-07.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-08.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-09.jpg",
+        "assets/products/screwdriver-set-43pcs/screwdriver-set-43pcs-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "케이스에서 작업에 맞는 드라이버 또는 비트를 골라 손잡이 홀더에 끼웁니다.",
+        "비트가 자석으로 고정됐는지 확인하고 나사 머리에 맞춰 대세요.",
+        "나사를 조이거나 풀 때 손목을 일직선으로 유지하고 손잡이 중앙을 힘 있게 누릅니다.",
+        "사용 후 비트와 드라이버를 케이스 제자리에 끼워 보관합니다."
+      ],
+      "temuId": "601102573667753",
+      "temuUrl": "https://www.temu.com/kr/g-601102573667753.html",
+      "sourceTitle": "AMARTISAN 43피스 자석 드라이버 세트 (슬롯·십자·육각·별·정밀 드라이버 포함) 및 자석 제거 도구 (블루)"
+    },
+    {
+      "id": "ratchet-screwdriver-12in1",
+      "category": "hand",
+      "name": "AIRAJ 12-in-1 래칫 스크루드라이버 세트",
+      "subtitle": "12가지 비트 · 래칫 손잡이 · 길이 조절 · 좁은 공간 수리 · CR-V 강철",
+      "badge": "가성비",
+      "price": 8900,
+      "originalPrice": 11900,
+      "costPrice": 3580,
+      "rating": 4.8,
+      "reviewCount": 608,
+      "soldCount": "3.96만",
+      "summary": "12가지 비트가 손잡이 안에 들어 있는 AIRAJ 12-in-1 래칫 스크루드라이버 세트입니다. 래칫 기능으로 손목을 비틀지 않고 왕복 동작만으로 나사를 조이거나 풀 수 있고, 비트를 앞뒤로 꺼내 길이를 조절해 좁은 공간에서도 쓸 수 있습니다. 십자·일자·매화(별)·사각 비트를 CR-V 강철로 만들었습니다.",
+      "highlights": [
+        "12-in-1 래칫 스크루드라이버 (십자·일자·별·사각)",
+        "래칫 기능으로 적은 힘으로 조이고 풀기",
+        "비트 길이 조절 — 좁은 공간·깊은 곳 대응",
+        "CR-V 강철 비트, 손잡이 안에 비트 수납",
+        "누적 판매 3.96만 개·평점 4.8",
+        "실사용 포인트: “손잡이가 커서 잡기 편하고, 래칫 방식이라 조일 때나 풀 때 모두 잘 됩니다.”"
+      ],
+      "info": [
+        {
+          "label": "구성",
+          "value": "12종 비트 + 래칫 손잡이"
+        },
+        {
+          "label": "재질",
+          "value": "크롬 바나듐 강 (CR-V), PP/TPR 그립"
+        },
+        {
+          "label": "브랜드",
+          "value": "AIRAJ"
+        },
+        {
+          "label": "기능",
+          "value": "래칫(정/역), 길이 조절, 비트 수납"
+        },
+        {
+          "label": "모델",
+          "value": "12-in-1"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "모델",
+      "options": [
+        "12-in-1"
+      ],
+      "images": [
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-01.jpg",
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-02.jpg",
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-03.jpg",
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-04.jpg",
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-05.jpg",
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-06.jpg",
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-07.jpg",
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-02.jpg",
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-03.jpg",
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-04.jpg",
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-05.jpg",
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-06.jpg",
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-07.jpg",
+        "assets/products/ratchet-screwdriver-12in1/ratchet-screwdriver-12in1-08.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "손잡이 뒤쪽 캡을 열어 원하는 비트를 꺼내 앞쪽 홀더에 끼웁니다.",
+        "손잡이 옆 레버로 회전 방향(시계/반시계)을 고릅니다.",
+        "비트를 나사에 맞춰 대고 손잡이를 왕복 회전시켜 조이거나 풉니다.",
+        "좁은 곳은 비트를 홀더에 얕게 끼워 길이를 줄여 사용합니다."
+      ],
+      "temuId": "601100271474593",
+      "temuUrl": "https://www.temu.com/kr/g-601100271474593.html",
+      "sourceTitle": "12 in 1 래칫 스크루드라이버 세트 수동 공구 십자/일자/매화/사각 다용도 드릴 비트 짧은 손잡이 스크루드라이버"
+    },
+    {
+      "id": "socket-wrench-set-50-63-226",
+      "category": "hand",
+      "name": "50/63/226피스 자동차 수리 소켓 렌치 세트",
+      "subtitle": "1/2·1/4·3/8인치 라쳇 렌치 · SAE·미터법 소켓 · 크롬 바나듐 강 · 블랙/오렌지 케이스",
+      "badge": "",
+      "price": 16900,
+      "originalPrice": 21900,
+      "costPrice": 10116,
+      "rating": 4.4,
+      "reviewCount": 159,
+      "soldCount": "2.03만",
+      "summary": "자동차·기계 정비용 소켓 렌치 세트로 50피스·63피스·226피스 세 가지 구성 중 고를 수 있습니다. 1/2·1/4·3/8인치 라쳇 렌치와 SAE·미터법 소켓, 비트가 크롬 바나듐 강으로 만들어졌고 블랙/오렌지 케이스에 정리되어 있습니다. 기본 50피스 구성은 가정 수리·차량 관리에 충분한 사이즈를 담았습니다.",
+      "highlights": [
+        "50 / 63 / 226피스 구성 선택",
+        "1/2·1/4·3/8인치 라쳇 렌치 포함",
+        "SAE(인치)·미터법 소켓 겸용",
+        "크롬 바나듐 강 소재, 블랙/오렌지 케이스",
+        "자동차·기계·가정 수리용",
+        "실사용 포인트: “잘 쓰겠습니다. 좋은 물건 잘 받았습니다.”"
+      ],
+      "info": [
+        {
+          "label": "구성",
+          "value": "50피스 / 63피스 / 226피스"
+        },
+        {
+          "label": "소재",
+          "value": "크롬 바나듐 강 (CR-V)"
+        },
+        {
+          "label": "드라이브",
+          "value": "1/2 · 1/4 · 3/8인치"
+        },
+        {
+          "label": "규격",
+          "value": "SAE + 미터법"
+        },
+        {
+          "label": "용도",
+          "value": "자동차·기계·가정 수리"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "블랙 50피스",
+        "오렌지 63피스",
+        "블랙 226피스"
+      ],
+      "images": [
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-01.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-02.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-03.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-04.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-05.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-06.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-07.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-08.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-09.jpg"
+      ],
+      "detailImages": [
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-02.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-03.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-04.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-05.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-06.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-07.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-08.jpg",
+        "assets/products/socket-wrench-set-50-63-226/socket-wrench-set-50-63-226-09.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "케이스에서 사용할 사이즈의 소켓과 라쳇 렌치를 꺼냅니다.",
+        "라쳇 렌치에 소켓을 단단히 끼우고 방향 레버로 잠김/풀림을 설정합니다.",
+        "볼트·너트에 소켓을 수직으로 끼운 뒤 손잡이를 회전시켜 풀거나 조입니다.",
+        "작업 후 각 소켓을 케이스 제자리에 끼워 정리합니다."
+      ],
+      "temuId": "605866891803246",
+      "temuUrl": "https://www.temu.com/kr/g-605866891803246.html",
+      "sourceTitle": "새롭게 업그레이드된 50/63/226pcs 차량 수리 도구 세트, 라쳇 렌치 1/2·1/4·3/8인치 SAE 미터법 소켓 렌치 세트"
+    },
+    {
+      "id": "auto-adjust-wrench-3pcs",
+      "category": "hand",
+      "name": "다용도 자동 조임 렌치 3종 세트",
+      "subtitle": "3-17mm·8-24mm 자동 조임 · 이중 헤드 · 고탄소강 5mm · 휴대용 핸들 3개",
+      "badge": "",
+      "price": 8900,
+      "originalPrice": 11900,
+      "costPrice": 3590,
+      "rating": 4.8,
+      "reviewCount": 235,
+      "soldCount": "7,437",
+      "summary": "렌치를 일일이 사이즈별로 바꿔 끼우지 않아도 되는 자동 조임 렌치 3종 세트입니다. 3~17mm와 8~24mm 사이즈의 육각·너트를 헤드에 끼워 돌리기만 하면 자동으로 조여지며, 이중 헤드 디자인으로 두 가지 크기를 겸합니다. 5mm 두께 고탄소강으로 만들었고 3개가 한 세트, 휴대용 핸들까지 포함됩니다.",
+      "highlights": [
+        "3-17mm·8-24mm 너트 자동 조임 — 사이즈 교체 불필요",
+        "이중 헤드 디자인으로 두 가지 규격 겸용",
+        "5mm 두께 고탄소강, 견고한 내구성",
+        "3개 세트 + 휴대용 핸들 포함",
+        "가정 수리·배관·자전거·자동차 정비용",
+        "실사용 포인트: “사용해 봤는데 잘 됩니다. 꽉 조여지고 편리합니다.”"
+      ],
+      "info": [
+        {
+          "label": "구성",
+          "value": "자동 조임 렌치 3개 + 휴대용 핸들"
+        },
+        {
+          "label": "소재",
+          "value": "고탄소강 (5mm 두께)"
+        },
+        {
+          "label": "적용 사이즈",
+          "value": "3-17mm / 8-24mm 등"
+        },
+        {
+          "label": "기능",
+          "value": "자동 조임, 이중 헤드"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "3개 세트 + 핸들"
+      ],
+      "images": [
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-01.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-02.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-03.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-04.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-05.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-06.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-07.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-08.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-09.jpg"
+      ],
+      "detailImages": [
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-02.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-03.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-04.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-05.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-06.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-07.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-08.jpg",
+        "assets/products/auto-adjust-wrench-3pcs/auto-adjust-wrench-3pcs-09.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "너트 크기에 맞는 헤드를 골라 렌치에 끼웁니다.",
+        "너트에 헤드를 끼우고 손잡이를 시계 방향으로 돌리면 자동으로 조여집니다.",
+        "풀 때는 반대 방향으로 돌리세요. 좁은 곳은 휴대용 핸들을 이용합니다.",
+        "사용 후 헤드에 묻은 기름·먼지를 닦아 보관합니다."
+      ],
+      "temuId": "606279795894806",
+      "temuUrl": "https://www.temu.com/kr/g-606279795894806.html",
+      "sourceTitle": "3pcs 세트 - 다용도 자동 조임 렌치 세트, 다기능 블랙 렌치, 조절 가능한 자동 조임 이중 헤드 디자인"
+    },
+    {
+      "id": "clamp-meter-uni-t-ut202a",
+      "category": "electro",
+      "name": "UNI-T UT202A+ 디지털 클램프 미터 (600A, True RMS)",
+      "subtitle": "6000카운트 · True RMS · 600A AC 전류 · NCV · 커패시턴스·주파수 · 백라이트",
+      "badge": "브랜드",
+      "price": 46900,
+      "originalPrice": 59900,
+      "costPrice": 28187,
+      "rating": 4.9,
+      "reviewCount": 717,
+      "soldCount": "6,280",
+      "summary": "UNI-T UT202A+는 600A AC 전류를 클램프로 비접촉 측정하는 6000카운트 True RMS 디지털 클램프 미터입니다. AC/DC 전압, 저항, 커패시턴스(60mF), 주파수, 연속성, 다이오드, NCV(비접촉 전압)와 활선 테스트를 지원하며, 28mm 조오와 백라이트 LCD, 데이터 홀드·MAX/MIN·REL 기능을 갖췄습니다. CAT III 300V / CAT II 600V 안전 등급으로 전기 점검·배전반·가전 수리에 적합합니다.",
+      "highlights": [
+        "UNI-T 정품 — 6000카운트 True RMS",
+        "AC 600A 클램프 전류 + AC/DC 전압·저항·커패시턴스·주파수",
+        "NCV 비접촉 전압 감지 + 활선(LIVE) 테스트",
+        "28mm 조오, 백라이트 LCD, 데이터 홀드·MAX/MIN·REL",
+        "CAT III 300V / CAT II 600V, 215×63×36mm",
+        "실사용 포인트: “정확도가 검증된 제품이고 휴대용 케이스가 포함되어 좋습니다.”"
+      ],
+      "info": [
+        {
+          "label": "디스플레이",
+          "value": "6000카운트 LCD (백라이트)"
+        },
+        {
+          "label": "AC 전류",
+          "value": "6A / 60A / 600A (±2%+10)"
+        },
+        {
+          "label": "전압",
+          "value": "AC 600V / DC 600V"
+        },
+        {
+          "label": "기타 측정",
+          "value": "저항 60MΩ, 커패시턴스 60mF, 주파수, 연속성, 다이오드"
+        },
+        {
+          "label": "기능",
+          "value": "True RMS, NCV, 활선 테스트, MAX/MIN, 데이터 홀드, REL"
+        },
+        {
+          "label": "전원",
+          "value": "AAA 건전지 2개 (미포함, R03)"
+        },
+        {
+          "label": "안전등급",
+          "value": "CAT III 300V / CAT II 600V, CE-LVD·CE-EMC·CE-RoHS"
+        },
+        {
+          "label": "크기",
+          "value": "215 × 63 × 36mm, 약 248g"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "모델",
+      "options": [
+        "UT202A+"
+      ],
+      "images": [
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-01.jpg",
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-02.jpg",
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-03.jpg",
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-04.jpg",
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-05.jpg",
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-06.jpg",
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-07.jpg",
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-02.jpg",
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-03.jpg",
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-04.jpg",
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-05.jpg",
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-06.jpg",
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-07.jpg",
+        "assets/products/clamp-meter-uni-t-ut202a/clamp-meter-uni-t-ut202a-08.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "뒤쪽 덮개를 열고 AAA 건전지 2개를 넣은 뒤 다이얼을 원하는 측정 모드로 돌립니다.",
+        "AC 전류 측정: 조오를 열어 전선 1가닥만 감싸고(두 가닥 이상 감으면 오차 발생) 값을 읽습니다.",
+        "전압·저항 측정: 테스트 리드를 COM·INPUT 단자에 꽂고 측정 부위에 접촉합니다.",
+        "NCV 모드에서는 조오 상단을 전선 가까이 대 비접촉으로 전압 유무를 확인한 뒤, 사용 후 다이얼을 OFF로 돌립니다."
+      ],
+      "temuId": "601099738950109",
+      "temuUrl": "https://www.temu.com/kr/g-601099738950109.html",
+      "sourceTitle": "UNI-T UT202A+ 디지털 클램프 멀티미터 6000 카운트, True RMS AC/DC 전압·AC 전류·저항·커패시턴스·주파수·NCV 감지"
+    },
+    {
+      "id": "clamp-meter-st181-b15",
+      "category": "electro",
+      "name": "ANENG ST181 클램프 미터 + B15 전압 테스터 펜 세트",
+      "subtitle": "4000카운트 · AC 400A · NCV · 커패시턴스·주파수 · B15 비접촉 전압 펜(24-250V) 포함",
+      "badge": "세트",
+      "price": 19900,
+      "originalPrice": 25900,
+      "costPrice": 11637,
+      "rating": 4.8,
+      "reviewCount": 223,
+      "soldCount": "2,531",
+      "summary": "ANENG ST181 클램프 미터와 B15 비접촉 전압 테스터 펜을 함께 담은 슈퍼 콤비네이션 세트입니다. ST181은 4000카운트 클램프 미터로 AC 400A까지 전류를 측정하고 AC/DC 전압·저항·주파수·커패시턴스·다이오드·NCV·라인 브레이크포인트 점검을 지원합니다. B15 펜은 24~250V 비접촉 전압 감지와 소리·빛 알람으로 콘센트·배선 점검을 돕습니다.",
+      "highlights": [
+        "ST181 클램프 미터 + B15 전압 테스터 펜 세트",
+        "AC 400A 클램프 전류, 4000카운트, 백라이트·데이터 홀드",
+        "NCV·라인 브레이크포인트 점검, 주파수·커패시턴스·저항",
+        "B15 펜: 24~250V 비접촉 전압 감지, 소리·빛 알람",
+        "보관 파우치 포함 (배터리 AAA 별매)",
+        "실사용 포인트: “가방에서 꺼내자마자 바로 사용할 수 있는 훌륭한 키트입니다. 설명서도 읽기 쉽습니다.”"
+      ],
+      "info": [
+        {
+          "label": "ST181",
+          "value": "4000카운트, AC 400A, AC/DC 전압, 저항, 주파수, 커패시턴스, NCV"
+        },
+        {
+          "label": "B15 펜",
+          "value": "비접촉 AC 24~250V, LED·버저 알람"
+        },
+        {
+          "label": "소재",
+          "value": "ABS"
+        },
+        {
+          "label": "전원",
+          "value": "AAA 건전지 2개 (미포함)"
+        },
+        {
+          "label": "구성",
+          "value": "ST181 클램프 미터 + B15 펜 + 테스트 리드 + 파우치"
+        },
+        {
+          "label": "인증",
+          "value": "CE-LVD, CE-RoHS, CE-EMC(Electric)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "ST181 + B15 측정펜 세트"
+      ],
+      "images": [
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-01.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-02.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-03.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-04.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-05.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-06.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-07.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-08.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-09.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-02.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-03.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-04.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-05.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-06.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-07.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-08.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-09.jpg",
+        "assets/products/clamp-meter-st181-b15/clamp-meter-st181-b15-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "ST181과 B15에 AAA 건전지 2개를 각각 넣습니다.",
+        "ST181 다이얼을 AC 전류 모드로 돌려 조오에 전선 1가닥만 물려 전류를 측정합니다.",
+        "B15 펜 끝을 콘센트·전선에 가까이 대어 소리·불빛으로 활선(전압) 유무를 확인합니다.",
+        "전압·저항 측정 시 테스트 리드를 꽂고, 사용 후 다이얼을 OFF로 돌려 보관합니다."
+      ],
+      "temuId": "605623890623058",
+      "temuUrl": "https://www.temu.com/kr/g-605623890623058.html",
+      "sourceTitle": "다양한 패키지 선택 가능 클램프 멀티미터 ST181과 측정펜 B15의 슈퍼 콤비네이션 - 백라이트 디스플레이"
+    },
+    {
+      "id": "battery-tester-bt168",
+      "category": "electro",
+      "name": "BT-168 범용 배터리 테스터 (AA·AAA·C·D·9V)",
+      "subtitle": "아날로그 바늘식 · GOOD/LOW/REPLACE 3구간 · 건전지 잔량 확인 · 버튼셀 대응",
+      "badge": "베스트",
+      "price": 7900,
+      "originalPrice": 10900,
+      "costPrice": 2277,
+      "rating": 4.8,
+      "reviewCount": 10117,
+      "soldCount": "45.1만",
+      "summary": "집에 굴러다니는 건전지의 잔량을 한눈에 알려 주는 BT-168 배터리 테스터입니다. AA·AAA·C·D·9V·1.5V 버튼셀을 끼우고 바늘 위치로 GOOD / LOW / REPLACE 구간을 바로 확인합니다. 배터리 자체 전원 없이 피측정 건전지로 동작하며, 누적 판매 45만 개·리뷰 1만 건이 넘는 베스트셀러입니다.",
+      "highlights": [
+        "AA·AAA·C·D·9V·1.5V 버튼셀까지 폭넓게 측정",
+        "바늘(LCD 아날로그)로 GOOD/LOW/REPLACE 즉시 확인",
+        "별도 전원 불필요 — 건전지를 끼우면 바로 측정",
+        "도어락·장난감·리모컨 배터리 낭비 방지",
+        "#2 베스트셀러(배터리&보조배터리), 누적 판매 45.1만 개",
+        "실사용 포인트: “건전지를 끼우기만 하면 바늘이 움직여 상태를 확인할 수 있어요. GOOD, LOW, REPLACE 구간으로 직관적으로 확인됩니다.”"
+      ],
+      "info": [
+        {
+          "label": "측정 대상",
+          "value": "AA / AAA / C / D / 9V / 1.5V 버튼셀"
+        },
+        {
+          "label": "표시",
+          "value": "아날로그 바늘 미터 (GOOD·LOW·REPLACE)"
+        },
+        {
+          "label": "전원",
+          "value": "별도 전원 없음 (측정 건전지 전원 사용)"
+        },
+        {
+          "label": "크기",
+          "value": "포켓 사이즈(약 110×60×25mm)"
+        },
+        {
+          "label": "인증",
+          "value": "CE-RoHS, CE-EMC(Electric)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "BT-168 (블랙)"
+      ],
+      "images": [
+        "assets/products/battery-tester-bt168/battery-tester-bt168-01.jpg",
+        "assets/products/battery-tester-bt168/battery-tester-bt168-02.jpg",
+        "assets/products/battery-tester-bt168/battery-tester-bt168-03.jpg",
+        "assets/products/battery-tester-bt168/battery-tester-bt168-04.jpg",
+        "assets/products/battery-tester-bt168/battery-tester-bt168-05.jpg",
+        "assets/products/battery-tester-bt168/battery-tester-bt168-06.jpg",
+        "assets/products/battery-tester-bt168/battery-tester-bt168-07.jpg",
+        "assets/products/battery-tester-bt168/battery-tester-bt168-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/battery-tester-bt168/battery-tester-bt168-02.jpg",
+        "assets/products/battery-tester-bt168/battery-tester-bt168-03.jpg",
+        "assets/products/battery-tester-bt168/battery-tester-bt168-04.jpg",
+        "assets/products/battery-tester-bt168/battery-tester-bt168-05.jpg",
+        "assets/products/battery-tester-bt168/battery-tester-bt168-06.jpg",
+        "assets/products/battery-tester-bt168/battery-tester-bt168-07.jpg",
+        "assets/products/battery-tester-bt168/battery-tester-bt168-08.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "테스터 앞면의 홈에 측정할 건전지를 +/− 방향에 맞춰 끼웁니다.",
+        "바늘이 가리키는 구간이 GOOD(녹색)이면 사용 가능, LOW(노랑)면 교체 준비, REPLACE(빨강)면 교체입니다.",
+        "9V 배터리는 별도 단자에 꽂아 버튼을 눌러 측정합니다.",
+        "측정 후 건전지를 빼고 통풍되는 곳에 보관합니다."
+      ],
+      "temuId": "601099523647317",
+      "temuUrl": "https://www.temu.com/kr/g-601099523647317.html",
+      "sourceTitle": "BT-168 범용 배터리 테스터 - AA/AAA/C/D/9V/1.5V 배터리를 색상 코드 미터 표시기로 빠르게 확인"
+    },
+    {
+      "id": "socket-tester-ht107d",
+      "category": "electro",
+      "name": "HABOTEST HT107D 소켓 테스터 (RCD·극성 점검)",
+      "subtitle": "6가지 LED 배선 표시 · RCD 누전 테스트 · 전압 LCD · EU 플러그(국내 콘센트 호환)",
+      "badge": "",
+      "price": 14900,
+      "originalPrice": 19900,
+      "costPrice": 8702,
+      "rating": 4.7,
+      "reviewCount": 426,
+      "soldCount": "4.29만",
+      "summary": "콘센트 배선이 올바른지 한 번에 점검하는 HABOTEST HT107D 소켓 테스터입니다. 6가지 LED 표시 패턴으로 정상·접지 개방·중성선 개방·활선/중성선 반전 등 배선 오류를 알려 주고, RCD 누전 차단기 테스트 버튼과 전압 표시 LCD를 갖췄습니다. EU 플러그(접지형)로 국내 220V 접지 콘센트에 꽂아 사용합니다.",
+      "highlights": [
+        "6가지 LED 패턴으로 콘센트 배선 상태 진단",
+        "RCD(누전차단기) 작동 테스트 버튼",
+        "전압 표시 LCD 백라이트",
+        "EU 플러그(접지형) — 국내 220V 콘센트 호환",
+        "집 수리·이사 점검·사무실 전기 안전 점검",
+        "실사용 포인트: “불도 들어오고 수치로도 표시해 주니까 더 낫습니다. 국내 만원짜리보다 기능도 더 많아요.”"
+      ],
+      "info": [
+        {
+          "label": "재질",
+          "value": "ABS"
+        },
+        {
+          "label": "표시",
+          "value": "6가지 LED 패턴 + 전압 LCD"
+        },
+        {
+          "label": "기능",
+          "value": "배선 극성 점검, RCD 누전 테스트, 전압 측정"
+        },
+        {
+          "label": "플러그",
+          "value": "EU Type F (국내 접지형 220V 콘센트 호환)"
+        },
+        {
+          "label": "인증",
+          "value": "CE-LVD, CE-RoHS, CE-EMC(Electric)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "모델",
+      "options": [
+        "HT107D"
+      ],
+      "images": [
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-01.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-02.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-03.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-04.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-05.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-06.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-07.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-08.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-09.jpg"
+      ],
+      "detailImages": [
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-02.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-03.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-04.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-05.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-06.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-07.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-08.jpg",
+        "assets/products/socket-tester-ht107d/socket-tester-ht107d-09.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "전원이 들어오는 콘센트에 테스터를 딸깍 소리가 나게 꽂습니다.",
+        "LCD에 표시되는 전압과 LED 표시등 패턴을 보고 배선 상태를 확인합니다.",
+        "RCD 테스트 버튼을 누르면 누전차단기가 정상 작동해 차단되는지 확인합니다.",
+        "사용 후 테스터를 뽑고, 차단기가 내려갔으면 원래대로 올려 둡니다."
+      ],
+      "temuId": "601099557484536",
+      "temuUrl": "https://www.temu.com/kr/g-601099557484536.html",
+      "sourceTitle": "HT107D 소켓 테스터 AC 전압 감지 RCD 테스트 EU 플러그 접지·제로 라인·플러그 극성 위상 점검"
+    },
+    {
+      "id": "voltage-tester-pen-zoyi",
+      "category": "electro",
+      "name": "ZOYI ZT-DB03 비접촉 전압·온도 테스터펜",
+      "subtitle": "비접촉 전압 감지 · 다중 범위 · 온도 측정 · 손전등 · 버저 알람 · 단락점 탐지",
+      "badge": "",
+      "price": 13900,
+      "originalPrice": 17900,
+      "costPrice": 7518,
+      "rating": 4.8,
+      "reviewCount": 240,
+      "soldCount": "5,074",
+      "summary": "ZOYI ZT-DB03은 비접촉으로 전압 유무를 감지하고 온도까지 재는 스마트 테스터펜입니다. 전선을 벗기지 않고 콘센트·스위치·케이블의 활선 여부를 색상 표시와 버저로 알려 주며, 손전등과 단락점 탐지 기능까지 갖춰 배선 점검·가전 수리·집 수리에 편리합니다.",
+      "highlights": [
+        "ZOYI ZT-DB03 — 비접촉 전압 감지 + 온도 측정",
+        "다중 범위 테스트, 통전/무전 판별(색상 표시·버저)",
+        "손전등 내장, 단락점 탐지 기능",
+        "펜 타입으로 주머니에 넣고 다니기 편함",
+        "콘센트·스위치·케이블 점검, 집 수리용",
+        "실사용 포인트: “전선을 벗기거나 큰 멀티미터를 꺼내지 않고도 콘센트·스위치·케이블에 전류가 흐르는지 빠르게 확인할 수 있어 매우 실용적이에요.”"
+      ],
+      "info": [
+        {
+          "label": "모델",
+          "value": "ZOYI ZT-DB03"
+        },
+        {
+          "label": "기능",
+          "value": "비접촉 AC 전압 감지, 온도 측정, 손전등, 버저 알람, 단락점 탐지"
+        },
+        {
+          "label": "표시",
+          "value": "LCD 디스플레이 + LED"
+        },
+        {
+          "label": "전원",
+          "value": "배터리 전원 (배터리 미포함)"
+        },
+        {
+          "label": "크기",
+          "value": "157 × 28mm"
+        },
+        {
+          "label": "인증",
+          "value": "CE-LVD, CE-RoHS, CE-EMC(Electric)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "모델",
+      "options": [
+        "ZT-DB03"
+      ],
+      "images": [
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-01.jpg",
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-02.jpg",
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-03.jpg",
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-04.jpg",
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-05.jpg",
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-06.jpg",
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-07.jpg",
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-02.jpg",
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-03.jpg",
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-04.jpg",
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-05.jpg",
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-06.jpg",
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-07.jpg",
+        "assets/products/voltage-tester-pen-zoyi/voltage-tester-pen-zoyi-08.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "뒤쪽 배터리 커버를 열고 알카라인 배터리를 넣은 뒤 전원 버튼을 켭니다.",
+        "전압 감지 모드에서 펜 끝을 콘센트·전선에 가깝게 대어 활선 유무를 색상·버저로 확인합니다.",
+        "온도 측정 모드로 바꾸면 비접촉 적외선 온도계처럼 표면 온도를 잴 수 있습니다.",
+        "어두운 곳에서는 손전등 버튼을 켜고, 사용 후 전원을 꺼 보관합니다."
+      ],
+      "temuId": "601103312053450",
+      "temuUrl": "https://www.temu.com/kr/g-601103312053450.html",
+      "sourceTitle": "ZOYI ZT DB03 전압 테스터 겸 온도계 비접촉식 전압 테스터 다중 범위 테스트 펜 통전/무전 테스터 전기 테스터 손전등 포함 단락점 탐지기 버저 알람"
+    },
+    {
+      "id": "obd2-scanner",
+      "category": "electro",
+      "name": "OBD2 자동차 진단 스캐너 (V519)",
+      "subtitle": "DTC 코드 읽기·지우기 · I/M 준비 상태 · 차량 정보·전압 테스트 · 2.8인치 컬러 LCD",
+      "badge": "인기",
+      "price": 13900,
+      "originalPrice": 17900,
+      "costPrice": 8029,
+      "rating": 4.8,
+      "reviewCount": 298,
+      "soldCount": "1.14만",
+      "summary": "1996년 이후 OBDII/EOBD 차량·트럭·SUV에 꽂아 고장 코드(DTC)를 읽고 지우는 OBD2 진단 스캐너입니다. 35,000개 이상의 코드 라이브러리와 2.8인치 컬러 LCD를 갖췄고, I/M 준비 상태(배출가스 점검)와 차량 정보·배터리 전압 테스트를 원클릭 단축 버튼으로 확인합니다. 외부 전원 없이 차량 OBD 포트만으로 작동해 차량에 하나씩 두기 좋습니다.",
+      "highlights": [
+        "엔진 고장 코드(DTC) 읽기·지우기, 35,000+ 코드 라이브러리",
+        "I/M 준비 상태(배출가스) 원클릭 조회",
+        "차량 정보 및 배터리 전압 테스트",
+        "2.8인치 컬러 LCD, 단축 버튼·데이터 스트림",
+        "1996년 이후 모든 OBDII/EOBD 차량 호환, 외부 배터리 불필요",
+        "실사용 포인트: “2.8인치 컬러 LCD라 글씨가 큼직하고 시인성이 뛰어나며, 단축 버튼이 있어 조작이 훨씬 빠르네요.”"
+      ],
+      "info": [
+        {
+          "label": "화면",
+          "value": "2.8인치 컬러 LCD"
+        },
+        {
+          "label": "지원",
+          "value": "OBDII / EOBD (1996년 이후 차량)"
+        },
+        {
+          "label": "기능",
+          "value": "DTC 읽기·지우기, I/M 준비 상태, 차량 정보, 전압 테스트, 데이터 스트림"
+        },
+        {
+          "label": "코드 라이브러리",
+          "value": "35,000개 이상"
+        },
+        {
+          "label": "전원",
+          "value": "차량 OBD 포트 (배터리 불필요)"
+        },
+        {
+          "label": "인증",
+          "value": "CE-EMC(Electric)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "모델",
+      "options": [
+        "V519 (재즈 그레이)"
+      ],
+      "images": [
+        "assets/products/obd2-scanner/obd2-scanner-01.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-02.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-03.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-04.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-05.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-06.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-07.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-08.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-09.jpg"
+      ],
+      "detailImages": [
+        "assets/products/obd2-scanner/obd2-scanner-02.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-03.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-04.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-05.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-06.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-07.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-08.jpg",
+        "assets/products/obd2-scanner/obd2-scanner-09.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "운전석 아래 OBD2 16핀 포트를 찾아 스캐너 케이블을 꽂습니다. (시동은 ACC/ON 상태)",
+        "스캐너가 켜지면 화면 안내에 따라 차량 정보를 불러옵니다.",
+        "DTC 읽기 메뉴에서 고장 코드를 확인하고, 수리 후 지우기(Erase)로 코드를 삭제합니다.",
+        "I/M 상태와 배터리 전압을 확인한 뒤, 시동을 끄고 케이블을 분리합니다."
+      ],
+      "temuId": "601103195874101",
+      "temuUrl": "https://www.temu.com/kr/g-601103195874101.html",
+      "sourceTitle": "OBD2 진단 스캐너 - 코드 읽기·지우기, I/M 준비 확인, 차량 정보 및 전압 테스트 - 1996년 이후 모든 OBDII/EOBD 차량 호환"
+    },
+    {
+      "id": "headlamp-songxiang",
+      "category": "electro",
+      "name": "SONGXIANG 충전식 LED 헤드랜턴 (6모드·웨이브 센서)",
+      "subtitle": "초고휘도 · 6가지 모드 · 웨이브 센서 · USB 충전 · 120° 각도 조절 · IP44",
+      "badge": "베스트",
+      "price": 9900,
+      "originalPrice": 12900,
+      "costPrice": 4161,
+      "rating": 4.9,
+      "reviewCount": 2297,
+      "soldCount": "11.5만",
+      "summary": "USB 충전식 초고휘도 LED 헤드랜턴입니다. 6가지 조명 모드와 손을 흔들어 켜고 끄는 웨이브 센서, 120° 각도 조절, IP44 생활방수로 캠핑·낚시·등산은 물론 창고·공사 현장 작업등으로도 좋습니다. 누적 판매 11.5만 개·리뷰 2,297건, 평점 4.9의 베스트셀러입니다.",
+      "highlights": [
+        "6가지 조명 모드 + 웨이브(손 흔들기) 센서 온오프",
+        "USB 충전식, 120° 각도 조절",
+        "IP44 생활방수, 고휘도 LED",
+        "밝기·깜빡임 조절 가능, 장시간 사용에도 배터리 지속",
+        "누적 판매 11.5만 개·평점 4.9 (#17 베스트셀러 야외 조명)",
+        "실사용 포인트: “풀로 충전하면 3시간 이상 꺼지지 않았습니다. 밝기·깜빡임을 다양하게 조절할 수 있어 가성비가 좋아요.”"
+      ],
+      "info": [
+        {
+          "label": "밝기 모드",
+          "value": "6가지 (고/중/저/점멸 등 + 웨이브 센서)"
+        },
+        {
+          "label": "충전",
+          "value": "USB 충전 케이블 포함"
+        },
+        {
+          "label": "각도 조절",
+          "value": "120°"
+        },
+        {
+          "label": "보호등급",
+          "value": "IP44"
+        },
+        {
+          "label": "색상",
+          "value": "검정 / 웨이브 센싱 모델"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "블랙 (웨이브 센싱 모델)"
+      ],
+      "images": [
+        "assets/products/headlamp-songxiang/headlamp-songxiang-01.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-02.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-03.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-04.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-05.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-06.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-07.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-08.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-09.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/headlamp-songxiang/headlamp-songxiang-02.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-03.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-04.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-05.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-06.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-07.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-08.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-09.jpg",
+        "assets/products/headlamp-songxiang/headlamp-songxiang-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "USB 케이블로 완충한 뒤 머리 밴드에 본체를 고정하고 머리에 씁니다.",
+        "전원 버튼을 눌러 원하는 밝기(6모드)로 맞춥니다. 손을 흔들면 웨이브 센서로 켜고 꺼집니다.",
+        "본체 각도를 120° 범위에서 돌려 빛이 필요한 곳을 비춥니다.",
+        "사용 후 전원을 끄고 충전해 보관합니다. 우천 시 IP44 범위 내에서만 사용하세요."
+      ],
+      "temuId": "601104787365701",
+      "temuUrl": "https://www.temu.com/kr/g-601104787365701.html",
+      "sourceTitle": "SONGXIANG 충전식 LED 헤드램프, 6가지 모드 초고휘도 전조등, USB 충전식, 120° 각도 조절, 야외 캠핑·달리기·낚시·등산용, 보호등급 IP44"
+    },
+    {
+      "id": "headlamp-philips-usb",
+      "category": "electro",
+      "name": "Philips USB 충전식 LED 헤드램프",
+      "subtitle": "적외선 센서 온오프 · 스마트 배터리 표시 · 비상 깜박이 · 작업등·가정등·야외 비상용",
+      "badge": "브랜드",
+      "price": 12900,
+      "originalPrice": 16900,
+      "costPrice": 7040,
+      "rating": 4.8,
+      "reviewCount": 551,
+      "soldCount": "1.83만",
+      "summary": "필립스 브랜드의 USB 충전식 LED 헤드램프입니다. 적외선 센서로 손을 대지 않고 켜고 끌 수 있고, 스마트 배터리 잔량 표시와 비상 깜박이등을 갖췄습니다. 가볍고 밝아 하수구 작업·베란다 수리·야외 비상용·산책·캠핑까지 두루 쓰기 좋습니다.",
+      "highlights": [
+        "PHILIPS 브랜드 LED 헤드램프",
+        "적외선 센서 온오프 — 장갑 낀 손으로도 편하게",
+        "스마트 배터리 디스플레이, 비상 깜박이등",
+        "가볍고 머리띠 포함, 밝기 만족도 높음",
+        "누적 판매 1.83만 개·평점 4.8",
+        "실사용 포인트: “가볍고 좋아요. 배터리도 오래 지속되고 머리띠를 제공해줘서 좋습니다. 적외선 온오프 기능은 레전드입니다.”"
+      ],
+      "info": [
+        {
+          "label": "브랜드",
+          "value": "PHILIPS"
+        },
+        {
+          "label": "기능",
+          "value": "적외선 센서 온오프, 스마트 배터리 표시, 비상 깜박이등"
+        },
+        {
+          "label": "전원",
+          "value": "USB 충전식 (배터리 내장)"
+        },
+        {
+          "label": "색상",
+          "value": "검정"
+        },
+        {
+          "label": "모델",
+          "value": "1851"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "색상",
+      "options": [
+        "블랙"
+      ],
+      "images": [
+        "assets/products/headlamp-philips-usb/headlamp-philips-usb-01.jpg",
+        "assets/products/headlamp-philips-usb/headlamp-philips-usb-02.jpg",
+        "assets/products/headlamp-philips-usb/headlamp-philips-usb-03.jpg",
+        "assets/products/headlamp-philips-usb/headlamp-philips-usb-04.jpg",
+        "assets/products/headlamp-philips-usb/headlamp-philips-usb-05.jpg",
+        "assets/products/headlamp-philips-usb/headlamp-philips-usb-06.jpg"
+      ],
+      "detailImages": [
+        "assets/products/headlamp-philips-usb/headlamp-philips-usb-02.jpg",
+        "assets/products/headlamp-philips-usb/headlamp-philips-usb-03.jpg",
+        "assets/products/headlamp-philips-usb/headlamp-philips-usb-04.jpg",
+        "assets/products/headlamp-philips-usb/headlamp-philips-usb-05.jpg",
+        "assets/products/headlamp-philips-usb/headlamp-philips-usb-06.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "USB 케이블로 헤드램프를 충전하고, 머리띠에 본체를 단단히 끼웁니다.",
+        "전원 버튼을 눌러 밝기를 조절하고, 비상 시 깜박이 모드로 바꿉니다.",
+        "적외선 센서 영역 앞에서 손을 지나가게 하면 켜지고 꺼집니다.",
+        "사용 후 스마트 배터리 표시를 확인하고 필요 시 충전해 보관합니다."
+      ],
+      "temuId": "601099901555536",
+      "temuUrl": "https://www.temu.com/kr/g-601099901555536.html",
+      "sourceTitle": "Philips USB 충전식 헤드램프, 야외 비상 헤드라이트, 다기능 감지등·작업등, 스마트 배터리 디스플레이, 비상 깜박이등 - 1851"
     }
   ]
 }

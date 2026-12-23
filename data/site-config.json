@@ -18,14 +18,14 @@
     "kakaoLabel": "카카오톡 상담",
     "kakaoUrl": "",
     "instagramUrl": "",
-    "phone": "",
-    "email": "",
+    "phone": "010-6297-6231",
+    "email": "shootjh@gmail.com",
     "hours": "평일 10:00 – 17:00 (주말·공휴일 휴무)"
   },
   "bankAccount": {
-    "bank": "은행명",
-    "number": "000-0000-0000",
-    "holder": "예금주",
+    "bank": "신한은행",
+    "number": "357-04-707489",
+    "holder": "이장희",
     "note": "무통장 입금 시 주문자명과 동일한 이름으로 입금해 주세요. 입금 확인 후 해외 현지 발주가 진행되며, 해외 직배송(구매대행) 상품으로 평균 영업일 기준 5~10일 소요됩니다."
   },
   "shipping": {
@@ -39,13 +39,13 @@
     "apiBase": "https://orders-api.shootjh.workers.dev"
   },
   "business": {
-    "companyName": "툴크래프트",
-    "representative": "대표자명",
-    "registrationNumber": "000-00-00000",
-    "mailOrderNumber": "제0000-서울강남-0000호",
-    "address": "서울특별시 강남구 일원로 000, 2층",
-    "phone": "02-000-0000",
-    "email": "hello@toolcraft.kr",
+    "companyName": "돈 프리미어",
+    "representative": "이장희",
+    "registrationNumber": "756-40-01016",
+    "mailOrderNumber": "제2026-서울강남-02127호",
+    "address": "서울특별시 강남구 일원로9길 22, 2층 (일원동)",
+    "phone": "010-6297-6231",
+    "email": "shootjh@gmail.com",
     "hostingNote": "본 사이트는 GitHub Pages로 운영됩니다."
   },
   "links": {

@@ -1,0 +1,66 @@
+/* 주문·발주·송장 통합 API 클라이언트 (Cloudflare Worker orders-api)
+   — 두 쇼핑몰 공통. SITE 값만 사이트별로 다릅니다. */
+(function () {
+  'use strict';
+
+  var BASE = 'https://orders-api.shootjh.workers.dev';
+  var SITE = 'toolcraft';           // muse-atelier | toolcraft
+  var PREFIX = 'TC';       // MA | TC
+
+  function call(path, method, body, headers) {
+    var h = { 'Content-Type': 'application/json' };
+    if (headers) for (var k in headers) h[k] = headers[k];
+    return fetch(BASE + path, {
+      method: method || 'GET',
+      headers: h,
+      body: body ? JSON.stringify(body) : undefined
+    }).then(function (r) {
+      return r.text().then(function (txt) {
+        var d;
+        try { d = JSON.parse(txt); } catch (e) { d = { ok: false, error: '서버 응답을 읽을 수 없습니다. (' + r.status + ')' }; }
+        d._status = r.status;
+        return d;
+      });
+    }, function () {
+      return { ok: false, _network: true, error: '서버에 연결하지 못했습니다. 인터넷 연결을 확인해 주세요.' };
+    });
+  }
+
+  function qs(params) {
+    var out = [];
+    for (var k in (params || {})) {
+      if (params[k]) out.push(encodeURIComponent(k) + '=' + encodeURIComponent(params[k]));
+    }
+    return out.length ? '?' + out.join('&') : '';
+  }
+
+  window.OrdersAPI = {
+    BASE: BASE,
+    SITE: SITE,
+    PREFIX: PREFIX,
+
+    createOrder: function (payload) {
+      payload.site = SITE;
+      return call('/api/orders', 'POST', payload);
+    },
+    lookup: function (orderId, phone) {
+      return call('/api/orders/lookup', 'POST', { order_id: orderId, phone: phone });
+    },
+
+    adminLogin: function (password) {
+      return call('/api/admin/login', 'POST', { password: password });
+    },
+    adminOrders: function (key, params) {
+      return call('/api/admin/orders' + qs(params), 'GET', null, { 'X-Admin-Key': key });
+    },
+    adminUpdate: function (key, orderId, payload) {
+      return call('/api/admin/orders/' + encodeURIComponent(orderId) + '/update', 'POST', payload, { 'X-Admin-Key': key });
+    },
+    adminDelete: function (key, orderId) {
+      return call('/api/admin/orders/' + encodeURIComponent(orderId) + '/delete', 'POST', {}, { 'X-Admin-Key': key });
+    },
+    adminCsvUrl: function (params) {
+      return BASE + '/api/admin/orders.csv' + qs(params);
+    }
+  };
+})();

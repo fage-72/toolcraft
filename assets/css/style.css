@@ -451,3 +451,142 @@ h1, h2, h3, h4, p { margin: 0; }
 .usage-list { counter-reset: usage; list-style: none; margin: 0; padding: 0; }
 .usage-list li { position: relative; padding-left: 24px; margin-bottom: 8px; font-size: 13px; color: var(--ink-soft); line-height: 1.65; }
 .usage-list li::before { counter-increment: usage; content: counter(usage); position: absolute; left: 0; top: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; }
+
+/* ================================================================
+   주문·발주·송장 시스템 (주문서 · 주문조회 · 관리자)
+   ================================================================ */
+.page-tabs { display: flex; gap: 0; margin-top: 22px; border-bottom: 1px solid var(--line); }
+.page-tabs a {
+  padding: 12px 22px; font-size: 13px; letter-spacing: 0.04em; color: var(--muted);
+  border-bottom: 2px solid transparent; margin-bottom: -1px;
+}
+.page-tabs a:hover { color: var(--ink); }
+.page-tabs a.active { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
+
+.ship-notice {
+  margin-top: 16px; padding: 14px 16px; background: var(--accent-soft);
+  border: 1px solid var(--line-strong); border-left: 3px solid var(--accent);
+  font-size: 12.5px; line-height: 1.65; color: var(--ink-soft);
+}
+.ship-notice strong { display: block; font-size: 13px; color: var(--ink); margin-bottom: 4px; }
+.ship-notice p { margin: 0; }
+.ship-notice b { color: var(--ink); }
+
+/* 상태 배지 */
+.status-badge {
+  display: inline-flex; align-items: center; height: 26px; padding: 0 10px;
+  font-size: 11.5px; font-weight: 600; letter-spacing: 0.03em; border-radius: 999px;
+  border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--ink-soft); white-space: nowrap;
+}
+.st-wait { background: #fdf3e4 !important; border-color: #e8c98f !important; color: #8a5a00 !important; }
+.st-paid { background: #e8f3ff !important; border-color: #a8c8ec !important; color: #1d4f8f !important; }
+.st-ordered { background: #eef1ff !important; border-color: #b6bdf0 !important; color: #3a43a8 !important; }
+.st-ship { background: #e6f6ef !important; border-color: #96d3b6 !important; color: #17684a !important; }
+.st-done { background: #e7f6e7 !important; border-color: #9fd49f !important; color: #1f6b2a !important; }
+.st-cancel { background: #fdeaea !important; border-color: #ecb0b0 !important; color: #a12626 !important; }
+
+/* 주문 조회 */
+.lookup-panel { margin-top: 20px; }
+.lookup-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+.lookup-order-id { font-family: var(--serif); font-size: 30px; font-weight: 600; letter-spacing: 0.04em; margin: 2px 0; }
+.lookup-date { font-size: 12.5px; color: var(--muted); }
+.lookup-msg { color: var(--sale); font-size: 13.5px; }
+.lookup-cancel { margin-top: 18px; padding: 14px 16px; background: #fdeaea; border: 1px solid #ecb0b0; color: #a12626; font-size: 13px; }
+
+.lookup-steps { display: flex; justify-content: space-between; margin: 26px 0 6px; padding: 0; position: relative; }
+.lookup-steps::before { content: ''; position: absolute; left: 10%; right: 10%; top: 7px; height: 2px; background: var(--line); z-index: 0; }
+.lookup-steps li { position: relative; z-index: 1; flex: 1; text-align: center; }
+.lookup-steps .dot { display: block; width: 16px; height: 16px; margin: 0 auto 8px; border-radius: 50%; background: var(--surface); border: 2px solid var(--line-strong); }
+.lookup-steps .lbl { font-size: 12px; color: var(--muted); }
+.lookup-steps li.done .dot { background: var(--ink); border-color: var(--ink); }
+.lookup-steps li.done .lbl { color: var(--ink-soft); }
+.lookup-steps li.now .dot { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+.lookup-steps li.now .lbl { color: var(--ink); font-weight: 700; }
+
+.lookup-ship { margin-top: 18px; padding: 16px 18px; background: var(--surface-2); border: 1px solid var(--line-strong); }
+.lookup-ship-title { font-size: 13px; font-weight: 700; margin-bottom: 8px; }
+.lookup-ship-rows > div { display: flex; gap: 12px; font-size: 13.5px; padding: 3px 0; }
+.lookup-ship-rows span { width: 68px; color: var(--muted); font-size: 12px; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.03em; word-break: break-all; }
+.lookup-ship-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+
+.lookup-items { margin-top: 22px; border-top: 1px solid var(--line); }
+.lookup-item { display: flex; justify-content: space-between; gap: 14px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.lookup-item-price { white-space: nowrap; font-weight: 600; font-size: 13.5px; }
+.lookup-totals { margin-top: 16px; }
+.lookup-foot { margin-top: 18px; font-size: 11.5px; color: var(--muted); line-height: 1.7; }
+
+/* 관리자 탭 */
+.admin-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 22px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.admin-tabs button {
+  height: 42px; padding: 0 18px; border: 1px solid var(--line-strong); background: var(--surface);
+  font-size: 13px; letter-spacing: 0.03em; color: var(--ink-soft);
+}
+.admin-tabs button.active { background: var(--ink); border-color: var(--ink); color: #fff; font-weight: 600; }
+.admin-tab-panel { padding-top: 22px; }
+.admin-sec-title { font-family: var(--serif); font-size: 24px; font-weight: 600; margin-top: 4px; }
+
+/* 주문 관리 */
+.ord-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
+.ord-stats { display: flex; gap: 6px; flex-wrap: wrap; }
+.ord-stat-chip {
+  display: inline-flex; align-items: center; gap: 5px; height: 28px; padding: 0 10px;
+  font-size: 12px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink-soft);
+}
+.ord-stat-chip b { color: var(--ink); }
+.ord-tool-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.ord-filters { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; margin-top: 16px; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); }
+.ord-filters .field { min-width: 140px; }
+.ord-filters select, .ord-filters input { border: 1px solid var(--line-strong); background: #fff; padding: 8px 10px; font-size: 13px; }
+
+.ord-empty { margin-top: 28px; text-align: center; color: var(--muted); font-size: 13.5px; padding: 40px 0; }
+
+.ord-card { margin-top: 16px; background: var(--surface); border: 1px solid var(--line); }
+.ord-card-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; padding: 13px 16px; background: var(--surface-2); border-bottom: 1px solid var(--line); }
+.ord-site-badge { display: inline-block; padding: 2px 8px; font-size: 11px; font-weight: 600; margin-right: 8px; border: 1px solid var(--line-strong); background: var(--surface); }
+.ord-site-badge.site-muse-atelier { border-color: #cfb89c; color: #6d4f31; }
+.ord-site-badge.site-toolcraft { border-color: #9db3cf; color: #1c4172; }
+.ord-id { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14.5px; letter-spacing: 0.03em; }
+.ord-date { font-size: 12px; color: var(--muted); margin-left: 8px; }
+
+.ord-card-body { display: grid; grid-template-columns: 1fr 1.25fr; gap: 0; }
+@media (max-width: 900px) { .ord-card-body { grid-template-columns: 1fr; } }
+.ord-cust { padding: 14px 16px; border-right: 1px solid var(--line); font-size: 13px; }
+@media (max-width: 900px) { .ord-cust { border-right: 0; border-bottom: 1px solid var(--line); } }
+.ord-cust-row { display: flex; gap: 8px; padding: 4px 0; align-items: baseline; flex-wrap: wrap; }
+.ord-cust-row > span:first-child { width: 58px; flex: none; font-size: 11.5px; color: var(--muted); }
+.ord-phone { color: var(--ink-soft); font-size: 12.5px; }
+.ord-memo { font-size: 12px; color: var(--sale); }
+.ord-cust-actions { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+
+.ord-items { padding: 10px 16px; }
+.ord-item { padding: 8px 0; border-bottom: 1px dashed var(--line); }
+.ord-item:last-child { border-bottom: 0; }
+.ord-item-main { font-size: 13px; }
+.ord-item-opt { color: var(--ink-soft); font-size: 12px; }
+.ord-item-qty { font-weight: 600; }
+.ord-item-nums { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+.ord-item-actions { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+
+.ord-total-row { padding: 10px 16px; border-top: 1px solid var(--line); font-size: 13px; background: var(--surface-2); }
+.ord-margin { margin-left: 10px; font-size: 12px; color: var(--ink-soft); }
+.ord-margin b { color: var(--ink); }
+
+.ord-status-row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; padding: 10px 16px; border-top: 1px solid var(--line); }
+.ord-lbl { font-size: 11.5px; color: var(--muted); margin-right: 4px; }
+.ord-status-btn {
+  height: 34px; padding: 0 12px; border: 1px solid var(--line-strong); background: var(--surface);
+  font-size: 12px; color: var(--ink-soft);
+}
+.ord-status-btn:hover { border-color: var(--ink); color: var(--ink); }
+.ord-status-btn.active { outline: 2px solid var(--ink); outline-offset: 1px; font-weight: 700; }
+
+.ord-fields { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 12px 16px; border-top: 1px solid var(--line); }
+@media (max-width: 900px) { .ord-fields { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .ord-fields { grid-template-columns: 1fr; } }
+.ord-field-wide { grid-column: span 1; }
+.ord-fields .field input { border: 1px solid var(--line-strong); background: #fff; padding: 8px 10px; font-size: 12.5px; }
+
+.ord-card-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 10px 16px 14px; border-top: 1px solid var(--line); }
+.ord-updated { margin-left: auto; font-size: 11.5px; color: var(--muted); }

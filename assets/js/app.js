@@ -119,7 +119,7 @@
       '  </a>' +
       '  <nav class="main-nav" id="main-nav">' + navHtml + '</nav>' +
       '  <div class="header-actions">' +
-      '    <a class="icon-btn" href="checkout.html" id="order-link" style="display:none">주문조회</a>' +
+      '    <a class="icon-btn" href="orders.html" id="order-link">주문조회</a>' +
       '    <button class="icon-btn" type="button" id="cart-open-btn" aria-label="장바구니 열기">장바구니 <span class="cart-count" id="cart-count">0</span></button>' +
       '    <button class="menu-toggle" type="button" id="menu-toggle" aria-label="메뉴"><span></span><span></span><span></span></button>' +
       '  </div>' +

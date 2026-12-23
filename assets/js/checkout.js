@@ -93,9 +93,10 @@
         '      </div>' +
         '      <div class="ship-notice">' +
         '        <strong>해외 직배송(구매대행) 상품 안내</strong>' +
-        '        <p>본 상품은 해외 구매대행(테무)으로 주문 후 고객님 주소로 직배송됩니다. <b>평균 5~10일</b> 소요되며, 세관 통관을 위해 <b>개인통관고유부호(P + 숫자 12자리)</b>가 반드시 필요합니다.</p>' +
+        '        <p>본 상품은 해외 구매대행(테무)으로 <b>입금 확인 후 현지 발주</b>되어 고객님 주소로 직배송됩니다. <b>평균 영업일 기준 5~10일</b> 소요되며 현지 물류·세관 통관 사정에 따라 일부 변동될 수 있습니다.<br>수령인 명의의 <b>개인통관고유부호(P + 숫자 12자리)</b> 입력이 필수이며, 1회 미화 150달러 이하 자가사용 목적은 관·부가세가 면제됩니다.</p>' +
         '      </div>' +
         '      <label class="check-line"><input type="checkbox" id="f-agree" required><span>주문 상품 및 금액을 확인했으며, 해외 직배송(구매대행) 안내와 무통장 입금 안내에 동의합니다.</span></label>' +
+        '      <p class="pol-consent">주문하시면 <a href="#" data-policy="terms" onclick="return false">이용약관</a> · <a href="#" data-policy="privacy" onclick="return false">개인정보처리방침</a> · <a href="#" data-policy="refund" onclick="return false">해외직구 교환/환불 규정</a>에 동의한 것으로 봅니다. · <a href="#" data-policy="faq" onclick="return false">자주 묻는 질문(FAQ)</a></p>' +
         '      <div style="margin-top:22px"><button class="btn btn-block" type="submit" id="submit-order">주문서 작성 완료</button></div>' +
         '    </div>' +
         '  </form>' +
@@ -251,7 +252,7 @@
       '    <h2>' + (offline ? '주문서가 준비되었습니다' : '주문이 접수되었습니다') + '</h2>' +
       (offline
         ? '    <p class="ship-notice" style="text-align:left">지금 서버 연결이 원활하지 않아 주문이 자동 저장되지 않았습니다. 아래 <b>주문서 복사하기</b>로 주문서를 복사해 카카오톡/문자로 보내주세요.</p>'
-        : '    <p>주문번호를 꼭 저장해 두세요. 아래 계좌로 <b>입금자명 ' + esc(customer.depositor) + '</b> 이름으로 입금하시면 확인 후 해외 발주를 진행합니다.<br>해외 직배송(구매대행) 상품으로 <b>평균 5~10일</b> 소요됩니다.</p>') +
+        : '    <p>주문번호를 꼭 저장해 두세요. 아래 계좌로 <b>입금자명 ' + esc(customer.depositor) + '</b> 이름으로 입금하시면 확인 후 해외 현지 발주를 진행합니다.<br>해외 직배송(구매대행) 상품으로 <b>평균 영업일 기준 5~10일</b> 소요됩니다. (현지 물류·세관 통관 사정에 따라 변동 가능)</p>') +
       '    <span class="order-code">주문번호 ' + esc(order.order_id) + '</span>' +
       '    <div class="copy-area"><textarea id="order-text" readonly>' + esc(text) + '</textarea></div>' +
       '    <div class="order-actions">' +

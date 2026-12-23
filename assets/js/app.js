@@ -167,7 +167,13 @@
       '      <li>' + (ship.note || '') + '</li>' +
       '    </ul></div>' +
       '  </div>' +
-      '  <div class="footer-bottom">' +
+      '  <div class="footer-policy-links">' +
+      '    <a href="#" data-policy="terms">이용약관</a>' +
+      '    <a href="#" data-policy="privacy">개인정보처리방침</a>' +
+      '    <a href="#" data-policy="refund">해외직구 교환/환불 규정</a>' +
+      '    <a href="#" data-policy="faq">자주 묻는 질문(FAQ)</a>' +
+      '  </div>' +
+'  <div class="footer-bottom">' +
       '    <div class="footer-business">' +
       '      상호 ' + (biz.companyName || '') + ' · 대표 ' + (biz.representative || '—') + ' · 사업자등록번호 ' + (biz.registrationNumber || '—') +
       '      · 통신판매업신고 ' + (biz.mailOrderNumber || '—') + '<br>' +

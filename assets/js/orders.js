@@ -145,7 +145,7 @@
       '    <div class="summary-row"><span>배송비</span><span>' + (order.shipping_fee > 0 ? NS.won(order.shipping_fee) : '무료배송') + '</span></div>' +
       '    <div class="summary-row total"><span>총 결제 금액</span><span>' + NS.won(order.total_amount) + '</span></div>' +
       '  </div>' +
-      '  <p class="lookup-foot">해외 직배송(구매대행) 상품으로 평균 5~10일 소요됩니다. 상태는 입금 확인 후 순차적으로 업데이트됩니다.</p>' +
+      '  <p class="lookup-foot">해외 직배송(구매대행) 상품으로 입금 확인 후 현지 발주가 진행되며 평균 영업일 기준 5~10일 소요됩니다. (현지 물류·세관 통관 사정에 따라 변동 가능) 상태는 입금 확인 후 순차적으로 업데이트됩니다.</p>' +
       '</div>';
 
     var copyBtn = document.getElementById('copy-tracking');

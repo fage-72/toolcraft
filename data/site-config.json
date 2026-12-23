@@ -1,0 +1,54 @@
+{
+  "brand": {
+    "name": "TOOLCRAFT",
+    "nameKo": "툴크래프트",
+    "tagline": "고장 없는 집, 쓸수록 단단한 공구",
+    "description": "리뷰와 평점으로 검증된 생활 공구만 골라 담은 공구·DIY 셀렉트샵. 측정·전동·목공·수공구·전기까지 한곳에서.",
+    "hero": {
+      "eyebrow": "2026 WINTER TOOL SELECT",
+      "title": "집을 고치는 가장 확실한 방법,\n좋은 공구 한 자루",
+      "subtitle": "테무에서 평점과 리뷰로 검증된 공구 20종을 골라 담았습니다. 레이저 레벨부터 전동 드라이버, 라쳇 렌치, 멀티미터까지 한곳에서 골라 보세요.",
+      "image": "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-01.jpg",
+      "buttonText": "공구 보기",
+      "buttonLink": "#collection"
+    },
+    "announcement": "5만원 이상 무료배송 · 5만원 미만 3,500원 · 평일 오후 2시 이전 입금 시 당일 출고(영업일 기준)"
+  },
+  "contact": {
+    "kakaoLabel": "카카오톡 상담",
+    "kakaoUrl": "",
+    "instagramUrl": "",
+    "phone": "",
+    "email": "",
+    "hours": "평일 10:00 – 17:00 (주말·공휴일 휴무)"
+  },
+  "bankAccount": {
+    "bank": "은행명",
+    "number": "000-0000-0000",
+    "holder": "예금주",
+    "note": "무통장 입금 시 주문자명과 동일한 이름으로 입금해 주세요. 입금 확인 후 순차적으로 출고됩니다."
+  },
+  "shipping": {
+    "fee": 3500,
+    "freeThreshold": 50000,
+    "note": "국내 배송 · 평균 출고 1~2영업일 · 택배사 사정에 따라 1~3일 소요"
+  },
+  "order": {
+    "inquiryNote": "주문서를 복사해 카카오톡 채널이나 문자로 보내주시면 확인 후 입금 안내를 드립니다.",
+    "smsNumber": ""
+  },
+  "business": {
+    "companyName": "툴크래프트",
+    "representative": "대표자명",
+    "registrationNumber": "000-00-00000",
+    "mailOrderNumber": "제0000-서울강남-0000호",
+    "address": "서울특별시 강남구 일원로 000, 2층",
+    "phone": "02-000-0000",
+    "email": "hello@toolcraft.kr",
+    "hostingNote": "본 사이트는 GitHub Pages로 운영됩니다."
+  },
+  "links": {
+    "customDomain": "",
+    "githubRepo": "https://github.com/fage-72/toolcraft"
+  }
+}

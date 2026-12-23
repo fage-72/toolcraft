@@ -1,0 +1,99 @@
+# TOOLCRAFT — 툴크래프트
+
+공구·DIY 셀렉트샵 개인 쇼핑몰 사이트입니다.
+순수 정적 사이트(HTML/CSS/JS)라 **GitHub Pages**에서 바로 동작하며, 상품과 상점 정보는 JSON 파일로 분리되어 있어 코드를 몰라도 직접 수정할 수 있습니다.
+
+- 배포 주소: https://fage-72.github.io/toolcraft/
+- 저장소: https://github.com/fage-72/toolcraft
+- 로컬 미리보기: 저장소 폴더에서 `python3 -m http.server 8000` 후 `http://localhost:8000` 접속
+  (JSON을 불러오는 방식이라 `file://`로 열면 상품이 보이지 않습니다.)
+
+---
+
+## 1. 폴더 구조
+
+```
+.
+├─ index.html              메인 (히어로 + 카테고리 탭 + 상품 목록)
+├─ product.html            상품 상세 (?id=상품ID)
+├─ checkout.html           주문서 작성 + 무통장 입금 안내
+├─ admin.html              관리자 도구 (판매가·원가·마진 편집 → JSON 내려받기)
+├─ data/
+│  ├─ products.json        ★ 상품 데이터 (이름, 가격, 옵션, 이미지, 후기 등)
+│  └─ site-config.json     ★ 상점 설정 (브랜드, 계좌, 배송비, 사업자 정보, 문의 채널)
+└─ assets/
+   ├─ css/style.css        공용 스타일
+   ├─ js/                  app.js(공용), home.js, product.js, checkout.js, admin.js
+   └─ products/<상품ID>/   상품 이미지
+```
+
+---
+
+## 2. 자주 하는 수정
+
+### ① 입금 계좌 · 사업자 정보 · 문의 채널 바꾸기 — `data/site-config.json`
+
+| 항목 | 설명 |
+|---|---|
+| `bankAccount.bank` / `number` / `holder` | 주문서와 푸터에 표시되는 입금 계좌 |
+| `shipping.fee` / `freeThreshold` | 기본 배송비 / 무료배송 기준 금액(원) |
+| `contact.kakaoUrl` | 카카오톡 채널 주소 (예: `https://pf.kakao.com/_xxxx`) |
+| `contact.phone` / `email` / `hours` | 고객센터 안내 |
+| `order.smsNumber` | 주문 완료 화면의 "문자로 보내기"에 연결되는 번호 |
+| `business.*` | 푸터에 표시되는 상호 · 대표 · 사업자등록번호 · 통신판매업신고 · 주소 · 전화 · 이메일 |
+| `brand.*` | 상호/브랜드명, 문구, 히어로 이미지·제목 |
+| `brand.announcement` | 상단 검은 띠 공지 문구 |
+
+> 현재 계좌·사업자 정보는 **임시값(예금주, 000-…)**으로 들어 있으니, 실제 정보로 꼭 바꿔 주세요.
+
+### ② 상품·가격 바꾸기 — `data/products.json`
+
+`products` 배열에서 상품 하나를 통째로 추가/복제/삭제하면 됩니다. 주요 필드:
+
+| 필드 | 의미 |
+|---|---|
+| `id` | 상품 주소에 쓰는 영문 ID (예: `cordless-driver-3-6v`) — 겹치지 않게 |
+| `category` | `measure` · `power` · `site` · `hand` · `electro` 중 하나 |
+| `name` / `subtitle` | 상품명 / 한 줄 소개 |
+| `price` / `originalPrice` | 판매가 / 정가(취소선 표시용, 없으면 지워도 됨) |
+| `costPrice` | 매입 원가 — **사이트에는 표시되지 않고 `admin.html` 마진 계산에만 사용** |
+| `rating` / `reviewCount` / `soldCount` | 평점 / 리뷰 수 / 판매량 문구 |
+| `summary` / `highlights` | 상세페이지 한 줄 요약(문단) / 핵심 포인트 목록 |
+| `info` | 상세 스펙 표: `[{"label":"소재","value":"..."}]` 형식 |
+| `optionLabel` / `options` | 옵션 제목(예: 구성·길이·사이즈) / 옵션 목록 |
+| `images` | 대표·갤러리 이미지 경로 목록 (첫 번째가 대표 이미지) |
+| `detailImages` | 상세페이지 하단 "상세 이미지" 갤러리 경로 목록 |
+| `reviews` | 후기 목록: `[{"author":"구매자 A","rating":5,"text":"..."}]` |
+
+카테고리를 새로 만들려면 `categories` 배열에 `{"id":"...","name":"..."}`를 추가하세요.
+
+### ③ 판매가·마진 한눈에 보기 — `admin.html`
+
+- 원가·정가·판매가를 고치면 할인율·마진(원/%)이 바로 계산됩니다.
+- 수정 후 **products.json 내려받기** → 저장소의 `data/products.json`에 덮어쓰기 → 커밋/푸시.
+
+---
+
+## 3. 커스텀 도메인 연결 (예: `toolcraft.kr`)
+
+1. 도메인 구입 (가비아·카페24·Cloudflare 등).
+2. 저장소 루트에 `CNAME` 파일을 만들고 도메인만 한 줄 적기 (예: `shop.toolcraft.kr`).
+3. DNS 관리에서 `CNAME` 레코드 `shop` → `fage-72.github.io` 추가 (루트 도메인은 A 레코드 4개: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`).
+4. GitHub 저장소 → Settings → Pages → Custom domain 입력 후 Save, **Enforce HTTPS** 체크.
+5. 연결 후 `data/site-config.json`의 `links.customDomain`에 주소를 적어 두세요.
+
+---
+
+## 4. 운영 전 체크리스트
+
+- [ ] `site-config.json`의 `bankAccount` · `business` · `contact` · `order.smsNumber` 실제 값 입력
+- [ ] `contact.kakaoUrl`에 카카오톡 채널 주소 입력 (없으면 빈 문자열 유지)
+- [ ] 상품 가격·재고·배송 정책 최종 확인
+- [ ] `data/*.json`은 공개 파일이라 `costPrice`(매입가)는 화면에는 안 나오지만 파일을 열면 보입니다. 원가를 완전히 숨기려면 비공개 관리표로 옮기는 편이 안전합니다.
+
+---
+
+## 5. 상품 출처 (테무 리뷰·평점 기준 선별)
+
+모든 상품은 테무(Temu) 검색에서 평점 4.7 이상·리뷰가 많은 상품을 골라, 한글 상품명·옵션·후기 요약으로 재구성했습니다.
+`products.json`의 `temuId` / `temuUrl`에 원본 상품 링크가 남아 있습니다.

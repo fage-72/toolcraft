@@ -1,0 +1,1942 @@
+{
+  "currency": "KRW",
+  "updatedAt": "2026-12-23",
+  "categories": [
+    {
+      "id": "all",
+      "name": "전체"
+    },
+    {
+      "id": "measure",
+      "name": "측정·레벨"
+    },
+    {
+      "id": "power",
+      "name": "전동·드라이버"
+    },
+    {
+      "id": "site",
+      "name": "목공·타일·시공"
+    },
+    {
+      "id": "hand",
+      "name": "수공구·렌치·펜치"
+    },
+    {
+      "id": "electro",
+      "name": "전기·작업등·보관"
+    }
+  ],
+  "products": [
+    {
+      "id": "feidside-cross-laser",
+      "category": "measure",
+      "name": "FEIDSIDE 자동 수평 레이저 레벨",
+      "subtitle": "밝은 그린 십자선 · 자석 마운트 · 미니 사이즈",
+      "badge": "가성비 추천",
+      "price": 29900,
+      "originalPrice": 36900,
+      "costPrice": 13395,
+      "rating": 4.8,
+      "reviewCount": 70,
+      "soldCount": "3,050",
+      "summary": "수평이 맞으면 윗면에 초록 표시등이 켜지는 미니 레이저 레벨입니다. 자석 마운트가 들어 있어 철제 선반·문틀·배관에 바로 붙여 쓰기 좋고, 그림 걸이·타일·도배 보조처럼 손이 자주 가는 집수리에 딱 맞습니다. 배터리(별매)만 넣으면 바로 쓸 수 있습니다.",
+      "highlights": [
+        "수평이 맞으면 상단 초록 불이 켜져 한눈에 확인",
+        "자석 마운트 포함 — 철제 표면에 바로 부착",
+        "주머니에 들어가는 미니 사이즈, 건전지 방식",
+        "그림 걸이·타일링·리모델링·도배 보조에 적합"
+      ],
+      "info": [
+        {
+          "label": "전원",
+          "value": "배터리 전원 (플러그 없음)"
+        },
+        {
+          "label": "배터리",
+          "value": "미포함 (별매)"
+        },
+        {
+          "label": "빔",
+          "value": "밝은 그린 십자선"
+        },
+        {
+          "label": "구성",
+          "value": "레이저 레벨 + 자석 마운트"
+        },
+        {
+          "label": "인증",
+          "value": "CE-EMC, CE-RoHS"
+        },
+        {
+          "label": "배송",
+          "value": "평균 4영업일 내 국내 출고"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "그린 기본 세트",
+        "그린 2세대",
+        "그린 2세대 세트"
+      ],
+      "images": [
+        "assets/products/feidside-cross-laser/feidside-cross-laser-01.jpg",
+        "assets/products/feidside-cross-laser/feidside-cross-laser-02.jpg",
+        "assets/products/feidside-cross-laser/feidside-cross-laser-03.jpg",
+        "assets/products/feidside-cross-laser/feidside-cross-laser-04.jpg",
+        "assets/products/feidside-cross-laser/feidside-cross-laser-05.jpg",
+        "assets/products/feidside-cross-laser/feidside-cross-laser-06.jpg",
+        "assets/products/feidside-cross-laser/feidside-cross-laser-07.jpg",
+        "assets/products/feidside-cross-laser/feidside-cross-laser-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/feidside-cross-laser/feidside-cross-laser-02.jpg",
+        "assets/products/feidside-cross-laser/feidside-cross-laser-03.jpg",
+        "assets/products/feidside-cross-laser/feidside-cross-laser-04.jpg",
+        "assets/products/feidside-cross-laser/feidside-cross-laser-05.jpg",
+        "assets/products/feidside-cross-laser/feidside-cross-laser-06.jpg",
+        "assets/products/feidside-cross-laser/feidside-cross-laser-07.jpg",
+        "assets/products/feidside-cross-laser/feidside-cross-laser-08.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "가성비 최고. 너무 맘에 들어서 하나 더 구매했습니다."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "셀프 도배하려고 샀어요. 수평 맞추며 해야 될 것 같아서 시킨 건데 가격 대비 괜찮았으면 좋겠어요. 건전지를 넣는 거라 테스트는 못 해보네요."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "반자동. 수평이 맞으면 위에 초록 불이 두 개 들어와요. 작아서 가지고 다니기 괜찮아요. 정확도가 매우 중요한 작업만 아니면 괜찮아요."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "잘 받았습니다. 금액 대비 가성비 좋아요. 재질도 나쁘지 않고 사용하는 데는 문제 없어 보입니다. 금액이 일단 저렴해서 좋습니다."
+        }
+      ],
+      "temuId": "606551586787344",
+      "temuUrl": "https://www.temu.com/kr/g-606551586787344.html",
+      "sourceTitle": "FEIDSIDE 자동 수평 레이저 레벨 (밝은 녹색 십자선 도구, 자석 마운트 포함)"
+    },
+    {
+      "id": "cross-laser-360-16line",
+      "category": "measure",
+      "name": "360도 자동 수평 크로스 레이저 레벨기 16선",
+      "subtitle": "4800mAh 대용량 배터리 · 16라인 그린 레이저",
+      "badge": "하이엔드",
+      "price": 168900,
+      "originalPrice": 219000,
+      "costPrice": 85812,
+      "rating": 4.7,
+      "reviewCount": 298,
+      "soldCount": "1.96만",
+      "summary": "360도 전방위로 16줄의 그린 레이저 라인을 쏘는 자동 수평 레벨기입니다. 4800mAh 대용량 배터리를 내장해 타일 시공, 가구 배치, 천장·벽 골조처럼 넓은 면의 수평·수직을 한 번에 잡을 때 편합니다. 정확한 측정은 안정된 표면에 올려놓고 사용하세요.",
+      "highlights": [
+        "360도 × 4면 16라인 그린 레이저로 수평·수직 동시 확인",
+        "4800mAh 대용량 충전식 배터리, USB 겸용 전원",
+        "가정 리모델링·타일 시공·건설 프로젝트용",
+        "브래킷 세트를 고르면 벽면·천장 고정이 더 편리"
+      ],
+      "info": [
+        {
+          "label": "재료",
+          "value": "플라스틱"
+        },
+        {
+          "label": "전원",
+          "value": "배터리 전원 / USB 이중 사용"
+        },
+        {
+          "label": "작동 전압",
+          "value": "≤36V"
+        },
+        {
+          "label": "레이저",
+          "value": "그린빔 16선, 360도"
+        },
+        {
+          "label": "인증",
+          "value": "FCC ID, CE-RED, CE-RoHS, CE-EMC"
+        },
+        {
+          "label": "주의",
+          "value": "안정된 표면에 놓고 사용"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "16선 + 브래킷 세트",
+        "16선 단품"
+      ],
+      "images": [
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-01.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-02.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-03.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-04.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-05.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-06.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-07.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-08.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-09.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-10.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-11.jpg"
+      ],
+      "detailImages": [
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-02.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-03.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-04.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-05.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-06.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-07.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-08.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-09.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-10.jpg",
+        "assets/products/cross-laser-360-16line/cross-laser-360-16line-11.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "요긴하게 잘 썼어요. 정확하고 선명한 게 사용하기 좋았습니다. 감사합니다."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "가성비가 좋습니다."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "잘 만들어진 제품입니다."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 4,
+          "text": "좋음. 굿."
+        }
+      ],
+      "temuId": "601100151231944",
+      "temuUrl": "https://www.temu.com/kr/g-601100151231944.html",
+      "sourceTitle": "360도 자동 수평 조정 크로스 레이저 레벨기, 대용량 4800mAh 배터리, 가정 리모델링, 타일 시공, 건설 프로젝트, 휴일 선물 등에 적합"
+    },
+    {
+      "id": "airaj-steel-tape",
+      "category": "measure",
+      "name": "AIRAJ 자동 잠금 강철 줄자",
+      "subtitle": "3m / 5m / 7.5m / 10m · 두꺼운 ABS 쉘 · 셀프 잠금",
+      "badge": "베스트",
+      "price": 9900,
+      "originalPrice": 13900,
+      "costPrice": 3675,
+      "rating": 4.8,
+      "reviewCount": 1815,
+      "soldCount": "9.73만",
+      "summary": "당겨 놓으면 그대로 멈춰 주는 자동 잠금(셀프 잠금) 강철 줄자입니다. 3m까지 쭉 뻗어도 휘지 않는 두꺼운 강철 테이프와 낙하에 강한 두꺼운 ABS 셸을 썼습니다. AIRAJ 브랜드 공식 스토어 제품으로 누적 판매 9.7만 개, 평점 4.8을 기록 중입니다.",
+      "highlights": [
+        "자동 잠금 방식 — 한 손으로 길이 고정 후 바로 측정",
+        "3m까지 휘지 않는 두꺼운 강철 테이프",
+        "낙하에 강한 두꺼운 ABS 케이스",
+        "3m·5m·7.5m·10m 용도별 4가지 길이"
+      ],
+      "info": [
+        {
+          "label": "소재",
+          "value": "플라스틱(ABS), 강철"
+        },
+        {
+          "label": "측정 정확도",
+          "value": "0.1"
+        },
+        {
+          "label": "레이저",
+          "value": "미포함"
+        },
+        {
+          "label": "잠금",
+          "value": "셀프 잠금(자동 잠금)"
+        },
+        {
+          "label": "브랜드",
+          "value": "AIRAJ"
+        },
+        {
+          "label": "길이",
+          "value": "3m / 5m / 7.5m / 10m"
+        }
+      ],
+      "optionLabel": "길이",
+      "options": [
+        "3m",
+        "5m",
+        "7.5m",
+        "10m"
+      ],
+      "images": [
+        "assets/products/airaj-steel-tape/airaj-steel-tape-01.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-02.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-03.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-04.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-05.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-06.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-07.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-08.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-09.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-10.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-11.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-12.jpg"
+      ],
+      "detailImages": [
+        "assets/products/airaj-steel-tape/airaj-steel-tape-02.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-03.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-04.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-05.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-06.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-07.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-08.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-09.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-10.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-11.jpg",
+        "assets/products/airaj-steel-tape/airaj-steel-tape-12.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "리뷰가 좋아서 구매했어요. 중국산이 이렇게 튼튼하게 나오기도 하네요. 유용하게 잘 쓰겠습니다. 매우 만족합니다."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "좋아요. 빠른 배송 굿굿. 광고 아니고 진짜 힘이 좋고 잘 늘어나고 잘 감깁니다. 내구성은 더 써 봐야 알겠지만 만족해요."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "기존 타사 제품보다 줄자 두께가 튼튼해서 긴 거리 측정 시 줄자가 휘지 않아요. 시작점 거치대의 유효성도 높고 작동도 원활합니다. 강추!"
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "작동이 잘 되고 글자도 명확해서 보기 편합니다. 추천합니다."
+        }
+      ],
+      "temuId": "601099760803119",
+      "temuUrl": "https://www.temu.com/kr/g-601099760803119.html",
+      "sourceTitle": "AIRAJ 내구성 강철 줄자 - 3m/5m/7.5m/10m, 자체 잠금, 쉬운 읽기 디스플레이, DIY 및 건설에서 정밀도를 위한 두꺼운 ABS 쉘로 접이식"
+    },
+    {
+      "id": "homefish-contour-gauge",
+      "category": "measure",
+      "name": "HOMEFISH 프로파일 윤곽 게이지",
+      "subtitle": "12.7cm / 25.4cm · 굴곡진 모서리 모양 그대로 복사",
+      "badge": "",
+      "price": 8900,
+      "originalPrice": 12900,
+      "costPrice": 3438,
+      "rating": 4.7,
+      "reviewCount": 282,
+      "soldCount": "1.66만",
+      "summary": "파이프·문틀·몰딩처럼 굴곡진 면에 대고 누르면 핀이 모양을 그대로 따라가, 다른 판재에 옮겨 그릴 수 있는 윤곽 게이지입니다. 타일·마루·도배 마감재를 딱 맞게 재단할 때 유용합니다. HOMEFISH 브랜드, 누적 판매 1.6만 개.",
+      "highlights": [
+        "굴곡진 모서리 모양을 그대로 떠서 옮겨 그리기",
+        "12.7cm(소형) · 25.4cm(대형) 용도별 선택",
+        "타일·판재·몰딩·마루 마감 재단에 유용",
+        "가볍고 잠금 핀이 있어 측정 후 모양 고정"
+      ],
+      "info": [
+        {
+          "label": "재료",
+          "value": "플라스틱"
+        },
+        {
+          "label": "브랜드",
+          "value": "HOMEFISH"
+        },
+        {
+          "label": "상품 ID",
+          "value": "DJ9170002"
+        },
+        {
+          "label": "크기",
+          "value": "12.7cm / 25.4cm"
+        },
+        {
+          "label": "용도",
+          "value": "타일·판재·몰딩 윤곽 복사"
+        }
+      ],
+      "optionLabel": "크기·색상",
+      "options": [
+        "25.4cm 레드",
+        "12.7cm 블루"
+      ],
+      "images": [
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-01.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-02.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-03.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-04.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-05.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-06.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-07.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-08.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-09.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-10.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-11.jpg"
+      ],
+      "detailImages": [
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-02.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-03.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-04.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-05.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-06.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-07.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-08.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-09.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-10.jpg",
+        "assets/products/homefish-contour-gauge/homefish-contour-gauge-11.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "아직 사용 전이지만 재단할 때 활용할 수 있을 것 같아요. 손쉽게 금형을 떠서 그리면 일일이 계약하는 번거로움을 피할 수 있는 마킹 용품이네요."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "좋아요."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 4,
+          "text": "매우 좋은 제품입니다. 아주 만족합니다. 초호화 제품이에요. 디자인도 좋아요."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "사진과 똑같아요. 가끔 선을 그리기 어려운 다양한 작업을 측정할 때 유용하게 쓰입니다."
+        }
+      ],
+      "temuId": "601104354756934",
+      "temuUrl": "https://www.temu.com/kr/g-601104354756934.html",
+      "sourceTitle": "HOMEFISH 12.7cm/25.4cm 프로파일 윤곽 게이지 라인 복사기 자 커팅 템플릿 건설 목공 측정기기 세라믹 타일링 타일 공구"
+    },
+    {
+      "id": "aluminum-scribing-gauge",
+      "category": "measure",
+      "name": "알루미늄 스크라이빙 게이지 컴퍼스",
+      "subtitle": "320mm / 550mm · 원형·곡선 재단용 센터 파인더 자",
+      "badge": "베스트",
+      "price": 8900,
+      "originalPrice": 12900,
+      "costPrice": 3477,
+      "rating": 4.8,
+      "reviewCount": 3141,
+      "soldCount": "15.2만",
+      "summary": "중심점을 잡고 반지름을 조절해 큰 원이나 호를 그리는 알루미늄 스크라이빙 게이지입니다. 320mm 모델은 최대 반지름 300mm, 550mm 모델은 최대 550mm까지 그릴 수 있습니다. 목공·보울 선반·인테리어 원형 재단에 쓰기 좋고 누적 판매 15.2만 개의 베스트셀러입니다.",
+      "highlights": [
+        "알루미늄 합금 바디로 가볍고 단단함",
+        "320mm: 반지름 36.5~300mm / 550mm: 반지름 36.5~550mm",
+        "중심추 방식으로 원·호를 정확하게 스크라이빙",
+        "누적 판매 15.2만 개 · 평점 4.8"
+      ],
+      "info": [
+        {
+          "label": "재료",
+          "value": "알루미늄 합금"
+        },
+        {
+          "label": "상품 ID",
+          "value": "CH37294"
+        },
+        {
+          "label": "320mm",
+          "value": "최소 반지름 36.5mm / 최대 300mm"
+        },
+        {
+          "label": "550mm",
+          "value": "최소 반지름 36.5mm / 최대 550mm"
+        },
+        {
+          "label": "용도",
+          "value": "원형·곡선 스크라이빙"
+        }
+      ],
+      "optionLabel": "길이",
+      "options": [
+        "320mm",
+        "550mm"
+      ],
+      "images": [
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-01.jpg",
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-02.jpg",
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-03.jpg",
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-04.jpg",
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-05.jpg",
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-06.jpg",
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-07.jpg",
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-02.jpg",
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-03.jpg",
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-04.jpg",
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-05.jpg",
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-06.jpg",
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-07.jpg",
+        "assets/products/aluminum-scribing-gauge/aluminum-scribing-gauge-08.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "원형 작업에서 갖고 싶던 대형 컴퍼스예요. 품질이 우수해 만족합니다. 큰 원을 재단할 때 불편하게 대형 물건을 놓고 그리지 않아도 되고, 반지름 조정이 자유롭고 중심추가 든든해요. 인테리어 작업에 유용합니다."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "생각보다 내구성과 기능성에 매우 만족합니다."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "외견상 튼튼해 보여서 좋습니다. 사용해 보고 좋으면 주위에 소개하겠습니다."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "꼭 필요했는데 가격도 착하고 너무 만족합니다."
+        }
+      ],
+      "temuId": "601099530553283",
+      "temuUrl": "https://www.temu.com/kr/g-601099530553283.html",
+      "sourceTitle": "320mm/550mm 목공용 스크라이빙 게이지 센터 파인더 자 (알루미늄 원형 스크라이빙 컴퍼스)"
+    },
+    {
+      "id": "mini-magnetic-level",
+      "category": "measure",
+      "name": "고정밀 미니 자석 수평계",
+      "subtitle": "자석 패드 · 포켓 사이즈 · 수평·수직 기포관",
+      "badge": "",
+      "price": 7900,
+      "originalPrice": 10900,
+      "costPrice": 2736,
+      "rating": 4.8,
+      "reviewCount": 517,
+      "soldCount": "1.49만",
+      "summary": "바닥면 전체가 자석 패드로 된 미니 수평계입니다. 냉장고·철제 선반·배관·프레임에 붙여 수평·수직을 바로 확인할 수 있고, 아크릴 바디라 가볍고 휴대하기 좋습니다. 전원이 필요 없어 배터리 걱정 없이 오래 씁니다.",
+      "highlights": [
+        "바닥면 전체 자석 패드 — 철제면에 바로 부착",
+        "아크릴 바디 · 포켓 사이즈",
+        "전원 불필요, 배터리 걱정 없음",
+        "좁은 공간·가구 설치·배관 점검에 유용"
+      ],
+      "info": [
+        {
+          "label": "유형",
+          "value": "정사각형"
+        },
+        {
+          "label": "재료",
+          "value": "아크릴"
+        },
+        {
+          "label": "전원",
+          "value": "전기 불필요"
+        },
+        {
+          "label": "자석",
+          "value": "바닥면 전체 자석 패드"
+        },
+        {
+          "label": "크기",
+          "value": "미니 포켓 사이즈"
+        }
+      ],
+      "optionLabel": "색상",
+      "options": [
+        "레드"
+      ],
+      "images": [
+        "assets/products/mini-magnetic-level/mini-magnetic-level-01.jpg",
+        "assets/products/mini-magnetic-level/mini-magnetic-level-02.jpg",
+        "assets/products/mini-magnetic-level/mini-magnetic-level-03.jpg",
+        "assets/products/mini-magnetic-level/mini-magnetic-level-04.jpg",
+        "assets/products/mini-magnetic-level/mini-magnetic-level-05.jpg",
+        "assets/products/mini-magnetic-level/mini-magnetic-level-06.jpg",
+        "assets/products/mini-magnetic-level/mini-magnetic-level-07.jpg",
+        "assets/products/mini-magnetic-level/mini-magnetic-level-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/mini-magnetic-level/mini-magnetic-level-02.jpg",
+        "assets/products/mini-magnetic-level/mini-magnetic-level-03.jpg",
+        "assets/products/mini-magnetic-level/mini-magnetic-level-04.jpg",
+        "assets/products/mini-magnetic-level/mini-magnetic-level-05.jpg",
+        "assets/products/mini-magnetic-level/mini-magnetic-level-06.jpg",
+        "assets/products/mini-magnetic-level/mini-magnetic-level-07.jpg",
+        "assets/products/mini-magnetic-level/mini-magnetic-level-08.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "수평도 잘 됩니다. 한쪽 바닥면 전체가 자석이라 잘 붙고 좋아요. 싸게 사서 감사합니다. 고장 안 나고 오래 갔으면 합니다."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "좁은 공간에서 작업할 때 수평을 맞추려고 주문했는데 수평도 잘 맞고 자석이 잘 붙어서 좋습니다."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "생각보다 배송을 빠르게 받았고 하자 없이 잘 왔어요. 반신반의했는데 가성비템으로 좋네요. 매우 만족합니다."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "여기저기 검색하다가 아주 좋은 상품을 저렴하게 구매했어요. 사용하기 간단하고 편해서 자주 쓸 것 같아요."
+        }
+      ],
+      "temuId": "606297126705438",
+      "temuUrl": "https://www.temu.com/kr/g-606297126705438.html",
+      "sourceTitle": "고정밀 미니 자석 수평계, 휴대용 신형 정밀 소형 가정용 밸런스 자"
+    },
+    {
+      "id": "cordless-driver-3-6v",
+      "category": "power",
+      "name": "3.6V 토크 조절 전동 드라이버 세트",
+      "subtitle": "직선 핸들 · 토크 조절 · LED 라이트 · 비트 다수",
+      "badge": "베스트",
+      "price": 29900,
+      "originalPrice": 38000,
+      "costPrice": 13934,
+      "rating": 4.8,
+      "reviewCount": 15090,
+      "soldCount": "33.1만",
+      "summary": "직선(펜) 형태 핸들에 토크 조절 다이얼과 LED 라이트를 담은 3.6V 충전식 전동 드라이버입니다. 가구 조립, 커튼 달기, 선반 설치, 전자제품 분해처럼 손목 힘을 아끼고 싶은 집안 작업에 좋습니다. 누적 판매 33.1만 개, 전동 공구 부문 베스트셀러 3위.",
+      "highlights": [
+        "토크 조절 다이얼 + LED 라이트로 어두운 곳도 작업 가능",
+        "직선 핸들 형태로 좁은 공간·정밀 조임에 유리",
+        "리튬 배터리 내장 · USB 충전",
+        "비트 구성에 따라 2개 / 20개 / 105피스 세트 선택"
+      ],
+      "info": [
+        {
+          "label": "공구 코드",
+          "value": "무선(충전식)"
+        },
+        {
+          "label": "재료",
+          "value": "고무 그립"
+        },
+        {
+          "label": "포함 항목",
+          "value": "배터리"
+        },
+        {
+          "label": "인증",
+          "value": "CE-RoHS, CE-MD, CE-EMC"
+        },
+        {
+          "label": "판매자",
+          "value": "TIANYI Tools"
+        },
+        {
+          "label": "평점",
+          "value": "4.8 · 리뷰 15,090건"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "컬러박스 2개 세트",
+        "컬러박스 20개 세트",
+        "PVC박스 105피스 세트"
+      ],
+      "images": [
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-01.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-02.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-03.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-04.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-05.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-06.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-07.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-08.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-09.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-10.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-11.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-12.jpg"
+      ],
+      "detailImages": [
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-02.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-03.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-04.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-05.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-06.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-07.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-08.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-09.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-10.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-11.jpg",
+        "assets/products/cordless-driver-3-6v/cordless-driver-3-6v-12.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "기존에 쓰던 전동드라이버가 과부하로 고장 나서 바꿨는데 대체품으로 딱 좋아요. 스크루 속도 조절이 되고 LED가 있어 어두운 곳에서도 편합니다. 드라이버 비트 종류도 많고 결합도 잘 돼요."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "생각보다 힘이 좋아서 가격 대비 만족합니다. 커튼 달기, 청소기 거치대, 벽 선반 설치를 하루 만에 다 끝냈어요. 손으로만 하던 일이라 신세계였습니다."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "비즈 액세서리를 만드는 취미가 생겨 이것저것 샀는데, 종류가 다양해 고르는 재미가 있어요. 가격도 부담 없어서 여러 가지 사기 좋습니다."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "박스 포장은 없었지만 파손 없이 잘 도착했어요. 충전도 잘 되고 힘도 좋습니다. 배터리 잔량 표시가 토크 조절 게이지 역할도 하네요. 버튼이 조금 민감해서 익숙해질 때까지 연습이 필요할 것 같아요."
+        }
+      ],
+      "temuId": "601099518007045",
+      "temuUrl": "https://www.temu.com/kr/g-601099518007045.html",
+      "sourceTitle": "토크 조절식 직선 핸들 3.6V 전동 드라이버 1세트, 리튬 배터리 포함 소형 다기능 분해 및 나사 조임 공구"
+    },
+    {
+      "id": "precision-driver-46in1",
+      "category": "power",
+      "name": "46-in-1 전동 드라이버 세트",
+      "subtitle": "펜 스타일 · USB 충전 · 비트 46종 수납 케이스",
+      "badge": "",
+      "price": 27900,
+      "originalPrice": 35000,
+      "costPrice": 11822,
+      "rating": 4.8,
+      "reviewCount": 2083,
+      "soldCount": "4.29만",
+      "summary": "펜처럼 쥐고 쓰는 46-in-1 전동 드라이버 키트입니다. 나사 머리 모양에 맞춰 비트를 바꿔 끼우는 방식이라 여러 드라이버를 따로 둘 필요가 없습니다. 사선으로 정렬된 케이스에 비트가 고정돼 꺼내 쓰기 편하고, USB로 충전합니다.",
+      "highlights": [
+        "46가지 비트가 한 케이스에 정리되는 올인원 구성",
+        "펜 스타일 그립 + 앞날 자석 홀더로 비트 교체가 쉬움",
+        "USB 충전식 리튬 배터리",
+        "가정용 가구 조립·전자제품 수리에 적합"
+      ],
+      "info": [
+        {
+          "label": "공구 코드",
+          "value": "무선"
+        },
+        {
+          "label": "포함 항목",
+          "value": "배터리"
+        },
+        {
+          "label": "전원",
+          "value": "USB 충전"
+        },
+        {
+          "label": "구성",
+          "value": "46-in-1 세트"
+        },
+        {
+          "label": "색상",
+          "value": "주황색 / 그레이"
+        }
+      ],
+      "optionLabel": "색상",
+      "options": [
+        "주황색",
+        "그레이"
+      ],
+      "images": [
+        "assets/products/precision-driver-46in1/precision-driver-46in1-01.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-02.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-03.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-04.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-05.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-06.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-07.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-08.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-09.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/precision-driver-46in1/precision-driver-46in1-02.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-03.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-04.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-05.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-06.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-07.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-08.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-09.jpg",
+        "assets/products/precision-driver-46in1/precision-driver-46in1-10.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "회색으로 주문한 46-in-1 전동 드라이버 세트입니다. 나사 머리 모양에 맞춰 비트를 바꿔 끼우는 방식이라 여러 종류의 드라이버를 하나씩 따로 구비할 필요가 줄어드는 점이 좋네요. 집에서 쓸 공구를 찾는 분은 필요한 비트가 구성에 들어 있는지 확인해 보세요. 직접 사용해 보니 만족스럽습니다."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "아주 특이한 케이스에 잘 정렬되어 있네요. 꺼내 쓰기 쉽도록 방향이 기울어져 있고, 전동공구는 테무산이 정말 좋은 것 같아요."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "선물로 받은 물품인데 작동해 보니 매끄럽게 잘 작동합니다. 구성 부품이 독특하고 섬세한 나사를 잠그고 풀 때 이만한 게 없습니다. 매우 만족합니다."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "펜 스타일이라 손에 딱 쥐어지고 앞날도 자석이라 좋아요. 날도 케이스에 사선으로 꽂혀 있어 빼고 꽂기 좋고, 배송 빠르고 가격도 맘에 들어요."
+        }
+      ],
+      "temuId": "601099636492679",
+      "temuUrl": "https://www.temu.com/kr/g-601099636492679.html",
+      "sourceTitle": "전동 드라이버 세트, 저소음, 내구성, 고 토크 충전식, 가정용 46-in-1 다기능 휴대용 공구 키트"
+    },
+    {
+      "id": "vman-68in1-driver-kit",
+      "category": "power",
+      "name": "VMAN 68-in-1 전동 드라이버 정밀 키트",
+      "subtitle": "마그네틱 비트 64종 · 휴대폰·노트북·시계 수리",
+      "badge": "",
+      "price": 69900,
+      "originalPrice": 89000,
+      "costPrice": 31684,
+      "rating": 4.8,
+      "reviewCount": 378,
+      "soldCount": "2.9만",
+      "summary": "마그네틱 비트 64종이 들어 있는 VMAN 68-in-1 정밀 전동 드라이버 키트입니다. 휴대폰, 카메라, 노트북, 시계 같은 작은 나사를 조립·분해할 때 쓰며, USB 충전식이라 책상 위에 두고 쓰기 좋습니다. 브랜드 공식 스토어 제품으로 누적 2.9만 개 판매.",
+      "highlights": [
+        "마그네틱 정밀 비트 64종 + 드라이버 = 68 in 1",
+        "휴대폰·카메라·노트북·시계 등 소형 기기 수리용",
+        "크롬 바나듐 강철 비트 · USB 충전",
+        "브랜드 공식 스토어 VMAN (평점 4.8)"
+      ],
+      "info": [
+        {
+          "label": "소재",
+          "value": "크롬 바나듐 강"
+        },
+        {
+          "label": "전원",
+          "value": "USB 충전"
+        },
+        {
+          "label": "작동 전압",
+          "value": "≤36V"
+        },
+        {
+          "label": "구성",
+          "value": "68 in 1 (비트 64개)"
+        },
+        {
+          "label": "인증",
+          "value": "CE-RoHS, CE-MD, CE-EMC"
+        },
+        {
+          "label": "브랜드",
+          "value": "VMAN"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "68 in 1 세트"
+      ],
+      "images": [
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-01.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-02.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-03.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-04.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-05.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-06.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-07.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-08.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-09.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-10.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-11.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-12.jpg"
+      ],
+      "detailImages": [
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-02.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-03.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-04.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-05.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-06.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-07.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-08.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-09.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-10.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-11.jpg",
+        "assets/products/vman-68in1-driver-kit/vman-68in1-driver-kit-12.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "육각이 필요해서 샀는데 여러 번이 안 보였어요. 뒤집어 보니 뒷면에 있었습니다. 아직 사용 전이지만 일단 만족스러워요."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "아주 만족합니다. 작은 소공구 작업에 적합합니다. 십자, 육각, 일자 비트가 조금 더 있었으면 좋겠어요."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "가격 대비 훌륭합니다."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "굿굿. 생각보다 힘이 좋아요."
+        }
+      ],
+      "temuId": "601099544175771",
+      "temuUrl": "https://www.temu.com/kr/g-601099544175771.html",
+      "sourceTitle": "VMAN 68 in 1 전동 드라이버 키트, 64개 마그네틱 비트 포함, 휴대폰 카메라 노트북 시계 수리용 무선 정밀 드라이버 공구"
+    },
+    {
+      "id": "impact-socket-14pcs",
+      "category": "power",
+      "name": "14피스 임팩트 스크루드라이버 소켓 세트",
+      "subtitle": "1/4인치 육각 샹크 · 전동 드릴·임팩트 렌치 겸용",
+      "badge": "",
+      "price": 7900,
+      "originalPrice": 10900,
+      "costPrice": 2469,
+      "rating": 4.8,
+      "reviewCount": 1490,
+      "soldCount": "3.06만",
+      "summary": "전동 드릴이나 임팩트 렌치에 끼워 쓰는 1/4인치(6.35mm) 육각 샹크 소켓 세트입니다. 소켓·연장 어댑터 등 14개가 한 세트로 들어 있어 너트 조임, 가구 조립, 자동차·가전 분해에 두루 씁니다. 탄소강 소재로 누적 3만 개 이상 팔린 제품입니다.",
+      "highlights": [
+        "1/4인치(6.35mm) 육각 샹크 — 전동 드릴·임팩트 렌치 호환",
+        "소켓·연장·어댑터까지 14개 풀 세트",
+        "탄소강 소재로 내구성 확보",
+        "너트 조임·가구 조립·정비 작업용"
+      ],
+      "info": [
+        {
+          "label": "재료",
+          "value": "탄소강"
+        },
+        {
+          "label": "샹크",
+          "value": "1/4인치(6.35mm) 육각"
+        },
+        {
+          "label": "구성",
+          "value": "14개 세트(소켓·연장·어댑터)"
+        },
+        {
+          "label": "브랜드",
+          "value": "BUFF STACK FULL"
+        },
+        {
+          "label": "전원",
+          "value": "전기 불필요(수동 소켓)"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "14개 세트"
+      ],
+      "images": [
+        "assets/products/impact-socket-14pcs/impact-socket-14pcs-01.jpg",
+        "assets/products/impact-socket-14pcs/impact-socket-14pcs-02.jpg",
+        "assets/products/impact-socket-14pcs/impact-socket-14pcs-03.jpg",
+        "assets/products/impact-socket-14pcs/impact-socket-14pcs-04.jpg",
+        "assets/products/impact-socket-14pcs/impact-socket-14pcs-05.jpg",
+        "assets/products/impact-socket-14pcs/impact-socket-14pcs-06.jpg",
+        "assets/products/impact-socket-14pcs/impact-socket-14pcs-07.jpg"
+      ],
+      "detailImages": [
+        "assets/products/impact-socket-14pcs/impact-socket-14pcs-02.jpg",
+        "assets/products/impact-socket-14pcs/impact-socket-14pcs-03.jpg",
+        "assets/products/impact-socket-14pcs/impact-socket-14pcs-04.jpg",
+        "assets/products/impact-socket-14pcs/impact-socket-14pcs-05.jpg",
+        "assets/products/impact-socket-14pcs/impact-socket-14pcs-06.jpg",
+        "assets/products/impact-socket-14pcs/impact-socket-14pcs-07.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "너트 조임에 쓰려고 샀습니다. 육안으로 봤을 때 튼튼해 보이고 가격 대비 정말 저렴하게 샀습니다. 지인들에게 추천합니다."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "좋은 제품 빠른 배송 정말 감사합니다."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "감사합니다. 잘 받았습니다. 잘 쓰겠습니다."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "단단해 보이네요. 아직 사용은 안 해 봤습니다."
+        }
+      ],
+      "temuId": "601103132505621",
+      "temuUrl": "https://www.temu.com/kr/g-601103132505621.html",
+      "sourceTitle": "14개 세트 임팩트 스크루드라이버 소켓, 연장 소켓 어댑터 및 1/4인치(6.35mm) 육각 샹크 전기 드릴·임팩트 렌치 겸용"
+    },
+    {
+      "id": "tile-leveling-kit",
+      "category": "site",
+      "name": "타일 레벨링 키트 (레벨러 + 2mm 크로스 클립)",
+      "subtitle": "재사용 웨지·클립 · 타일 높이·간격 정렬",
+      "badge": "",
+      "price": 7900,
+      "originalPrice": 10900,
+      "costPrice": 2869,
+      "rating": 4.8,
+      "reviewCount": 431,
+      "soldCount": "5,097",
+      "summary": "타일 사이에 2mm 크로스 클립을 끼우고 레벨러(웨지)를 밀어 넣어 높이와 간격을 맞추는 타일 레벨링 키트입니다. 타일 시공 후 클립을 떼어 내고 레벨러는 다시 쓸 수 있어, 셀프 타일 시공에서 단차를 줄이는 데 도움이 됩니다.",
+      "highlights": [
+        "2mm 크로스 클립으로 타일 간격을 일정하게",
+        "레벨러(웨지)로 타일 높낮이 단차 보정",
+        "레벨러 재사용 가능",
+        "120개 / 240개 구성 중 선택"
+      ],
+      "info": [
+        {
+          "label": "재료",
+          "value": "플라스틱"
+        },
+        {
+          "label": "상품 ID",
+          "value": "UR1689968"
+        },
+        {
+          "label": "클립 간격",
+          "value": "2mm"
+        },
+        {
+          "label": "박스 크기",
+          "value": "20 × 10 × 3cm"
+        },
+        {
+          "label": "구성",
+          "value": "120개 / 240개 세트"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "120개 세트 (레벨러 20 + 클립 100)",
+        "240개 세트 (레벨러 40 + 클립 200)"
+      ],
+      "images": [
+        "assets/products/tile-leveling-kit/tile-leveling-kit-01.jpg",
+        "assets/products/tile-leveling-kit/tile-leveling-kit-02.jpg",
+        "assets/products/tile-leveling-kit/tile-leveling-kit-03.jpg",
+        "assets/products/tile-leveling-kit/tile-leveling-kit-04.jpg",
+        "assets/products/tile-leveling-kit/tile-leveling-kit-05.jpg",
+        "assets/products/tile-leveling-kit/tile-leveling-kit-06.jpg",
+        "assets/products/tile-leveling-kit/tile-leveling-kit-07.jpg",
+        "assets/products/tile-leveling-kit/tile-leveling-kit-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/tile-leveling-kit/tile-leveling-kit-02.jpg",
+        "assets/products/tile-leveling-kit/tile-leveling-kit-03.jpg",
+        "assets/products/tile-leveling-kit/tile-leveling-kit-04.jpg",
+        "assets/products/tile-leveling-kit/tile-leveling-kit-05.jpg",
+        "assets/products/tile-leveling-kit/tile-leveling-kit-06.jpg",
+        "assets/products/tile-leveling-kit/tile-leveling-kit-07.jpg",
+        "assets/products/tile-leveling-kit/tile-leveling-kit-08.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "사용 전입니다. 좋을 것 같아요. 사용 후 재평가하겠습니다."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "배송물을 확인하다가 이 레벨러를 발견했습니다. 도자기(타일) 작업에 새로 추가된 제품인데, 확실히 작업을 더 쉽게 만들어 줄 것입니다. 효과적이고 기술적인 방법이네요. 감사합니다."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "제품 배송이 정말 좋았어요. 모든 것이 아주 좋은 상태로 도착했고 제품 자체도 기대 이상이었습니다. 품질과 서비스 모두에 매우 만족합니다."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "아주 실용적이고 사진과 똑같이 생겼어요. 아직 완전히 사용해 보진 않았지만 마음에 들어요."
+        }
+      ],
+      "temuId": "601100414135897",
+      "temuUrl": "https://www.temu.com/kr/g-601100414135897.html",
+      "sourceTitle": "타일 레벨링 키트 (레벨러 20개 + 2mm 클립 100개 / 레벨러 40개 + 클립 200개), 재사용 가능한 타일 포지셔닝·정렬 도구"
+    },
+    {
+      "id": "woodworking-bar-clamp",
+      "category": "site",
+      "name": "NEWSHARK 목공용 바 클램프",
+      "subtitle": "클램프/스프레더 겸용 · 퀵 그립 트리거",
+      "badge": "",
+      "price": 22900,
+      "originalPrice": 28900,
+      "costPrice": 9874,
+      "rating": 4.7,
+      "reviewCount": 723,
+      "soldCount": "2.35만",
+      "summary": "방아쇠(트리거)를 당겨 빠르게 조이고, 반대로 뒤집어 벌리는 스프레더로도 쓸 수 있는 목공용 바 클램프입니다. 나무 접착제를 바르고 고정하거나, 가구 조립·목재 절단 시 단단히 물릴 때 편합니다. NEWSHARK 브랜드, 누적 2.35만 개 판매.",
+      "highlights": [
+        "클램프 + 스프레더 겸용 퀵 그립 타입",
+        "트리거 방식으로 한 손으로 빠르게 조임",
+        "스테인리스 스틸 소재 · 목공·가구 조립용",
+        "평점 4.7 · 리뷰 723건의 검증 제품"
+      ],
+      "info": [
+        {
+          "label": "소재",
+          "value": "스테인리스 스틸"
+        },
+        {
+          "label": "브랜드",
+          "value": "NEWSHARK"
+        },
+        {
+          "label": "상품 ID",
+          "value": "KH08958"
+        },
+        {
+          "label": "방식",
+          "value": "퀵 그립 트리거, 클램프/스프레더 겸용"
+        },
+        {
+          "label": "모델",
+          "value": "A"
+        }
+      ],
+      "optionLabel": "모델",
+      "options": [
+        "모델 A"
+      ],
+      "images": [
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-01.jpg",
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-02.jpg",
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-03.jpg",
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-04.jpg",
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-05.jpg",
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-06.jpg",
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-07.jpg",
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-02.jpg",
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-03.jpg",
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-04.jpg",
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-05.jpg",
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-06.jpg",
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-07.jpg",
+        "assets/products/woodworking-bar-clamp/woodworking-bar-clamp-08.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "목공용으로 샀는데 단단하게 잘 붙잡아 주네요. 목공할 때 잘 사용할 수 있을 것 같습니다."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "목공 작업할 때 나무 접착제 바르고 하루 이틀 고정하기 위해 구매했습니다. 다양하게 사용할 수 있습니다."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "고맙습니다. 잘 사용할게요."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "그냥 그래요. 잘 써 보겠습니다."
+        }
+      ],
+      "temuId": "601099515975823",
+      "temuUrl": "https://www.temu.com/kr/g-601099515975823.html",
+      "sourceTitle": "목공용 바 클램프 (클램프/스프레더 겸용 퀵 그립 트리거 클램프, NEWSHARK)"
+    },
+    {
+      "id": "right-angle-locator-set",
+      "category": "site",
+      "name": "Craftsman 90도 직각 로케이터 16종 세트",
+      "subtitle": "3인치 6개 + 4인치 4개 + 고정 클램프 6개",
+      "badge": "",
+      "price": 19900,
+      "originalPrice": 25900,
+      "costPrice": 8793,
+      "rating": 4.8,
+      "reviewCount": 602,
+      "soldCount": "2.18만",
+      "summary": "목재·판재를 90도로 맞춰 고정해 주는 직각 로케이터 세트입니다. 3인치 6개, 4인치 4개, 고정 클램프 6개로 총 16개 구성이라 사진 프레임·옷장·상자·캐비닛을 만들 때 직각을 잡기 편합니다. ABS 소재로 가볍고, 누적 2.18만 개가 팔린 베스트셀러입니다.",
+      "highlights": [
+        "3인치 6개 + 4인치 4개 + 고정 클램프 6개 = 16종",
+        "ABS 소재로 수축·파손·마모에 강함",
+        "사진 프레임·옷장·상자·캐비닛 조립에 유용",
+        "누적 2.18만 개 판매 · 평점 4.8"
+      ],
+      "info": [
+        {
+          "label": "소재",
+          "value": "ABS"
+        },
+        {
+          "label": "상품 ID",
+          "value": "UG494870"
+        },
+        {
+          "label": "구성",
+          "value": "3인치 6개, 4인치 4개, 클램프 6개"
+        },
+        {
+          "label": "특징",
+          "value": "수축·파손·마모 방지"
+        },
+        {
+          "label": "각도",
+          "value": "90도 직각"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "오렌지 16개/박스"
+      ],
+      "images": [
+        "assets/products/right-angle-locator-set/right-angle-locator-set-01.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-02.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-03.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-04.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-05.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-06.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-07.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-08.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-09.jpg"
+      ],
+      "detailImages": [
+        "assets/products/right-angle-locator-set/right-angle-locator-set-02.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-03.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-04.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-05.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-06.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-07.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-08.jpg",
+        "assets/products/right-angle-locator-set/right-angle-locator-set-09.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "목공 작업에 필요하여 구매했습니다. 제품이 좋아서 만족입니다."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "금액 대비 좋습니다."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "재질이 튼튼하고 가격도 좋아요. 나무를 단단히 고정해 줘요. 배송도 빨랐습니다."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "상품이 아주 좋은 상태로 도착했고 제 일을 훨씬 수월하게 해줄 것 같아요. 재질도 좋고 상품 설명과 똑같아요."
+        }
+      ],
+      "temuId": "601099757568718",
+      "temuUrl": "https://www.temu.com/kr/g-601099757568718.html",
+      "sourceTitle": "Craftsman 90도 직각 로케이터 세트 (3인치 6개 + 4인치 4개 + 고정 클램프 6개, 16개/박스)"
+    },
+    {
+      "id": "silicone-sealer-kit",
+      "category": "site",
+      "name": "실리콘 틈새 실러 어플리케이터 4종 세트",
+      "subtitle": "실리콘 마감 스크레이퍼 4종 · 욕실·주방·창문",
+      "badge": "베스트",
+      "price": 4900,
+      "originalPrice": 7900,
+      "costPrice": 1326,
+      "rating": 4.8,
+      "reviewCount": 3878,
+      "soldCount": "29.1만",
+      "summary": "욕실·주방·창문·싱크대의 실리콘 실란트를 깔끔하게 바르고 정리하는 4종 스크레이퍼 세트입니다. 노즐 모양에 맞춰 밀면 실리콘 마감이 매끈하게 되고, 굳은 실리콘을 떼어 내는 용도로도 씁니다. 누적 29.1만 개 판매, 평점 4.8의 인기 상품입니다.",
+      "highlights": [
+        "실리콘 실란트 바르기 + 마감 정리 겸용 4종",
+        "욕실·주방·창문·싱크대 줄눈 보수에 유용",
+        "다양한 노즐 모양으로 각도별 마감 가능",
+        "누적 29.1만 개 판매 · 평점 4.8"
+      ],
+      "info": [
+        {
+          "label": "재료",
+          "value": "실리콘·플라스틱"
+        },
+        {
+          "label": "브랜드",
+          "value": "ALL INTO"
+        },
+        {
+          "label": "전원",
+          "value": "전기 불필요"
+        },
+        {
+          "label": "구성",
+          "value": "실러 어플리케이터 + 스크레이퍼 4종"
+        },
+        {
+          "label": "용도",
+          "value": "욕실·주방·창문 실란트 마감"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "블루 4종 세트"
+      ],
+      "images": [
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-01.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-02.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-03.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-04.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-05.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-06.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-07.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-08.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-09.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-10.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-11.jpg"
+      ],
+      "detailImages": [
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-02.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-03.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-04.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-05.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-06.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-07.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-08.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-09.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-10.jpg",
+        "assets/products/silicone-sealer-kit/silicone-sealer-kit-11.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "좋은 상품 잘 받았습니다. 아직 사용 전이지만 잘 되겠지요."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "여러 가지 모양이라 활용도가 높아요. 살짝 단단한 느낌입니다."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "실리콘 마감이 훨씬 깔끔해졌습니다. 여러 용도로 쓸 수 있어 좋아요."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "감사합니다. 항상 좋은 제품을 보내주셔서 고맙습니다. 수고하세요."
+        }
+      ],
+      "temuId": "601099517629843",
+      "temuUrl": "https://www.temu.com/kr/g-601099517629843.html",
+      "sourceTitle": "1세트 다기능 실리콘 틈새 실러 어플리케이터 + 4개 스크레이퍼 세트 (실란트 접합·마감 도구)"
+    },
+    {
+      "id": "horusdy-ratchet-wrench-12",
+      "category": "hand",
+      "name": "HORUSDY 12피스 라쳇 렌치 세트",
+      "subtitle": "8-19mm · 72톱니 · 크롬 바나듐 강철 · 정리함 포함",
+      "badge": "베스트",
+      "price": 64900,
+      "originalPrice": 82000,
+      "costPrice": 29503,
+      "rating": 4.8,
+      "reviewCount": 2034,
+      "soldCount": "3.33만",
+      "summary": "8mm부터 19mm까지 12가지 크기의 라쳇 콤비네이션 렌치 세트입니다. 72톱니 래칫으로 좁은 공간에서도 짧은 각도로 돌릴 수 있고, 크롬 바나듐 강철 본체로 내구성이 좋습니다. 정리함이 포함돼 있어 차량·공구함에 두고 쓰기 좋습니다. 브랜드 공식 스토어 HORUSDY, 누적 3.33만 개 판매.",
+      "highlights": [
+        "8·9·10·11·12·13·14·15·16·17·18·19mm 12피스",
+        "72톱니 래칫 — 좁은 공간에서도 짧게 돌려 조임",
+        "크롬 바나듐 강철 본체 · 정리함 포함",
+        "브랜드 공식 스토어 HORUSDY · 평점 4.8 (리뷰 2,034건)"
+      ],
+      "info": [
+        {
+          "label": "본체 재질",
+          "value": "크롬 바나듐 강"
+        },
+        {
+          "label": "브랜드",
+          "value": "HORUSDY"
+        },
+        {
+          "label": "상품 ID",
+          "value": "AP140244"
+        },
+        {
+          "label": "구성",
+          "value": "12피스 (8-19mm)"
+        },
+        {
+          "label": "톱니 수",
+          "value": "72톱니"
+        },
+        {
+          "label": "모델",
+          "value": "81113"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "8-19mm 12피스 세트"
+      ],
+      "images": [
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-01.jpg",
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-02.jpg",
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-03.jpg",
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-04.jpg",
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-05.jpg",
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-06.jpg",
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-07.jpg",
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-02.jpg",
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-03.jpg",
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-04.jpg",
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-05.jpg",
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-06.jpg",
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-07.jpg",
+        "assets/products/horusdy-ratchet-wrench-12/horusdy-ratchet-wrench-12-08.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "명품입니다. 차에 하나 두고 쓰는데 진짜 좋습니다. 집에도 두려고요. 내구성도 좋고 제품 품질 자체가 나무랄 데가 없어요."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "아주 좋은데요. 포장도 잘 되어서 좋고 퀄리티 좋습니다."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "아직 사용 전이지만 보기에는 생각했던 것보다 품질이 꽤 좋아 보입니다. 내구성만 좋다면 명품 소리를 들을 만할 겁니다. 중국 제품 수준이 꽤 높아졌다는 생각이 드네요. 오래 쓸 수 있는 내구성이 기대됩니다."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "이 제품 역시 괜찮아요. 귀하의 제품을 신뢰할 수 있어서 다행입니다."
+        }
+      ],
+      "temuId": "601099582645376",
+      "temuUrl": "https://www.temu.com/kr/g-601099582645376.html",
+      "sourceTitle": "호루스디 12피스 미터식 래칫 렌치 세트 (8-19mm, 정리함 포함, 72톱니, 크롬 바나듐 강철)"
+    },
+    {
+      "id": "crv-pliers-3pcs",
+      "category": "hand",
+      "name": "크롬 바나듐 플라이어 3종 세트",
+      "subtitle": "15.24cm 베벨·뾰족·와이어 커터 3종",
+      "badge": "",
+      "price": 15900,
+      "originalPrice": 20900,
+      "costPrice": 6558,
+      "rating": 4.8,
+      "reviewCount": 1645,
+      "soldCount": "3.43만",
+      "summary": "베벨 입 플라이어, 뾰족한 입 플라이어, 스틸 와이어 커터가 한 세트로 묶인 3종 플라이어입니다. 크롬 바나듐 강철 소재로 단단하고, 전선 절단·나사 조임·전기 배선 작업에 두루 씁니다. 누적 3.43만 개 판매의 수공구 베스트셀러 24위.",
+      "highlights": [
+        "베벨 입 + 뾰족한 입 + 스틸 와이어 커터 3종",
+        "크롬 바나듐 강철 소재로 단단한 내구성",
+        "전선 절단·나사 조임·배선 작업용",
+        "누적 3.43만 개 판매 · 평점 4.8 (리뷰 1,645건)"
+      ],
+      "info": [
+        {
+          "label": "소재",
+          "value": "크롬 바나듐 강"
+        },
+        {
+          "label": "구성",
+          "value": "3종 세트 (15.24cm 베벨 입, 뾰족한 입, 스틸 와이어 커터)"
+        },
+        {
+          "label": "용도",
+          "value": "전기·배선·일반 수공구"
+        },
+        {
+          "label": "기능",
+          "value": "와이어 절단·나사 조임"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "3개 세트 (베벨 + 뾰족 + 와이어 커터)"
+      ],
+      "images": [
+        "assets/products/crv-pliers-3pcs/crv-pliers-3pcs-01.jpg",
+        "assets/products/crv-pliers-3pcs/crv-pliers-3pcs-02.jpg",
+        "assets/products/crv-pliers-3pcs/crv-pliers-3pcs-03.jpg",
+        "assets/products/crv-pliers-3pcs/crv-pliers-3pcs-04.jpg",
+        "assets/products/crv-pliers-3pcs/crv-pliers-3pcs-05.jpg"
+      ],
+      "detailImages": [
+        "assets/products/crv-pliers-3pcs/crv-pliers-3pcs-02.jpg",
+        "assets/products/crv-pliers-3pcs/crv-pliers-3pcs-03.jpg",
+        "assets/products/crv-pliers-3pcs/crv-pliers-3pcs-04.jpg",
+        "assets/products/crv-pliers-3pcs/crv-pliers-3pcs-05.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "가성비 좋은 제품입니다."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "그냥저냥 무난합니다."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "구입한 산업용 크롬 바나듐 강철 플라이어 세트를 받아보니 재질이 단단하며 공구로 적합하고 가격이 저렴하여 만족합니다."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "손잡이 부분의 재질도 좋습니다. 이미 사용해봤는데 케이블을 자르는 칼날이 정말 훌륭합니다."
+        }
+      ],
+      "temuId": "601099664973336",
+      "temuUrl": "https://www.temu.com/kr/g-601099664973336.html",
+      "sourceTitle": "산업용 크롬 바나듐 강철 플라이어 세트 (3피스: 15.24cm 베벨 입 + 뾰족한 입 + 스틸 와이어 커터)"
+    },
+    {
+      "id": "airaj-locking-pliers-3",
+      "category": "hand",
+      "name": "AIRAJ 잠금 플라이어 3종 세트",
+      "subtitle": "고토크 바이스 그립 · 용접·고정 작업용",
+      "badge": "",
+      "price": 19900,
+      "originalPrice": 25900,
+      "costPrice": 8293,
+      "rating": 4.7,
+      "reviewCount": 1614,
+      "soldCount": "2.69만",
+      "summary": "압력을 가해 잠그면 그대로 물려 있는 잠금 플라이어(바이스 그립) 3종 세트입니다. 고토크로 단단히 고정돼 용접·금속 가공·배관 고정 작업에 좋습니다. 스테인리스 스틸 소재에 직선 핸들로 그립감이 편합니다. AIRAJ 공식 스토어, 누적 2.69만 개 판매.",
+      "highlights": [
+        "3종 세트 — 용도별 크기로 골라 쓰기",
+        "고토크 잠금 방식으로 고정력이 탄탄함",
+        "스테인리스 스틸 소재 · 직선 핸들 그립",
+        "AIRAJ 공식 스토어 · 평점 4.7 (리뷰 1,614건)"
+      ],
+      "info": [
+        {
+          "label": "소재",
+          "value": "금속(스테인리스 스틸)"
+        },
+        {
+          "label": "브랜드",
+          "value": "AIRAJ"
+        },
+        {
+          "label": "구성",
+          "value": "3개 세트"
+        },
+        {
+          "label": "특징",
+          "value": "고토크 · 고정 클램핑 · 직선 핸들"
+        },
+        {
+          "label": "용도",
+          "value": "용접·금속 가공·고정 작업"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "3개 세트"
+      ],
+      "images": [
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-01.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-02.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-03.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-04.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-05.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-06.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-07.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-08.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-09.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-10.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-11.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-12.jpg"
+      ],
+      "detailImages": [
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-02.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-03.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-04.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-05.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-06.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-07.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-08.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-09.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-10.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-11.jpg",
+        "assets/products/airaj-locking-pliers-3/airaj-locking-pliers-3-12.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "구성품 3개가 깔끔하게 들어 있어서 보관하기 편하고, 잠금 힘도 탄탄해서 용접이나 고정 작업할 때 유용합니다. 가격 대비 전반적으로 만족스러워요."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "훌륭한 잠금 플라이어와 튼튼한 바이스 그립입니다."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "제품에 문제없이 잘 도착했습니다. 가격도 저렴하고 튼튼해 보입니다. 잘 산 것 같습니다."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "이렇게 싼 가격에 세 가지 종류나 되는 공구를 살 수 있다는 게 놀라울 뿐입니다. 제품도 묵직하고 손에 착 감기는 게 앞으로 잘 사용하게 될 것 같습니다."
+        }
+      ],
+      "temuId": "601099523323974",
+      "temuUrl": "https://www.temu.com/kr/g-601099523323974.html",
+      "sourceTitle": "AIRAJ 잠금 플라이어 3종 세트 (용접·산업용 고토크 고정 클램핑 바이스 그립)"
+    },
+    {
+      "id": "led-work-light",
+      "category": "electro",
+      "name": "LED 충전식 작업등 (자석 + 후크)",
+      "subtitle": "핸드헬드 손전등 · 차량 수리·비상용",
+      "badge": "",
+      "price": 24900,
+      "originalPrice": 31900,
+      "costPrice": 11190,
+      "rating": 4.8,
+      "reviewCount": 811,
+      "soldCount": "9,327",
+      "summary": "뒷면 자석과 고리 후크가 달린 충전식 LED 작업등입니다. 차량 정비·배관·전기 작업처럼 손이 어두운 곳을 비춰야 할 때, 철제면에 붙이거나 걸어 두고 양손을 자유롭게 쓸 수 있습니다. USB(A타입·C타입) 충전을 지원합니다.",
+      "highlights": [
+        "후면 자석 3곳 + 고리 후크로 어디든 고정",
+        "USB A·C타입 겸용 충전",
+        "밝은 LED 조명 · 휴대용 손전등 겸용",
+        "차량 수리·비상용·야외 검사등으로 활용"
+      ],
+      "info": [
+        {
+          "label": "빔 유형",
+          "value": "스팟 빔"
+        },
+        {
+          "label": "구성품",
+          "value": "USB 케이블 포함"
+        },
+        {
+          "label": "충전",
+          "value": "USB A타입·C타입"
+        },
+        {
+          "label": "자석",
+          "value": "후면 3곳"
+        },
+        {
+          "label": "방수",
+          "value": "방수 기능 없음"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "1개"
+      ],
+      "images": [
+        "assets/products/led-work-light/led-work-light-01.jpg",
+        "assets/products/led-work-light/led-work-light-02.jpg",
+        "assets/products/led-work-light/led-work-light-03.jpg",
+        "assets/products/led-work-light/led-work-light-04.jpg",
+        "assets/products/led-work-light/led-work-light-05.jpg",
+        "assets/products/led-work-light/led-work-light-06.jpg",
+        "assets/products/led-work-light/led-work-light-07.jpg",
+        "assets/products/led-work-light/led-work-light-08.jpg",
+        "assets/products/led-work-light/led-work-light-09.jpg",
+        "assets/products/led-work-light/led-work-light-10.jpg",
+        "assets/products/led-work-light/led-work-light-11.jpg",
+        "assets/products/led-work-light/led-work-light-12.jpg"
+      ],
+      "detailImages": [
+        "assets/products/led-work-light/led-work-light-02.jpg",
+        "assets/products/led-work-light/led-work-light-03.jpg",
+        "assets/products/led-work-light/led-work-light-04.jpg",
+        "assets/products/led-work-light/led-work-light-05.jpg",
+        "assets/products/led-work-light/led-work-light-06.jpg",
+        "assets/products/led-work-light/led-work-light-07.jpg",
+        "assets/products/led-work-light/led-work-light-08.jpg",
+        "assets/products/led-work-light/led-work-light-09.jpg",
+        "assets/products/led-work-light/led-work-light-10.jpg",
+        "assets/products/led-work-light/led-work-light-11.jpg",
+        "assets/products/led-work-light/led-work-light-12.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "전에 구매해서 쓰고 좋아서 또 구매했습니다. 밝기도 좋고 약간 무거운 감이 있긴 하지만 자석이 있어 콘테이너에 잘 붙고 좋아요. 잘 쓰겠습니다."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "가성비 좋습니다. 후레쉬도 밝고 생각보다는 조금 크지만 큰 만큼 밝은 것 같습니다. 작업용으로는 아주 좋습니다. 충전 잭도 내부에 A타입과 C타입 두 군데로 되어 있습니다. 뒷면 자석 3곳과 고리도 좋네요."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "배송이 생각보다 빠르게 와서 좋았습니다. 가격도 착하고 다른 제품보다 배터리도 조금은 오래 가는 듯합니다. 잘 사용하겠습니다."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "뒷면 자석이 있어 좌석에 붙어 어디서나 사용하기 편합니다. 어디 뒀더라 신경 안 써도 되고 LED 불 잘 들어오고 밝습니다. 제품 좋아요."
+        }
+      ],
+      "temuId": "601099548149818",
+      "temuUrl": "https://www.temu.com/kr/g-601099548149818.html",
+      "sourceTitle": "LED 작업등 충전식 휴대용 손전등 (자석 핸드헬드 + 후크, 차량 수리·비상용 야외 검사등)"
+    },
+    {
+      "id": "smart-multimeter",
+      "category": "electro",
+      "name": "AICEVOOS 스마트 디지털 멀티미터 AS-118D",
+      "subtitle": "자동 범위 · 전압·전류·저항·온도·주파수 측정",
+      "badge": "베스트",
+      "price": 44900,
+      "originalPrice": 57000,
+      "costPrice": 21145,
+      "rating": 4.8,
+      "reviewCount": 3679,
+      "soldCount": "13.8만",
+      "summary": "자동 범위(auto range)를 지원하는 스마트 디지털 멀티미터입니다. 전압·전류·용량·저항·연속성·듀티 사이클·온도·주파수를 한 대로 측정할 수 있어 가정용 전기 점검, 배터리·어댑터 확인, 배선 점검에 유용합니다. AICEVOOS 브랜드 공식 스토어, 누적 13.8만 개 판매.",
+      "highlights": [
+        "자동 범위로 측정 모드 고민 없이 사용",
+        "전압·전류·용량·저항·연속성·듀티 사이클·온도·주파수 측정",
+        "넉넉한 디지털 디스플레이 · 보호 커버 포함",
+        "AICEVOOS 공식 스토어 · 평점 4.8 (리뷰 3,679건)"
+      ],
+      "info": [
+        {
+          "label": "소재",
+          "value": "ABS"
+        },
+        {
+          "label": "디스플레이",
+          "value": "디지털"
+        },
+        {
+          "label": "측정 정확도",
+          "value": "0.01"
+        },
+        {
+          "label": "모델",
+          "value": "AS-118D"
+        },
+        {
+          "label": "인증",
+          "value": "CE-EMC, CE-LVD, CE-RoHS"
+        },
+        {
+          "label": "브랜드",
+          "value": "AICEVOOS"
+        }
+      ],
+      "optionLabel": "모델",
+      "options": [
+        "AS-118D"
+      ],
+      "images": [
+        "assets/products/smart-multimeter/smart-multimeter-01.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-02.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-03.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-04.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-05.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-06.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-07.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-08.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-09.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-10.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-11.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-12.jpg"
+      ],
+      "detailImages": [
+        "assets/products/smart-multimeter/smart-multimeter-02.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-03.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-04.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-05.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-06.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-07.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-08.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-09.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-10.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-11.jpg",
+        "assets/products/smart-multimeter/smart-multimeter-12.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "좋은 제품입니다. 빠른 배송입니다. 테무는 말한 것보다 하루 전에 도착했습니다. 이 앱과 제품을 좋아합니다."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "본체를 보호하기 위한 커버까지 아주 잘 구성되어 있군요. 가성비가 좋다고 생각하며 강력히 추천합니다."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "훌륭하다. 가격은 다른 장비에 비해 꽤 나가지만, 퓨즈가 배터리 부분에 있어서 과한 전류가 흐를 때 바로 끊어지고 교체가 쉬움. 다만 아쉬운 건 소리를 조절할 수 있는 기능이 없다는 것."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "작지만 필요기능 다 있고 일상 생활에 많은 도움이 될 것 같아요. 저렴한 가격에 널찍한 디스플레이. 마음에 들어요."
+        }
+      ],
+      "temuId": "601099517853137",
+      "temuUrl": "https://www.temu.com/kr/g-601099517853137.html",
+      "sourceTitle": "스마트 디지털 멀티미터 (자동 범위, 전압·전류·용량·저항·연속성·듀티 사이클·온도·주파수 측정, AICEVOOS AS-118D)"
+    },
+    {
+      "id": "winhunt-tool-bag",
+      "category": "electro",
+      "name": "WINHUNT 헤비듀티 공구 가방",
+      "subtitle": "넓은 입구 · 내부 포켓 6개 · 우븐 소재",
+      "badge": "베스트",
+      "price": 12900,
+      "originalPrice": 16900,
+      "costPrice": 5270,
+      "rating": 4.7,
+      "reviewCount": 8160,
+      "soldCount": "29.5만",
+      "summary": "입구가 넓게 열리고 내부 포켓이 6개 달린 헤비듀티 공구 가방입니다. 우븐 소재로 튼튼하고, 전동 공구류를 포함한 공구를 한 번에 담아 이동하기 좋습니다. 누적 29.5만 개 판매, 도구 정리함 부문 베스트셀러 3위의 WINHUNT 브랜드 공식 제품입니다.",
+      "highlights": [
+        "넓게 열리는 입구로 공구를 넣고 빼기 편함",
+        "내부 포켓 6개로 자잘한 공구 분리 수납",
+        "우븐 소재 · 헤비듀티 내구성",
+        "작은/중간/큰 사이즈 3종 · 평점 4.7 (리뷰 8,160건)"
+      ],
+      "info": [
+        {
+          "label": "브랜드",
+          "value": "WINHUNT"
+        },
+        {
+          "label": "직조 방법",
+          "value": "우븐"
+        },
+        {
+          "label": "포켓",
+          "value": "내부 포켓 6개"
+        },
+        {
+          "label": "사이즈",
+          "value": "작은 / 중간 / 큰"
+        },
+        {
+          "label": "대형 크기",
+          "value": "약 44 × 24 × 30cm"
+        }
+      ],
+      "optionLabel": "사이즈",
+      "options": [
+        "작은 사이즈",
+        "중간 사이즈",
+        "큰 사이즈"
+      ],
+      "images": [
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-01.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-02.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-03.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-04.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-05.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-06.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-07.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-08.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-09.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-10.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-11.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-12.jpg"
+      ],
+      "detailImages": [
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-02.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-03.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-04.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-05.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-06.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-07.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-08.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-09.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-10.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-11.jpg",
+        "assets/products/winhunt-tool-bag/winhunt-tool-bag-12.jpg"
+      ],
+      "reviews": [
+        {
+          "author": "구매자 A",
+          "rating": 5,
+          "text": "가방 사이즈 적당하고 특히 포켓이 6개나 돼서 수납하기 편리합니다. 단점으로는 내부에 분리 공간이 없어 뒤죽박죽 섞이는 게 흠이지만, 가성비 제품으로 사용하기에 부담이 없네요."
+        },
+        {
+          "author": "구매자 B",
+          "rating": 5,
+          "text": "4일 만에 배송되었습니다. 크기가 44 × 24 × 30cm라 크기도 크고 여러 가지 물건들이 수납됩니다. 철심이 들어 있지 않아 좀 흐물거려요. 가격은 저렴합니다."
+        },
+        {
+          "author": "구매자 C",
+          "rating": 5,
+          "text": "생각보다 약간 크긴 한데 가격 대비 훌륭합니다. 소켓이 앞뒤로 있어서 공구를 넣는 것도 편합니다. 기존에 사용하던 가방이 너무 적어 불편했는데 저렴하게 잘 구입한 것 같습니다."
+        },
+        {
+          "author": "구매자 D",
+          "rating": 5,
+          "text": "포장 빵빵, 빠른 배송, 깔끔한 포장. 제품 퀄리티 좋고 내부 방수 재질. 사이즈 정확히 맞고요. 전동공구류 6개는 쏙 들어감. 마감 좋고 가성비 우수합니다."
+        }
+      ],
+      "temuId": "601099527984380",
+      "temuUrl": "https://www.temu.com/kr/g-601099527984380.html",
+      "sourceTitle": "WINHUNT 헤비듀티 공구 가방 (넓은 입구, 내부 포켓 6개, 우븐 소재)"
+    }
+  ]
+}

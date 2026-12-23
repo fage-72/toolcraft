@@ -60,7 +60,6 @@
         '    <p class="p-cat">' + esc(catMap[p.category] || '') + '</p>' +
         '    <h1>' + esc(p.name) + '</h1>' +
         '    <p class="pdp-sub">' + esc(p.subtitle) + '</p>' +
-        '    <div class="pdp-rating"><span class="stars">' + T.stars(p.rating) + '</span><span>★ ' + p.rating.toFixed(1) + '</span><span>리뷰 ' + Number(p.reviewCount).toLocaleString('ko-KR') + '건</span>' + (p.soldCount ? '<span>· ' + esc(p.soldCount) + ' 판매</span>' : '') + '</div>' +
         '    <div class="pdp-price">' +
         (rate ? '<span class="pdp-discount">' + rate + '%</span>' : '') +
         '      <span class="price" id="pdp-price">' + T.won(p.price) + '</span>' +
@@ -89,7 +88,6 @@
         '      </div></details>' +
         '      <details><summary>배송 안내</summary><div class="accordion-body">' + esc(shipNote) + '<br><b>해외 직배송(구매대행)</b> 상품입니다. 입금 확인 후 해외 현지 발주가 진행되며 평균 <b>영업일 기준 5~10일</b> 소요됩니다. (현지 물류 및 세관 통관 사정에 따라 일부 변동될 수 있습니다)<br>수령인 명의의 <b>개인통관고유부호(P + 숫자 12자리)</b> 입력이 필수이며, 1회 미화 150달러 이하 자가사용 목적은 관·부가세가 면제됩니다.<br>통관·배송 진행 상태는 <a href="orders.html">주문 조회</a>에서 확인하실 수 있습니다.</div></details>' +
         '      <details><summary>교환 · 반품 안내</summary><div class="accordion-body">해외 직배송(구매대행) 상품입니다. 통관 진행 전에는 취소가 가능하며, 통관·발송 후 단순 변심 반품은 해외 왕복 배송비 및 관부과세가 발생할 수 있습니다. 오배송·파손·불량은 사진 확인 후 무료로 교환·환불해 드립니다. 자세한 내용은 <a href="#" data-policy="refund" onclick="return false">해외직구 교환/환불 규정</a>을 확인해 주세요.</div></details>' +
-        '      <details><summary>구매자 후기 안내</summary><div class="accordion-body">표시된 평점과 리뷰 수는 원 판매 채널의 실제 구매자 데이터를 기준으로 정리한 것이며, 후기 요약은 구매자 리뷰를 바탕으로 재구성한 내용입니다.</div></details>' +
         '    </div>' +
         '  </div>' +
         '</section>' +
@@ -98,10 +96,8 @@
         '  <div class="detail-grid">' + (p.detailImages || []).map(function (src) { return '<img src="' + src + '" alt="' + esc(p.name) + ' 상세 이미지" loading="lazy">'; }).join('') + '</div>' +
         '</section>' +
         '<section class="detail-section" style="margin-top:70px">' +
-        '  <div class="section-head"><div><p class="section-eyebrow">REVIEW</p><h2 class="section-title">구매자 후기</h2><p class="section-desc">★ ' + p.rating.toFixed(1) + ' · 리뷰 ' + Number(p.reviewCount).toLocaleString('ko-KR') + '건' + (p.soldCount ? ' · ' + esc(p.soldCount) + ' 판매' : '') + '</p></div></div>' +
-        '  <div class="review-grid">' + (p.reviews || []).map(function (r) {
-          return '<div class="review-card"><div class="review-stars">' + T.stars(r.rating) + '</div><p class="review-text">' + esc(r.text) + '</p><p class="review-author">' + esc(r.author) + ' · 실제 구매자 후기 요약</p></div>';
-        }).join('') + '</div>' +
+        '  <div class="section-head"><div><p class="section-eyebrow">REVIEW</p><h2 class="section-title">구매자 후기</h2></div></div>' +
+        '  <div class="review-empty">아직 등록된 구매 후기가 없습니다. 첫 후기를 기다리고 있어요.</div>' +
         '</section>' +
         '<section class="related">' +
         '  <div class="section-head"><div><p class="section-eyebrow">MORE</p><h2 class="section-title">함께 보면 좋은 공구</h2></div></div>' +

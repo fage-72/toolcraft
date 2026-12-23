@@ -147,8 +147,7 @@
     var usage = (p.usage || []).slice(0, 8);
     var html = '<b>🔎 ' + esc(p.name) + '</b>' +
       (p.subtitle ? '<br><small>' + esc(p.subtitle) + '</small>' : '') +
-      '<br>가격: <b>' + won(p.price) + '</b>' + (p.originalPrice && p.originalPrice > p.price ? ' <small>(정가 ' + won(p.originalPrice) + ')</small>' : '') +
-      (p.rating ? '<br>★ ' + p.rating + ' · 리뷰 ' + Number(p.reviewCount || 0).toLocaleString('ko-KR') + '건' : '');
+      '<br>가격: <b>' + won(p.price) + '</b>' + (p.originalPrice && p.originalPrice > p.price ? ' <small>(정가 ' + won(p.originalPrice) + ')</small>' : '');
     if (opts.length) html += '<br><b>옵션</b><br>' + opts.join('<br>');
     if (specs.length) html += '<br><b>핵심 스펙</b><br>' + specs.join('<br>');
     if (hl.length) html += '<br><b>하이라이트</b><br>' + hl.join('<br>');

@@ -38,7 +38,7 @@
       '    <span class="card-price">' + T.won(p.price) + '</span>' +
       (p.originalPrice ? '<span class="card-orig">' + T.won(p.originalPrice) + '</span>' : '') +
       '  </div>' +
-      '  <div class="card-meta"><span class="star">★ ' + p.rating.toFixed(1) + '</span><span>리뷰 ' + Number(p.reviewCount).toLocaleString('ko-KR') + '</span>' + (p.soldCount ? '<span>· ' + p.soldCount + ' 판매</span>' : '') + '</div>' +
+      '  <div class="card-meta"><span>✔ ' + ((p.highlights && p.highlights[0]) || p.subtitle || '') + '</span></div>' +
       '</div>' +
       '</article>';
   }

@@ -83,6 +83,7 @@
         '      <details open><summary>상품 정보</summary><div class="accordion-body">' +
         '        <table class="info-table">' + infoRows + '</table>' +
         '        <ul class="highlight-list">' + (p.highlights || []).map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul>' +
+        (p.usage && p.usage.length ? '<div class="usage-title">한글 사용법</div><ol class="usage-list">' + p.usage.map(function (u) { return '<li>' + esc(u) + '</li>'; }).join('') + '</ol>' : '') +
         '      </div></details>' +
         '      <details><summary>배송 안내</summary><div class="accordion-body">' + esc(shipNote) + '<br>평일 오후 2시 이전 입금 완료 주문은 당일 출고됩니다. (영업일 기준)</div></details>' +
         '      <details><summary>교환 · 반품 안내</summary><div class="accordion-body">수령 후 7일 이내 미사용 상품에 한해 교환·반품 접수가 가능합니다. 단순 변심의 경우 왕복 배송비가 발생합니다. 자세한 내용은 주문 후 안내되는 연락처로 문의해 주세요.</div></details>' +

@@ -445,3 +445,9 @@ h1, h2, h3, h4, p { margin: 0; }
 .stat-row { display:flex; gap:28px; margin-top: 26px; flex-wrap: wrap; }
 .stat-row div { font-size: 12px; color: var(--muted); }
 .stat-row strong { display:block; font-family: var(--serif); font-size: 34px; line-height:1; color: var(--ink); letter-spacing: 0.02em; }
+
+/* how-to steps (Korean usage) */
+.usage-title { margin: 18px 0 10px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13px; font-weight: 600; color: var(--ink); }
+.usage-list { counter-reset: usage; list-style: none; margin: 0; padding: 0; }
+.usage-list li { position: relative; padding-left: 24px; margin-bottom: 8px; font-size: 13px; color: var(--ink-soft); line-height: 1.65; }
+.usage-list li::before { counter-increment: usage; content: counter(usage); position: absolute; left: 0; top: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; }

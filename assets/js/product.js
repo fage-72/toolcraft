@@ -87,7 +87,7 @@
         (p.usage && p.usage.length ? '<div class="usage-title">한글 사용법</div><ol class="usage-list">' + p.usage.map(function (u) { return '<li>' + esc(u) + '</li>'; }).join('') + '</ol>' : '') +
         '      </div></details>' +
         '      <details><summary>배송 안내</summary><div class="accordion-body">' + esc(shipNote) + '<br><b>해외 직배송(구매대행)</b> 상품입니다. 입금 확인 후 해외 현지 발주가 진행되며 평균 <b>영업일 기준 5~10일</b> 소요됩니다. (현지 물류 및 세관 통관 사정에 따라 일부 변동될 수 있습니다)<br>수령인 명의의 <b>개인통관고유부호(P + 숫자 12자리)</b> 입력이 필수이며, 1회 미화 150달러 이하 자가사용 목적은 관·부가세가 면제됩니다.<br>통관·배송 진행 상태는 <a href="orders.html">주문 조회</a>에서 확인하실 수 있습니다.</div></details>' +
-        '      <details><summary>교환 · 반품 안내</summary><div class="accordion-body">해외 직배송(구매대행) 상품입니다. 통관 진행 전에는 취소가 가능하며, 통관·발송 후 단순 변심 반품은 해외 왕복 배송비 및 관부과세가 발생할 수 있습니다. 오배송·파손·불량은 사진 확인 후 무료로 교환·환불해 드립니다. 자세한 내용은 <a href="#" data-policy="refund" onclick="return false">해외직구 교환/환불 규정</a>을 확인해 주세요.</div></details>' +
+        '      <details><summary>교환 · 반품 안내</summary><div class="accordion-body">해외 직배송(구매대행) 상품입니다. 통관 진행 전에는 취소가 가능하며, 통관·발송 후 단순 변심 반품은 왕복 해외 배송비 15,000원(현지 발송·통관 진행 후) 및 관부과세가 발생할 수 있습니다. 오배송·파손·불량은 사진 확인 후 무료로 교환·환불해 드립니다. 자세한 내용은 <a href="#" data-policy="refund" onclick="return false">해외직구 교환/환불 규정</a>을 확인해 주세요.</div></details>' +
         '    </div>' +
         '  </div>' +
         '</section>' +

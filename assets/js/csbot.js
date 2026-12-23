@@ -6,7 +6,7 @@
   var API = window.OrdersAPI;
   var UNIPASS = 'https://unipass.customs.go.kr/csp/persIndex.do';
   var STOP_WORDS = /^(가격|얼마|얼마야|얼마예요|얼마인가요|사이즈|스펙|스펙좀|사용법|사용|방법|어때|어때요|좋아|추천|색상|컬러|옵션|재질|소재|배송|있어|있어요|뭐야|뭐예요|알려줘|보여줘|정보|상품|제품|좀|해줘|주세요|어떤|그거|이거|그|이)$/;
-  var INFO_LABELS = { material: '소재', thickness: '두께감', fit: '핏 / 실루엣', season: '계절감', details: '디테일' };
+  var INFO_LABELS = { material: '소재', thickness: '두께감', fit: '핏 / 실루엣', season: '계절감', details: '디테일', origin: '원산지' };
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
@@ -37,7 +37,7 @@
     return '<b>🏦 입금 계좌 · 배송비</b><br>입금 계좌: <b>' + esc(bank.bank || '') + ' ' + esc(bank.number || '') + '</b> (예금주 ' + esc(bank.holder || '') + ')<br>배송비: ' + shipText + '<br>' + esc(bank.note || '') + '<br>※ 입금자명은 주문자명과 동일하게 입금해 주세요.';
   }
   function ansReturn() {
-    return '<b>↩️ 교환 · 반품 · 파손 안내</b><br>· 통관 진행 전에는 <b>취소 가능</b>합니다.<br>· 통관·발송 후 단순 변심 반품은 <b>해외 왕복 배송비 및 관부과세</b>가 발생할 수 있어요.<br>· <b>오배송·파손·불량은 사진 확인 후 무료 교환/환불</b>해 드립니다.<br>자세한 내용: <a href="#" data-policy="refund" onclick="return false">해외직구 교환/환불 규정</a>';
+    return '<b>↩️ 교환 · 반품 · 파손 안내</b><br>· 통관 진행 전에는 <b>취소 가능</b>합니다.<br>· 통관·발송 후 단순 변심 반품은 <b>왕복 해외 배송비 15,000원(편도 7,500원) 및 관부과세</b>가 발생할 수 있어요.<br>· <b>오배송·파손·불량은 사진 확인 후 무료 교환/환불</b>해 드립니다.<br>자세한 내용: <a href="#" data-policy="refund" onclick="return false">해외직구 교환/환불 규정</a>';
   }
   function ansFaq() {
     return '<b>❓ 자주 묻는 질문</b><br>배송 기간 · 통관부호 발급 · 입금 확인 시간 · 불량/교환 · 묶음 배송 · 주문 조회를 확인할 수 있어요.<br><a href="#" data-policy="faq" onclick="return false">FAQ 열어보기</a> · <a href="#" data-policy="terms" onclick="return false">이용약관</a> · <a href="#" data-policy="privacy" onclick="return false">개인정보처리방침</a>';

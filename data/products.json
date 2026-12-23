@@ -1,6 +1,6 @@
 {
   "currency": "KRW",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "categories": [
     {
       "id": "all",
@@ -71,6 +71,10 @@
           "value": "CE-EMC, CE-RoHS"
         },
         {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
           "label": "배송",
           "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
         }
@@ -132,8 +136,8 @@
       "name": "360도 자동 수평 크로스 레이저 레벨기 16선",
       "subtitle": "4800mAh 대용량 배터리 · 16라인 그린 레이저",
       "badge": "하이엔드",
-      "price": 168900,
-      "originalPrice": 219000,
+      "price": 122900,
+      "originalPrice": 158000,
       "costPrice": 85812,
       "rating": 4.7,
       "reviewCount": 298,
@@ -171,6 +175,10 @@
         {
           "label": "주의",
           "value": "안정된 표면에 놓고 사용"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -235,8 +243,8 @@
       "name": "AIRAJ 자동 잠금 강철 줄자",
       "subtitle": "3m / 5m / 7.5m / 10m · 두꺼운 ABS 쉘 · 셀프 잠금",
       "badge": "베스트",
-      "price": 9900,
-      "originalPrice": 13900,
+      "price": 7900,
+      "originalPrice": 11000,
       "costPrice": 3675,
       "rating": 4.8,
       "reviewCount": 1815,
@@ -274,6 +282,10 @@
         {
           "label": "길이",
           "value": "3m / 5m / 7.5m / 10m"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "길이",
@@ -377,6 +389,10 @@
         {
           "label": "용도",
           "value": "타일·판재·몰딩 윤곽 복사"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "크기·색상",
@@ -476,6 +492,10 @@
         {
           "label": "용도",
           "value": "원형·곡선 스크라이빙"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "길이",
@@ -534,8 +554,8 @@
       "name": "고정밀 미니 자석 수평계",
       "subtitle": "자석 패드 · 포켓 사이즈 · 수평·수직 기포관",
       "badge": "",
-      "price": 7900,
-      "originalPrice": 10900,
+      "price": 6900,
+      "originalPrice": 9000,
       "costPrice": 2736,
       "rating": 4.8,
       "reviewCount": 517,
@@ -569,6 +589,10 @@
         {
           "label": "크기",
           "value": "미니 포켓 사이즈"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "색상",
@@ -626,8 +650,8 @@
       "name": "3.6V 토크 조절 전동 드라이버 세트",
       "subtitle": "직선 핸들 · 토크 조절 · LED 라이트 · 비트 다수",
       "badge": "베스트",
-      "price": 29900,
-      "originalPrice": 38000,
+      "price": 20900,
+      "originalPrice": 27000,
       "costPrice": 13934,
       "rating": 4.8,
       "reviewCount": 15090,
@@ -665,6 +689,10 @@
         {
           "label": "평점",
           "value": "4.8 · 리뷰 15,090건"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -732,8 +760,8 @@
       "name": "46-in-1 전동 드라이버 세트",
       "subtitle": "펜 스타일 · USB 충전 · 비트 46종 수납 케이스",
       "badge": "",
-      "price": 27900,
-      "originalPrice": 35000,
+      "price": 21900,
+      "originalPrice": 29000,
       "costPrice": 11822,
       "rating": 4.8,
       "reviewCount": 2083,
@@ -767,6 +795,10 @@
         {
           "label": "색상",
           "value": "주황색 / 그레이"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "색상",
@@ -829,8 +861,8 @@
       "name": "VMAN 68-in-1 전동 드라이버 정밀 키트",
       "subtitle": "마그네틱 비트 64종 · 휴대폰·노트북·시계 수리",
       "badge": "",
-      "price": 69900,
-      "originalPrice": 89000,
+      "price": 45900,
+      "originalPrice": 59000,
       "costPrice": 31684,
       "rating": 4.8,
       "reviewCount": 378,
@@ -868,6 +900,10 @@
         {
           "label": "브랜드",
           "value": "VMAN"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -968,6 +1004,10 @@
         {
           "label": "전원",
           "value": "전기 불필요(수동 소켓)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -1023,8 +1063,8 @@
       "name": "타일 레벨링 키트 (레벨러 + 2mm 크로스 클립)",
       "subtitle": "재사용 웨지·클립 · 타일 높이·간격 정렬",
       "badge": "",
-      "price": 7900,
-      "originalPrice": 10900,
+      "price": 6900,
+      "originalPrice": 9000,
       "costPrice": 2869,
       "rating": 4.8,
       "reviewCount": 431,
@@ -1058,6 +1098,10 @@
         {
           "label": "구성",
           "value": "120개 / 240개 세트"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -1116,8 +1160,8 @@
       "name": "NEWSHARK 목공용 바 클램프",
       "subtitle": "클램프/스프레더 겸용 · 퀵 그립 트리거",
       "badge": "",
-      "price": 22900,
-      "originalPrice": 28900,
+      "price": 14900,
+      "originalPrice": 20000,
       "costPrice": 9874,
       "rating": 4.7,
       "reviewCount": 723,
@@ -1151,6 +1195,10 @@
         {
           "label": "모델",
           "value": "A"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "모델",
@@ -1243,6 +1291,10 @@
         {
           "label": "각도",
           "value": "90도 직각"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -1337,6 +1389,10 @@
         {
           "label": "용도",
           "value": "욕실·주방·창문 실란트 마감"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -1400,8 +1456,8 @@
       "name": "HORUSDY 12피스 라쳇 렌치 세트",
       "subtitle": "8-19mm · 72톱니 · 크롬 바나듐 강철 · 정리함 포함",
       "badge": "베스트",
-      "price": 64900,
-      "originalPrice": 82000,
+      "price": 42900,
+      "originalPrice": 55000,
       "costPrice": 29503,
       "rating": 4.8,
       "reviewCount": 2034,
@@ -1439,6 +1495,10 @@
         {
           "label": "모델",
           "value": "81113"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -1496,8 +1556,8 @@
       "name": "크롬 바나듐 플라이어 3종 세트",
       "subtitle": "15.24cm 베벨·뾰족·와이어 커터 3종",
       "badge": "",
-      "price": 15900,
-      "originalPrice": 20900,
+      "price": 11900,
+      "originalPrice": 16000,
       "costPrice": 6558,
       "rating": 4.8,
       "reviewCount": 1645,
@@ -1527,6 +1587,10 @@
         {
           "label": "기능",
           "value": "와이어 절단·나사 조임"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -1613,6 +1677,10 @@
         {
           "label": "용도",
           "value": "용접·금속 가공·고정 작업"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -1678,8 +1746,8 @@
       "name": "LED 충전식 작업등 (자석 + 후크)",
       "subtitle": "핸드헬드 손전등 · 차량 수리·비상용",
       "badge": "",
-      "price": 24900,
-      "originalPrice": 31900,
+      "price": 16900,
+      "originalPrice": 22000,
       "costPrice": 11190,
       "rating": 4.8,
       "reviewCount": 811,
@@ -1713,6 +1781,10 @@
         {
           "label": "방수",
           "value": "방수 기능 없음"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -1778,8 +1850,8 @@
       "name": "AICEVOOS 스마트 디지털 멀티미터 AS-118D",
       "subtitle": "자동 범위 · 전압·전류·저항·온도·주파수 측정",
       "badge": "베스트",
-      "price": 44900,
-      "originalPrice": 57000,
+      "price": 30900,
+      "originalPrice": 40000,
       "costPrice": 21145,
       "rating": 4.8,
       "reviewCount": 3679,
@@ -1817,6 +1889,10 @@
         {
           "label": "브랜드",
           "value": "AICEVOOS"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "모델",
@@ -1882,8 +1958,8 @@
       "name": "WINHUNT 헤비듀티 공구 가방",
       "subtitle": "넓은 입구 · 내부 포켓 6개 · 우븐 소재",
       "badge": "베스트",
-      "price": 12900,
-      "originalPrice": 16900,
+      "price": 9900,
+      "originalPrice": 13000,
       "costPrice": 5270,
       "rating": 4.7,
       "reviewCount": 8160,
@@ -1917,6 +1993,10 @@
         {
           "label": "대형 크기",
           "value": "약 44 × 24 × 30cm"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "사이즈",
@@ -1984,8 +2064,8 @@
       "name": "0-150mm 디지털 버니어 캘리퍼스 (스테인리스)",
       "subtitle": "6인치 · 대형 LCD · 0.01mm 정밀 측정 · 인치/미터/분수 변환",
       "badge": "베스트",
-      "price": 25900,
-      "originalPrice": 32900,
+      "price": 18900,
+      "originalPrice": 25000,
       "costPrice": 11407,
       "rating": 4.7,
       "reviewCount": 225,
@@ -2023,6 +2103,10 @@
         {
           "label": "구성",
           "value": "캘리퍼스 + 보관 케이스"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -2136,6 +2220,10 @@
         {
           "label": "인증",
           "value": "CE-RoHS, CE-EMC"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "색상",
@@ -2209,8 +2297,8 @@
       "name": "LCD 디지털 각도 게이지 미니 수평계",
       "subtitle": "0.01° 표시 · 자석 베이스 · 4×90° 회전 · 53mm 포켓 사이즈",
       "badge": "가성비",
-      "price": 21900,
-      "originalPrice": 27900,
+      "price": 17900,
+      "originalPrice": 23000,
       "costPrice": 9405,
       "rating": 4.8,
       "reviewCount": 288,
@@ -2249,6 +2337,10 @@
         {
           "label": "인증",
           "value": "CE-EMC"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "색상",
@@ -2318,8 +2410,8 @@
       "name": "디지털 각도 측정기 프로트랙터 225°",
       "subtitle": "백라이트 LCD · 데이터 홀드 · 수평·수직 버블 레벨 내장",
       "badge": "",
-      "price": 49900,
-      "originalPrice": 63000,
+      "price": 33900,
+      "originalPrice": 44000,
       "costPrice": 23655,
       "rating": 4.8,
       "reviewCount": 171,
@@ -2358,6 +2450,10 @@
         {
           "label": "기능",
           "value": "수평·수직 버블 레벨 내장"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "색상",
@@ -2461,6 +2557,10 @@
         {
           "label": "인증",
           "value": "CE-RoHS, CE-MD, CE-EMC"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "색상",
@@ -2569,6 +2669,10 @@
         {
           "label": "인증",
           "value": "CE-RoHS, CE-MD, CE-EMC"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -2668,8 +2772,8 @@
       "name": "246피스 드릴 비트 세트 (수납 케이스)",
       "subtitle": "HSS 티타늄 코팅 · 목재·금속·벽돌 · 홀쏘·드릴·비트·소켓",
       "badge": "올인원",
-      "price": 79900,
-      "originalPrice": 99000,
+      "price": 51900,
+      "originalPrice": 67000,
       "costPrice": 36100,
       "rating": 4.8,
       "reviewCount": 515,
@@ -2708,6 +2812,10 @@
         {
           "label": "상품 ID",
           "value": "GY25667"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -2783,8 +2891,8 @@
       "name": "USB-C 무선 핫 글루건 20W",
       "subtitle": "2600mAh 충전식 · 3분 예열 · 자동 전원 차단 · 7mm 스틱 호환",
       "badge": "",
-      "price": 29900,
-      "originalPrice": 37000,
+      "price": 22900,
+      "originalPrice": 30000,
       "costPrice": 13723,
       "rating": 4.8,
       "reviewCount": 884,
@@ -2827,6 +2935,10 @@
         {
           "label": "인증",
           "value": "CE-RoHS, UKCA-EMC, CE-EMC"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "색상",
@@ -2933,6 +3045,10 @@
         {
           "label": "용도",
           "value": "목공 포켓 홀 드릴링"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -3011,8 +3127,8 @@
       "name": "2구멍 조절식 포켓홀 지그 키트 (알루미늄)",
       "subtitle": "깊이 조절 · 15도 2홀 · 드릴 비트·나사·플러그 포함",
       "badge": "",
-      "price": 34900,
-      "originalPrice": 44000,
+      "price": 22900,
+      "originalPrice": 30000,
       "costPrice": 15969,
       "rating": 4.8,
       "reviewCount": 269,
@@ -3047,6 +3163,10 @@
         {
           "label": "브랜드",
           "value": "CCIEAO"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -3150,6 +3270,10 @@
         {
           "label": "상품 ID",
           "value": "UP9874115"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "색상",
@@ -3253,6 +3377,10 @@
         {
           "label": "브랜드",
           "value": "QTG"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -3318,8 +3446,8 @@
       "name": "AIRAJ 9종 롱 볼헤드 육각 렌치 세트",
       "subtitle": "S2 합금강 · 컬러 코팅 · 롱/엑스트라 롱 · 케이스 포함",
       "badge": "베스트",
-      "price": 17900,
-      "originalPrice": 23000,
+      "price": 11900,
+      "originalPrice": 16000,
       "costPrice": 7270,
       "rating": 4.9,
       "reviewCount": 1543,
@@ -3355,6 +3483,10 @@
         {
           "label": "작동 모드",
           "value": "수동"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "길이",
@@ -3433,8 +3565,8 @@
       "name": "7피스 조절식 토크 렌치 세트 28-210Nm",
       "subtitle": "1/2인치 드라이브 · 리버서블 헤드 · 소켓·어댑터·연장 바 포함",
       "badge": "",
-      "price": 59900,
-      "originalPrice": 76000,
+      "price": 39900,
+      "originalPrice": 52000,
       "costPrice": 27764,
       "rating": 4.8,
       "reviewCount": 257,
@@ -3477,6 +3609,10 @@
         {
           "label": "작동 모드",
           "value": "수동"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -3550,8 +3686,8 @@
       "name": "HORUSDY 4종 헤비듀티 파이프 렌치 세트",
       "subtitle": "8·10·12·14인치 · 소프트 그립 · 보관 파우치",
       "badge": "",
-      "price": 71900,
-      "originalPrice": 91000,
+      "price": 47900,
+      "originalPrice": 62000,
       "costPrice": 32875,
       "rating": 4.9,
       "reviewCount": 100,
@@ -3586,6 +3722,10 @@
         {
           "label": "용도",
           "value": "배관·수도·차량 정비"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -3683,6 +3823,10 @@
         {
           "label": "인증",
           "value": "CE-RoHS, CE-EMC"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "색상",
@@ -3750,7 +3894,7 @@
       "name": "WKR 4.3인치 산업용 내시경 카메라 (1920 HD)",
       "subtitle": "8mm 초단축 렌즈 · IP67 방수 · 2000mAh · LED 조명",
       "badge": "하이엔드",
-      "price": 54900,
+      "price": 53900,
       "originalPrice": 69000,
       "costPrice": 24984,
       "rating": 4.8,
@@ -3795,6 +3939,10 @@
         {
           "label": "브랜드",
           "value": "WKR"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "케이블",
@@ -3881,8 +4029,8 @@
       "name": "HABOTEST HT-95B 비접촉 전압 감지기",
       "subtitle": "3-500V AC · NCV 감지 · PH1/SL5 드라이버 겸용 · LED 표시",
       "badge": "",
-      "price": 15900,
-      "originalPrice": 20900,
+      "price": 11900,
+      "originalPrice": 16000,
       "costPrice": 6175,
       "rating": 4.9,
       "reviewCount": 15,
@@ -3925,6 +4073,10 @@
         {
           "label": "브랜드",
           "value": "HABOTEST"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -3997,8 +4149,8 @@
       "name": "SIKE 자동 와이어 스트리퍼 (24-10 AWG)",
       "subtitle": "0.2-6mm² · 피복 벗기기·압착·절단 3기능 · 원핸드",
       "badge": "베스트",
-      "price": 15900,
-      "originalPrice": 20900,
+      "price": 11900,
+      "originalPrice": 16000,
       "costPrice": 6555,
       "rating": 4.8,
       "reviewCount": 6822,
@@ -4033,6 +4185,10 @@
         {
           "label": "구성",
           "value": "스트리퍼 1개"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",
@@ -4145,6 +4301,10 @@
         {
           "label": "선택",
           "value": "6개 / 24개 팩"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
         }
       ],
       "optionLabel": "구성",

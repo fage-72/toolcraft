@@ -75,7 +75,7 @@
         '      <div class="opt-label">수량</div>' +
         '      <div class="qty-box" style="border-color:var(--line-strong)"><button type="button" id="qty-minus" aria-label="수량 빼기">−</button><span id="qty-val">1</span><button type="button" id="qty-plus" aria-label="수량 더하기">+</button></div>' +
         '    </div>' +
-        '    <div class="pdp-total"><span>총 상품 금액 <small style="color:var(--muted)">(배송비 별도)</small></span><strong id="pdp-total">' + T.won(p.price * state.qty) + '</strong></div>' +
+        '    <div class="pdp-total"><span>총 상품 금액 <small style="color:var(--muted)">(전 상품 무료배송)</small></span><strong id="pdp-total">' + T.won(p.price * state.qty) + '</strong></div>' +
         '    <div class="pdp-buy-row">' +
         '      <button class="btn btn-outline" type="button" id="add-cart-btn">장바구니 담기</button>' +
         '      <button class="btn" type="button" id="buy-now-btn">바로 주문하기</button>' +

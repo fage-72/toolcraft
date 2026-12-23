@@ -31,9 +31,9 @@
     var c = cfg();
     var bank = c.bankAccount || {};
     var ship = c.shipping || {};
-    var shipText = ship.freeThreshold
-      ? (won(ship.freeThreshold) + ' 이상 무료배송 · 그 아래 ' + won(ship.fee))
-      : '무료배송';
+    var shipText = !Number(ship.fee || 0)
+      ? '전 상품 무료배송 (배송비 0원)'
+      : (ship.freeThreshold ? (won(ship.freeThreshold) + ' 이상 무료배송 · 그 아래 ' + won(ship.fee)) : '무료배송');
     return '<b>🏦 입금 계좌 · 배송비</b><br>입금 계좌: <b>' + esc(bank.bank || '') + ' ' + esc(bank.number || '') + '</b> (예금주 ' + esc(bank.holder || '') + ')<br>배송비: ' + shipText + '<br>' + esc(bank.note || '') + '<br>※ 입금자명은 주문자명과 동일하게 입금해 주세요.';
   }
   function ansReturn() {

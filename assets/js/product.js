@@ -13,6 +13,125 @@
     });
   }
 
+  /* ---------- 구매 리뷰 · 2,000원 재구매 쿠폰 ---------- */
+  function fmtDay(iso) {
+    var s = String(iso || '');
+    return s.length >= 10 ? s.slice(0, 10).replace(/-/g, '.') : s;
+  }
+
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    ta.remove();
+  }
+
+  function renderReviewList(productId) {
+    var host = document.getElementById('review-list');
+    if (!host) return;
+    var API = window.OrdersAPI;
+    if (!API) { host.innerHTML = '<div class="review-empty">후기를 불러올 수 없습니다.</div>'; return; }
+    API.reviewsList(productId, 30).then(function (res) {
+      if (!res.ok) { host.innerHTML = '<div class="review-empty">' + esc(res.error || '후기를 불러오지 못했습니다.') + '</div>'; return; }
+      var list = res.reviews || [];
+      if (!list.length) {
+        host.innerHTML = '<div class="review-empty">아직 등록된 구매 후기가 없습니다. 첫 후기를 남기고 2,000원 쿠폰을 받아 보세요.</div>';
+        return;
+      }
+      host.innerHTML =
+        '<div class="review-summary"><b>' + res.total + '건</b>의 구매 후기 · 평균 ★ ' + (res.average || 0) + ' / 5</div>' +
+        '<div class="review-grid">' + list.map(function (r) {
+          return '<article class="review-card">' +
+            '<div class="review-card-head"><span class="review-stars">' + T.stars(r.rating) + '</span>' +
+            (r.verified ? '<span class="review-verified">구매 인증</span>' : '') + '</div>' +
+            '<p class="review-text">' + esc(r.content) + '</p>' +
+            '<p class="review-author">' + esc(r.author) + ' · ' + fmtDay(r.created_at) + '</p>' +
+            '</article>';
+        }).join('') + '</div>';
+    });
+  }
+
+  function reviewFormHtml() {
+    var stars = [5, 4, 3, 2, 1].map(function (n) {
+      return '<label class="rating-opt"><input type="radio" name="rating" value="' + n + '"' + (n === 5 ? ' checked' : '') + '><span>' + n + '점 ' + T.stars(n) + '</span></label>';
+    }).join('');
+    return '<form id="review-form" class="review-form" novalidate>' +
+      '<div class="review-form-head"><strong>구매 리뷰 작성</strong><span>실제 주문을 확인한 뒤 작성 즉시 2,000원 재구매 쿠폰이 발급됩니다.</span></div>' +
+      '<div class="form-grid">' +
+      '  <div class="field"><label for="rv-order">주문번호 <em>*</em></label><input id="rv-order" name="order_id" type="text" placeholder="예: TC-261225-XXXX" autocomplete="off" autocapitalize="characters"></div>' +
+      '  <div class="field"><label for="rv-phone">주문자 휴대폰 뒤 4자리 <em>*</em></label><input id="rv-phone" name="phone" type="tel" inputmode="numeric" maxlength="11" placeholder="예: 6231 (전체 번호도 가능)"></div>' +
+      '  <div class="field full"><label>별점 <em>*</em></label><div class="rating-pick">' + stars + '</div></div>' +
+      '  <div class="field full"><label for="rv-content">후기 내용 <em>*</em></label><textarea id="rv-content" name="content" maxlength="1000" placeholder="상품의 품질·사용감·배송 경험을 10자 이상 적어 주세요."></textarea></div>' +
+      '</div>' +
+      '<p class="review-form-msg" id="rv-msg"></p>' +
+      '<div class="review-form-actions">' +
+      '  <button class="btn btn-sm btn-soft" type="button" id="rv-cancel">닫기</button>' +
+      '  <button class="btn btn-sm" type="submit" id="rv-submit">리뷰 등록하고 2,000원 쿠폰 받기</button>' +
+      '</div>' +
+      '<p class="review-form-note">주문번호와 연락처는 주문 완료 화면과 <a href="orders.html">주문 조회</a>에서 확인할 수 있습니다. 1개 주문당 1회만 쿠폰이 발급됩니다.</p>' +
+      '</form>';
+  }
+
+  function renderCouponResult(wrap, coupon) {
+    wrap.innerHTML =
+      '<div class="coupon-result" id="coupon-result">' +
+      '  <p class="coupon-result-title">🎉 후기가 등록되었습니다! 2,000원 재구매 쿠폰이 발급되었습니다</p>' +
+      '  <p class="coupon-result-desc">다음 주문 때 주문서의 <b>할인 쿠폰 코드</b> 칸에 아래 코드를 입력하면 2,000원이 할인됩니다.</p>' +
+      '  <div class="coupon-code-row"><code id="issued-coupon-code">' + esc(coupon.code) + '</code>' +
+      '    <button class="btn btn-sm" type="button" id="copy-coupon-btn">복사</button></div>' +
+      '  <p class="coupon-meta">' + Number(coupon.min_order).toLocaleString('ko-KR') + '원 이상 주문 시 사용 가능 · ' + fmtDay(coupon.expires_at) + '까지 · 1회용</p>' +
+      '  <p class="coupon-hint"><a href="checkout.html">주문서 작성하러 가기 →</a></p>' +
+      '</div>';
+    var cb = document.getElementById('copy-coupon-btn');
+    cb.addEventListener('click', function () {
+      var code = coupon.code;
+      var done = function () { T.toast('쿠폰 코드가 복사되었습니다.'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(done, function () { fallbackCopy(code); done(); });
+      } else { fallbackCopy(code); done(); }
+    });
+  }
+
+  function toggleReviewForm(productId) {
+    var wrap = document.getElementById('review-form-wrap');
+    var btn = document.getElementById('review-write-btn');
+    if (!wrap) return;
+    if (!wrap.classList.contains('hidden')) { wrap.classList.add('hidden'); return; }
+    wrap.innerHTML = reviewFormHtml();
+    wrap.classList.remove('hidden');
+    if (btn) btn.classList.add('hidden');
+    var form = document.getElementById('review-form');
+    var closeForm = function () { wrap.classList.add('hidden'); if (btn) btn.classList.remove('hidden'); };
+    document.getElementById('rv-cancel').addEventListener('click', closeForm);
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var msg = document.getElementById('rv-msg');
+      var orderId = form.order_id.value.trim().toUpperCase();
+      var phone = form.phone.value.replace(/[^0-9]/g, '');
+      var content = form.content.value.trim();
+      var ratingEl = form.querySelector('input[name="rating"]:checked');
+      var rating = ratingEl ? Number(ratingEl.value) : 0;
+      if (!orderId) { msg.textContent = '주문번호를 입력해 주세요.'; form.order_id.focus(); return; }
+      if (phone.length < 4) { msg.textContent = '주문자 휴대폰 번호 뒷 4자리를 입력해 주세요.'; form.phone.focus(); return; }
+      if (content.length < 10) { msg.textContent = '후기 내용을 10자 이상 입력해 주세요.'; form.content.focus(); return; }
+      var btnEl = document.getElementById('rv-submit');
+      btnEl.disabled = true; btnEl.textContent = '등록 중…';
+      msg.textContent = '';
+      window.OrdersAPI.reviewCreate({ product_id: productId, order_id: orderId, phone: phone, rating: rating, content: content }).then(function (res) {
+        btnEl.disabled = false; btnEl.textContent = '리뷰 등록하고 2,000원 쿠폰 받기';
+        if (!res.ok) { msg.textContent = res.error || '리뷰 등록에 실패했습니다.'; return; }
+        renderCouponResult(wrap, res.coupon);
+        if (btn) btn.classList.remove('hidden');
+        renderReviewList(productId);
+        T.toast('후기가 등록되었습니다. 2,000원 쿠폰이 발급되었습니다.');
+      }, function () {
+        btnEl.disabled = false; btnEl.textContent = '리뷰 등록하고 2,000원 쿠폰 받기';
+        msg.textContent = '서버에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요.';
+      });
+    });
+  }
+
   function init() {
     T.loadData().then(function (data) {
       T.renderHeader();
@@ -69,6 +188,13 @@
         '    <p class="pdp-summary">' + esc(p.summary) + '</p>' +
         '    <p class="pdp-notice">' + esc(shipNote) + '</p>' +
         (soldOut ? '    <p class="pdp-notice" style="color:#b23b2e;font-weight:700">현재 품절된 상품입니다. 재입고 시 다시 판매됩니다.</p>' : '') +
+        '    <div class="benefit-box" id="pdp-benefits">' +
+        '      <p class="benefit-title">🎁 구매 혜택</p>' +
+        '      <ul class="benefit-list">' +
+        '        <li><span class="benefit-emo">💬</span><div><b>리뷰 작성 시 2,000원 재구매 쿠폰 즉시 발급</b><span>실제 주문 확인 후 후기 1건당 1회 발급 · 주문서에서 바로 사용</span></div></li>' +
+        '        <li><span class="benefit-emo">☕</span><div><b>5만 원 이상 구매확정 시 아메리카노 기프티콘 증정</b><span>구매확정 후 카카오톡 선물하기로 발송</span></div></li>' +
+        '      </ul>' +
+        '    </div>' +
         '    <div class="opt-block">' +
         '      <div class="opt-label">' + esc(p.optionLabel || '옵션') + ' <span id="option-selected">' + esc(state.option) + '</span></div>' +
         '      <div class="opt-chips" id="option-chips"></div>' +
@@ -100,9 +226,13 @@
         '  <div class="section-head"><div><p class="section-eyebrow">DETAIL</p><h2 class="section-title">상세 이미지</h2></div></div>' +
         '  <div class="detail-grid">' + (p.detailImages || []).map(function (src) { return '<img src="' + src + '" alt="' + esc(p.name) + ' 상세 이미지" loading="lazy">'; }).join('') + '</div>' +
         '</section>' +
-        '<section class="detail-section" style="margin-top:70px">' +
-        '  <div class="section-head"><div><p class="section-eyebrow">REVIEW</p><h2 class="section-title">구매자 후기</h2></div></div>' +
-        '  <div class="review-empty">아직 등록된 구매 후기가 없습니다. 첫 후기를 기다리고 있어요.</div>' +
+        '<section class="detail-section review-section" id="review-section" style="margin-top:70px">' +
+        '  <div class="section-head"><div><p class="section-eyebrow">REVIEW</p><h2 class="section-title">구매자 후기</h2>' +
+        '    <p class="section-desc">실제 주문하신 분만 후기를 남길 수 있고, 후기 1건당 2,000원 재구매 쿠폰을 즉시 발급해 드립니다.</p></div>' +
+        '    <button class="btn btn-sm" type="button" id="review-write-btn">✏️ 리뷰 쓰기</button>' +
+        '  </div>' +
+        '  <div id="review-form-wrap" class="review-form-wrap hidden"></div>' +
+        '  <div id="review-list" class="review-list"><div class="review-empty">후기를 불러오는 중…</div></div>' +
         '</section>' +
         '<section class="related">' +
         '  <div class="section-head"><div><p class="section-eyebrow">MORE</p><h2 class="section-title">함께 보면 좋은 공구</h2></div></div>' +
@@ -178,6 +308,11 @@
           '<div class="card-price-row">' + (r ? '<span class="card-discount">' + r + '%</span>' : '') + '<span class="card-price">' + T.won(x.price) + '</span>' +
           (x.originalPrice ? '<span class="card-orig">' + T.won(x.originalPrice) + '</span>' : '') + '</div></div></article>';
       }).join('');
+
+      /* reviews */
+      var writeBtn = document.getElementById('review-write-btn');
+      if (writeBtn) writeBtn.addEventListener('click', function () { toggleReviewForm(p.id); });
+      renderReviewList(p.id);
     }).catch(function (e) {
       document.getElementById('pdp-root').innerHTML = '<p style="padding:80px 0;color:var(--muted)">상품 정보를 불러오지 못했습니다.</p>';
       console.error(e);

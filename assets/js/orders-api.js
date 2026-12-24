@@ -59,6 +59,9 @@
     adminDelete: function (key, orderId) {
       return call('/api/admin/orders/' + encodeURIComponent(orderId) + '/delete', 'POST', {}, { 'X-Admin-Key': key });
     },
+    adminPatch: function (key, orderId, payload) {
+      return call('/api/admin/orders/' + encodeURIComponent(orderId), 'PATCH', payload, { 'X-Admin-Key': key });
+    },
     adminCsvUrl: function (params) {
       return BASE + '/api/admin/orders.csv' + qs(params);
     },
@@ -84,6 +87,18 @@
     },
     boardCommentDelete: function (id, payload, adminKey) {
       return call('/board/comments/' + encodeURIComponent(id), 'DELETE', payload || {}, adminKey ? { 'X-Admin-Key': adminKey } : null);
+    },
+
+    /* ── 사은품·혜택: 구매 리뷰 · 2,000원 쿠폰 ── */
+    reviewsList: function (productId, limit) {
+      return call('/api/reviews' + qs({ site: SITE, product_id: productId, limit: limit || 20 }), 'GET');
+    },
+    reviewCreate: function (payload) {
+      payload.site = SITE;
+      return call('/api/reviews', 'POST', payload);
+    },
+    couponValidate: function (code, subtotal) {
+      return call('/api/coupons/validate', 'POST', { site: SITE, code: code, subtotal: subtotal });
     }
   };
 })();

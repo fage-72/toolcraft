@@ -27,7 +27,9 @@
     return (it.product.colorImages && it.product.colorImages[it.color]) || it.product.images[0];
   }
 
-  function renderSummaryHtml(d) {
+  function renderSummaryHtml(d, coupon) {
+    var discount = coupon ? Math.min(Number(coupon.discount) || 0, d.subtotal) : 0;
+    var total = Math.max(0, d.subtotal + d.shipping - discount);
     var itemsHtml = d.items.map(function (it) {
       return '<div class="cart-item">' +
         '<img src="' + itemImg(it) + '" alt="' + esc(it.product.name) + '">' +
@@ -39,7 +41,10 @@
       '<div style="margin-top:16px">' +
       '<div class="summary-row"><span>상품 금액</span><span>' + NS.won(d.subtotal) + '</span></div>' +
       '<div class="summary-row"><span>배송비</span><span>' + (d.shipping > 0 ? NS.won(d.shipping) : '무료배송') + '</span></div>' +
-      '<div class="summary-row total"><span>총 결제 금액</span><span>' + NS.won(d.total) + '</span></div>' +
+      (coupon
+        ? '<div class="summary-row discount" id="summary-discount"><span>쿠폰 할인 (' + esc(coupon.code) + ') <button type="button" class="coupon-remove" id="coupon-remove-btn">빼기</button></span><span>−' + NS.won(discount) + '</span></div>'
+        : '') +
+      '<div class="summary-row total"><span>총 결제 금액</span><span id="summary-total">' + NS.won(total) + '</span></div>' +
       '</div>';
   }
 
@@ -103,7 +108,22 @@
         '  <aside>' +
         '    <div class="panel">' +
         '      <h2 class="panel-title">주문 상품</h2>' +
-        renderSummaryHtml(d) +
+        '      <div id="summary-area">' + renderSummaryHtml(d, null) + '</div>' +
+        '      <div class="coupon-box" id="coupon-box">' +
+        '        <label for="coupon-code">할인 쿠폰 코드</label>' +
+        '        <div class="coupon-input-row">' +
+        '          <input id="coupon-code" type="text" placeholder="예: TC-XXXXXX" autocomplete="off" maxlength="20">' +
+        '          <button class="btn btn-sm btn-outline" type="button" id="coupon-apply-btn">적용</button>' +
+        '        </div>' +
+        '        <p class="coupon-msg" id="coupon-msg">💬 리뷰를 작성하면 받는 2,000원 재구매 쿠폰 · 10,000원 이상 주문 시 사용 가능</p>' +
+        '      </div>' +
+        '      <div class="benefit-box benefit-box-cart">' +
+        '        <p class="benefit-title">🎁 구매 혜택</p>' +
+        '        <ul class="benefit-list">' +
+        '          <li><span class="benefit-emo">💬</span><div><b>리뷰 작성 시 2,000원 재구매 쿠폰 즉시 발급</b></div></li>' +
+        '          <li><span class="benefit-emo">☕</span><div><b>5만 원 이상 구매확정 시 아메리카노 기프티콘 증정</b></div></li>' +
+        '        </ul>' +
+        '      </div>' +
         '    </div>' +
         '    <div class="panel">' +
         '      <h2 class="panel-title">무통장 입금 안내</h2>' +
@@ -116,6 +136,46 @@
         '    </div>' +
         '  </aside>' +
         '</div>';
+
+      /* 할인 쿠폰 적용 */
+      var appliedCoupon = null;
+      function couponMsg(text, cls) {
+        var m = document.getElementById('coupon-msg');
+        if (!m) return;
+        m.textContent = text;
+        m.className = 'coupon-msg' + (cls ? ' ' + cls : '');
+      }
+      function drawSummary() {
+        var area = document.getElementById('summary-area');
+        if (!area) return;
+        area.innerHTML = renderSummaryHtml(d, appliedCoupon);
+        var rm = document.getElementById('coupon-remove-btn');
+        if (rm) rm.addEventListener('click', function () {
+          appliedCoupon = null;
+          drawSummary();
+          couponMsg('쿠폰 적용을 취소했습니다.', '');
+        });
+      }
+      var applyBtn = document.getElementById('coupon-apply-btn');
+      applyBtn.addEventListener('click', function () {
+        var inp = document.getElementById('coupon-code');
+        var code = inp.value.trim().toUpperCase();
+        if (!code) { couponMsg('쿠폰 코드를 입력해 주세요.', 'err'); inp.focus(); return; }
+        applyBtn.disabled = true;
+        API.couponValidate(code, d.subtotal).then(function (res) {
+          applyBtn.disabled = false;
+          if (res.ok && res.coupon) {
+            appliedCoupon = { code: res.coupon.code, discount: res.coupon.discount, min_order: res.coupon.min_order };
+            inp.value = res.coupon.code;
+            drawSummary();
+            couponMsg('✓ ' + NS.won(res.coupon.discount) + ' 쿠폰이 적용되었습니다. (' + Number(res.coupon.min_order).toLocaleString('ko-KR') + '원 이상 주문 시 사용 · 1회용)', 'ok');
+          } else {
+            appliedCoupon = null;
+            drawSummary();
+            couponMsg(res.error || '쿠폰을 사용할 수 없습니다.', 'err');
+          }
+        });
+      });
 
       var form = document.getElementById('order-form');
       form.addEventListener('submit', function (e) {
@@ -151,6 +211,7 @@
           customs_id: customer.customs,
           depositor_name: customer.depositor,
           memo: customer.memo,
+          coupon_code: appliedCoupon ? appliedCoupon.code : '',
           shipping_fee: cur.shipping,
           items: cur.items.map(function (it) {
             return {
@@ -182,12 +243,18 @@
           if (res._network) {
             // 서버 연결 실패 시: 기존 '주문서 복사' 방식으로 안내
             var code = localOrderCode();
-            var manual = buildManualText(code, customer, cur, bank, brandName);
+            var manual = buildManualText(code, customer, cur, bank, brandName, appliedCoupon);
+            var offDiscount = appliedCoupon ? Math.min(appliedCoupon.discount, cur.subtotal) : 0;
             renderComplete({ order_id: code, items: cur.items.map(function (it) {
               return { name: it.product.name, option: optText(it), qty: it.qty, price: it.product.price, line_total: it.lineTotal };
-            }), subtotal: cur.subtotal, shipping_fee: cur.shipping, total_amount: cur.total }, customer, cur, manual, bank, orderCfg, cs, true);
+            }), subtotal: cur.subtotal, shipping_fee: cur.shipping, discount_amount: offDiscount, coupon_code: appliedCoupon ? appliedCoupon.code : '', coffee_coupon_eligible: (cur.total - offDiscount) >= 50000, total_amount: cur.total - offDiscount }, customer, cur, manual, bank, orderCfg, cs, true);
             NS.clearCart();
             return;
+          }
+          if (res.error && /쿠폰/.test(res.error)) {
+            appliedCoupon = null;
+            drawSummary();
+            couponMsg(res.error, 'err');
           }
           NS.toast(res.error || '주문 저장에 실패했습니다. 다시 시도해 주세요.');
         });
@@ -205,6 +272,7 @@
       '[주문 상품]\n' + lines.join('\n') + '\n\n' +
       '상품 금액: ' + NS.won(order.subtotal) + '\n' +
       '배송비: ' + (order.shipping_fee > 0 ? NS.won(order.shipping_fee) : '무료배송') + '\n' +
+      (order.discount_amount > 0 ? '쿠폰 할인 (' + (order.coupon_code || '') + '): -' + NS.won(order.discount_amount) + '\n' : '') +
       '총 결제 금액: ' + NS.won(order.total_amount) + '\n\n' +
       '[입금 계좌]\n' + (bank.bank || '') + ' ' + (bank.number || '') + ' (예금주 ' + (bank.holder || '') + ')\n' +
       '입금자명: ' + customer.depositor + '\n\n' +
@@ -217,7 +285,8 @@
       (customer.memo ? '배송 메모: ' + customer.memo + '\n' : '');
   }
 
-  function buildManualText(code, customer, cur, bank, brandName) {
+  function buildManualText(code, customer, cur, bank, brandName, coupon) {
+    var discount = coupon ? Math.min(Number(coupon.discount) || 0, cur.subtotal) : 0;
     var lines = cur.items.map(function (it) {
       return '- ' + it.product.name + ' / ' + optText(it) + ' / ' + it.qty + '개 / ' + NS.won(it.lineTotal);
     });
@@ -227,7 +296,8 @@
       '[주문 상품]\n' + lines.join('\n') + '\n\n' +
       '상품 금액: ' + NS.won(cur.subtotal) + '\n' +
       '배송비: ' + (cur.shipping > 0 ? NS.won(cur.shipping) : '무료배송') + '\n' +
-      '총 결제 금액: ' + NS.won(cur.total) + '\n\n' +
+      (discount > 0 ? '쿠폰 할인 (' + (coupon.code || '') + '): -' + NS.won(discount) + '\n' : '') +
+      '총 결제 금액: ' + NS.won(cur.total - discount) + '\n\n' +
       '[입금 계좌]\n' + (bank.bank || '') + ' ' + (bank.number || '') + ' (예금주 ' + (bank.holder || '') + ')\n' +
       '입금자명: ' + customer.depositor + '\n\n' +
       '[배송 정보]\n' +
@@ -254,6 +324,7 @@
         ? '    <p class="ship-notice" style="text-align:left">지금 서버 연결이 원활하지 않아 주문이 자동 저장되지 않았습니다. 아래 <b>주문서 복사하기</b>로 주문서를 복사해 카카오톡/문자로 보내주세요.</p>'
         : '    <p>주문번호를 꼭 저장해 두세요. 아래 계좌로 <b>입금자명 ' + esc(customer.depositor) + '</b> 이름으로 입금하시면 확인 후 해외 현지 발주를 진행합니다.<br>해외 직배송(구매대행) 상품으로 <b>평균 영업일 기준 5~10일</b> 소요됩니다. (현지 물류·세관 통관 사정에 따라 변동 가능)</p>') +
       '    <span class="order-code">주문번호 ' + esc(order.order_id) + '</span>' +
+      (order.discount_amount > 0 ? '    <p style="margin-top:10px"><b>할인 쿠폰 적용:</b> ' + esc(order.coupon_code || '') + ' (−' + NS.won(order.discount_amount) + ')</p>' : '') +
       '    <div class="copy-area"><textarea id="order-text" readonly>' + esc(text) + '</textarea></div>' +
       '    <div class="order-actions">' +
       (offline ? '' : '      <a class="btn" href="' + lookupHref + '">주문 조회하기</a>') +
@@ -262,6 +333,13 @@
       (cs.kakaoUrl ? '<a class="btn btn-outline" href="' + cs.kakaoUrl + '" target="_blank" rel="noopener">' + esc(cs.kakaoLabel || '카카오톡 상담') + '</a>' : '') +
       '      <a class="btn btn-outline" href="index.html#collection">쇼핑 계속하기</a>' +
       '    </div>' +
+      '  </div>' +
+      '  <div class="benefit-box benefit-box-complete">' +
+      '    <p class="benefit-title">🎁 구매 혜택 안내</p>' +
+      '    <ul class="benefit-list">' +
+      '      <li><span class="benefit-emo">💬</span><div><b>리뷰 작성 시 2,000원 재구매 쿠폰 즉시 발급</b><span>상품 상세 페이지의 ‘리뷰 쓰기’에서 주문번호와 연락처 뒷 4자리로 작성</span></div></li>' +
+      '      <li><span class="benefit-emo">☕</span><div><b>5만 원 이상 구매확정 시 아메리카노 기프티콘 증정</b>' + (order.coffee_coupon_eligible ? '<span>이번 주문은 5만 원 이상으로 커피쿠폰 증정 대상입니다.</span>' : '<span>총 결제금액 5만 원 이상 구매확정 시 대상</span>') + '</div></li>' +
+      '    </ul>' +
       '  </div>' +
       '  <div style="border-top:1px solid var(--line);padding-top:24px;margin-top:12px" class="bank-box">' +
       '    <p class="bank-name">입금 계좌</p>' +

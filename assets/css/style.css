@@ -867,3 +867,124 @@ body.bd-modal-open { overflow: hidden; }
 @media (max-width: 960px) {
   .main-nav.open { top: 100%; }
 }
+
+/* ================================================================
+   사은품·혜택 (2026-12-25): 리뷰 2,000원 쿠폰 · 5만 원 이상 커피쿠폰
+   ================================================================ */
+
+/* 혜택 안내 — 메인 상단 */
+.benefits-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 34px; }
+@media (max-width: 760px) { .benefits-strip { grid-template-columns: 1fr; } }
+.benefit-card {
+  display: flex; align-items: center; gap: 14px; padding: 15px 18px;
+  background: var(--accent-soft); border: 1px solid #f6cfae; border-left: 3px solid var(--accent);
+}
+.benefit-card .benefit-emo { font-size: 22px; line-height: 1; flex: none; }
+.benefit-card strong { display: block; font-size: 13.5px; color: var(--ink); font-weight: 700; letter-spacing: -0.01em; }
+.benefit-card span { display: block; font-size: 11.5px; color: #7c3d11; margin-top: 2px; }
+
+/* 혜택 안내 박스 — 상품상세 · 주문서 · 주문완료 */
+.benefit-box {
+  margin-top: 16px; padding: 14px 16px; background: var(--surface);
+  border: 1px solid var(--line-strong); border-left: 3px solid var(--accent);
+}
+.benefit-box-complete { max-width: 620px; margin: 0 auto 6px; text-align: left; }
+.benefit-box-cart { margin-top: 18px; }
+.benefit-title { font-size: 12.5px; font-weight: 700; color: var(--ink); letter-spacing: 0.02em; margin-bottom: 8px; }
+.benefit-list li { display: flex; gap: 9px; align-items: flex-start; padding: 5px 0; font-size: 12.5px; line-height: 1.55; }
+.benefit-list li + li { border-top: 1px dashed var(--line); margin-top: 4px; padding-top: 9px; }
+.benefit-list .benefit-emo { flex: none; font-size: 15px; line-height: 1.4; }
+.benefit-list b { display: block; color: var(--ink); font-size: 13px; font-weight: 600; }
+.benefit-list span { display: block; color: var(--muted); font-size: 11.5px; margin-top: 1px; }
+.benefit-list .benefit-emo span { display: inline; margin: 0; }
+
+/* 장바구니 드로어 혜택 한 줄 */
+.drawer-benefit { font-size: 11px; color: var(--ink-soft); line-height: 1.6; margin: 0 0 12px; padding: 8px 10px; background: var(--accent-soft); border: 1px solid #f6cfae; }
+
+/* 구매 리뷰 · 리뷰 쓰기 */
+.review-section .section-head { align-items: flex-end; margin-bottom: 18px; }
+@media (max-width: 640px) { .review-section .section-head { flex-direction: column; align-items: flex-start; gap: 12px; } }
+.review-summary { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--ink-soft); margin: 4px 0 6px; }
+.review-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.review-verified {
+  display: inline-flex; align-items: center; height: 20px; padding: 0 8px;
+  background: #e7f6e7; border: 1px solid #9fd49f; color: #1f6b2a; font-size: 10.5px; font-weight: 600; letter-spacing: 0.02em;
+}
+.review-form-wrap { margin-bottom: 22px; }
+.review-form { background: var(--surface); border: 1px solid var(--line-strong); border-top: 3px solid var(--accent); padding: 22px 24px; }
+@media (max-width: 560px) { .review-form { padding: 18px 16px; } }
+.review-form-head { margin-bottom: 16px; }
+.review-form-head strong { display: block; font-size: 15px; font-weight: 700; color: var(--ink); }
+.review-form-head span { display: block; font-size: 12px; color: var(--ink-soft); margin-top: 3px; }
+.rating-pick { display: flex; gap: 6px; flex-wrap: wrap; }
+.rating-opt { position: relative; cursor: pointer; }
+.rating-opt input { position: absolute; opacity: 0; pointer-events: none; }
+.rating-opt span {
+  display: inline-flex; align-items: center; height: 34px; padding: 0 10px;
+  border: 1px solid var(--line-strong); background: var(--surface); font-size: 12px; color: var(--ink-soft); white-space: nowrap;
+}
+.rating-opt input:checked + span { border-color: var(--ink); background: var(--ink); color: #fff; font-weight: 600; }
+.review-form-msg { min-height: 18px; margin-top: 10px; font-size: 12.5px; color: var(--sale); }
+.review-form-actions { display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+.review-form-note { margin-top: 12px; font-size: 11.5px; color: var(--muted); line-height: 1.6; }
+.review-form-note a { text-decoration: underline; text-underline-offset: 2px; color: var(--ink-soft); }
+
+/* 2,000원 쿠폰 발급 결과 */
+.coupon-result { background: var(--accent-soft); border: 1px solid #f6cfae; border-left: 3px solid var(--accent); padding: 22px 24px; }
+.coupon-result-title { font-size: 15.5px; font-weight: 700; color: var(--ink); }
+.coupon-result-desc { font-size: 12.5px; color: var(--ink-soft); margin-top: 6px; }
+.coupon-code-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.coupon-code-row code {
+  display: inline-flex; align-items: center; height: 44px; padding: 0 18px;
+  background: var(--surface); border: 1px dashed var(--ink-strong, var(--ink)); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 20px; font-weight: 700; letter-spacing: 0.12em; color: var(--ink);
+}
+.coupon-meta { margin-top: 10px; font-size: 11.5px; color: #7c3d11; }
+.coupon-hint { margin-top: 8px; font-size: 12.5px; }
+.coupon-hint a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+/* 주문서 쿠폰 입력 */
+.coupon-box { margin-top: 18px; padding-top: 16px; border-top: 1px dashed var(--line-strong); }
+.coupon-box > label { display: block; font-size: 12px; color: var(--ink-soft); font-weight: 500; margin-bottom: 7px; }
+.coupon-input-row { display: flex; gap: 6px; }
+.coupon-input-row input {
+  flex: 1; min-width: 0; border: 1px solid var(--line-strong); background: #fff; padding: 0 12px; height: 40px;
+  font-size: 13.5px; letter-spacing: 0.06em; text-transform: uppercase; outline: none;
+}
+.coupon-input-row input:focus { border-color: var(--ink); }
+.coupon-input-row .btn { flex: none; }
+.coupon-msg { margin-top: 8px; font-size: 11.5px; color: var(--muted); line-height: 1.55; min-height: 17px; }
+.coupon-msg.ok { color: #1f6b2a; font-weight: 600; }
+.coupon-msg.err { color: var(--sale); font-weight: 600; }
+.summary-row.discount { color: #1f6b2a; font-weight: 600; }
+.coupon-remove {
+  margin-left: 4px; padding: 0; background: none; border: 0; font-size: 10.5px; color: var(--muted);
+  text-decoration: underline; text-underline-offset: 2px; font-weight: 400;
+}
+.coupon-remove:hover { color: var(--sale); }
+
+/* 관리자 — 커피쿠폰 대상 배지 · 구매확정 · 발송 상태 */
+.coffee-eligible-badge {
+  display: inline-flex; align-items: center; height: 24px; padding: 0 9px; margin-left: 8px;
+  background: #fff4e0; border: 1px solid #e8b96a; color: #8a4b00; font-size: 11px; font-weight: 700; letter-spacing: 0.01em; white-space: nowrap;
+}
+.confirmed-badge {
+  display: inline-flex; align-items: center; height: 24px; padding: 0 9px; margin-left: 6px;
+  background: #e7f6e7; border: 1px solid #9fd49f; color: #1f6b2a; font-size: 11px; font-weight: 700; white-space: nowrap;
+}
+.ord-coffee-row {
+  display: flex; gap: 6px; align-items: center; flex-wrap: wrap;
+  padding: 10px 16px; border-top: 1px dashed var(--line-strong); background: #fbfbf8;
+}
+.coffee-status-chip {
+  display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px;
+  font-size: 11.5px; font-weight: 700; white-space: nowrap; border: 1px solid var(--line-strong);
+}
+.coffee-status-chip.pending { background: #fff4e0; border-color: #e8b96a; color: #8a4b00; }
+.coffee-status-chip.sent { background: #e7f6e7; border-color: #9fd49f; color: #1f6b2a; }
+.btn-coffee { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-coffee:hover { background: #c94b08; border-color: #c94b08; }
+.ord-check { display: inline-flex; align-items: center; gap: 6px; height: 36px; font-size: 12.5px; color: var(--ink-soft); cursor: pointer; white-space: nowrap; }
+.ord-check input { accent-color: var(--accent); width: 16px; height: 16px; }
+.coffee-chip { background: #fff4e0 !important; border-color: #e8b96a !important; color: #8a4b00 !important; }
+.coffee-sent-chip { background: #e7f6e7 !important; border-color: #9fd49f !important; color: #1f6b2a !important; }

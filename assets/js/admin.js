@@ -14,8 +14,8 @@
   var state = {
     key: sessionStorage.getItem(KEY_STORE) || '',
     orders: [],
-    stats: { total: 0, byStatus: {}, bySite: {} },
-    filter: { site: '', status: '', q: '' },
+    stats: { total: 0, byStatus: {}, bySite: {}, coffeePending: 0, coffeeSent: 0 },
+    filter: { site: '', status: '', q: '', coffee: '' },
     loading: false
   };
 
@@ -119,6 +119,7 @@
       '  <div class="field"><label for="f-status">상태</label><select id="f-status"><option value="">전체 상태</option>' +
       STATUSES.map(function (s) { return '<option value="' + s + '">' + s + '</option>'; }).join('') + '</select></div>' +
       '  <div class="field" style="flex:1;min-width:180px"><label for="f-q">검색</label><input id="f-q" type="text" placeholder="주문번호 · 고객명 · 연락처 · 송장번호"></div>' +
+      '  <label class="ord-check" for="f-coffee"><input type="checkbox" id="f-coffee"><span>☕ 커피쿠폰 발송 대기만 보기</span></label>' +
       '  <button class="btn btn-sm" type="button" id="ord-search">검색</button>' +
       '</div>' +
       '<div id="ord-list"></div>';
@@ -126,6 +127,7 @@
     document.getElementById('f-site').value = state.filter.site;
     document.getElementById('f-status').value = state.filter.status;
     document.getElementById('f-q').value = state.filter.q;
+    document.getElementById('f-coffee').checked = state.filter.coffee === 'pending';
 
     document.getElementById('ord-refresh').addEventListener('click', loadOrders);
     document.getElementById('ord-logout').addEventListener('click', function () {
@@ -136,6 +138,7 @@
     document.getElementById('ord-search').addEventListener('click', applyFilters);
     document.getElementById('f-site').addEventListener('change', applyFilters);
     document.getElementById('f-status').addEventListener('change', applyFilters);
+    document.getElementById('f-coffee').addEventListener('change', applyFilters);
     document.getElementById('f-q').addEventListener('keydown', function (e) { if (e.key === 'Enter') applyFilters(); });
 
     var list = document.getElementById('ord-list');
@@ -146,6 +149,7 @@
     state.filter.site = document.getElementById('f-site').value;
     state.filter.status = document.getElementById('f-status').value;
     state.filter.q = document.getElementById('f-q').value.trim();
+    state.filter.coffee = document.getElementById('f-coffee').checked ? 'pending' : '';
     loadOrders();
   }
 
@@ -184,6 +188,8 @@
     });
     if (s.bySite && s.bySite['muse-atelier']) chips += '<span class="ord-stat-chip">뮤즈 <b>' + s.bySite['muse-atelier'] + '</b></span>';
     if (s.bySite && s.bySite['toolcraft']) chips += '<span class="ord-stat-chip">툴크래프트 <b>' + s.bySite['toolcraft'] + '</b></span>';
+    if (s.coffeePending) chips += '<span class="ord-stat-chip coffee-chip">☕ 커피쿠폰 발송 대기 <b>' + s.coffeePending + '</b></span>';
+    if (s.coffeeSent) chips += '<span class="ord-stat-chip coffee-sent-chip">☕ 발송 완료 <b>' + s.coffeeSent + '</b></span>';
     el.innerHTML = chips;
   }
 
@@ -228,7 +234,10 @@
         '<div class="ord-card-head">' +
         '  <div><span class="ord-site-badge site-' + esc(o.site) + '">' + esc(SITE_LABELS[o.site] || o.site) + '</span>' +
         '  <b class="ord-id">' + esc(o.order_id) + '</b>' +
-        '  <span class="ord-date">' + esc(fmtDate(o.created_at)) + '</span></div>' +
+        '  <span class="ord-date">' + esc(fmtDate(o.created_at)) + '</span>' +
+        (o.coffee_coupon_eligible ? '  <span class="coffee-eligible-badge">☕ 커피쿠폰 대상</span>' : '') +
+        (o.purchase_confirmed ? '  <span class="confirmed-badge">✓ 구매확정</span>' : '') +
+        '</div>' +
         '  <span class="status-badge ' + statusClass(o.status) + '">' + esc(o.status) + '</span>' +
         '</div>' +
         '<div class="ord-card-body">' +
@@ -244,9 +253,22 @@
         '  </div>' +
         '  <div class="ord-items">' + items + '</div>' +
         '</div>' +
-        '<div class="ord-total-row">상품 ' + won(o.subtotal) + ' + 배송비 ' + won(o.shipping_fee) + ' = <b>' + won(o.total_amount) + '</b>' +
+        '<div class="ord-total-row">상품 ' + won(o.subtotal) + ' + 배송비 ' + won(o.shipping_fee) +
+        (o.discount_amount ? ' − 쿠폰 ' + won(o.discount_amount) + ' (' + esc(o.coupon_code || '') + ')' : '') +
+        ' = <b>' + won(o.total_amount) + '</b>' +
         ' <span class="ord-margin">테무매입 ' + won(o.total_cost) + ' · 대행수수료(마진) <b>' + won(o.margin_amount) + '</b></span></div>' +
         '<div class="ord-status-row"><span class="ord-lbl">상태 변경</span>' + quick + '</div>' +
+        '<div class="ord-coffee-row">' +
+        '  <span class="ord-lbl">구매확정</span>' +
+        '  <button class="btn btn-sm ' + (o.purchase_confirmed ? 'btn-soft' : '') + '" type="button" data-act="toggle-confirm" data-id="' + esc(o.order_id) + '">' +
+        (o.purchase_confirmed ? '✓ 구매확정 완료' + (o.purchase_confirmed_at ? ' (' + esc(fmtDate(o.purchase_confirmed_at)) + ')' : '') + ' · 취소' : '구매확정 처리') + '</button>' +
+        (o.coffee_coupon_eligible
+          ? '  <span class="ord-lbl" style="margin-left:10px">커피쿠폰 발송</span>' +
+            '  <span class="coffee-status-chip ' + (o.coffee_coupon_status === '발송 완료' ? 'sent' : 'pending') + '">☕ ' + esc(o.coffee_coupon_status || '발송 대기') + '</span>' +
+            '  <button class="btn btn-sm ' + (o.coffee_coupon_status === '발송 완료' ? 'btn-soft' : 'btn-coffee') + '" type="button" data-act="toggle-coffee" data-id="' + esc(o.order_id) + '">' +
+            (o.coffee_coupon_status === '발송 완료' ? '발송 대기로 되돌리기' : '발송 완료 처리') + '</button>'
+          : '') +
+        '</div>' +
         '<div class="ord-fields">' +
         '  <div class="field"><label>테무 주문번호</label><input type="text" data-f="temu_order_no" value="' + esc(o.temu_order_no) + '" placeholder="테무 주문번호"></div>' +
         '  <div class="field"><label>택배사</label><input type="text" data-f="carrier" list="carrier-list" value="' + esc(o.carrier) + '" placeholder="예: CJ대한통운"></div>' +
@@ -285,6 +307,16 @@
       API.adminUpdate(state.key, id, { status: btn.dataset.status }).then(afterUpdate(id));
       return;
     }
+    if (act === 'toggle-confirm') {
+      var wantConfirm = !o.purchase_confirmed;
+      API.adminPatch(state.key, id, { purchase_confirmed: wantConfirm }).then(afterUpdate(id, wantConfirm ? '구매확정 처리되었습니다.' : '구매확정을 취소했습니다.'));
+      return;
+    }
+    if (act === 'toggle-coffee') {
+      var nextCoffee = o.coffee_coupon_status === '발송 완료' ? '발송 대기' : '발송 완료';
+      API.adminPatch(state.key, id, { coffee_coupon_status: nextCoffee }).then(afterUpdate(id, '커피쿠폰 상태: ' + nextCoffee));
+      return;
+    }
     if (act === 'save') {
       var card = btn.closest('.ord-card');
       var payload = {};
@@ -309,7 +341,7 @@
     }
   }
 
-  function afterUpdate(id) {
+  function afterUpdate(id, okMsg) {
     return function (res) {
       if (res._status === 401) return renderLogin('세션이 만료되었습니다. 다시 로그인해 주세요.');
       if (!res.ok) { NS.toast(res.error || '저장에 실패했습니다.'); return; }
@@ -317,23 +349,27 @@
         if (state.orders[i].order_id === id) { state.orders[i] = res.order; break; }
       }
       // 필터 때문에 목록에서 빠질 수 있으므로 필터 없을 때만 자리 갱신, 아니면 재조회
-      if (state.filter.status && state.filter.status !== res.order.status) {
+      if ((state.filter.status && state.filter.status !== res.order.status) || state.filter.coffee === 'pending') {
         loadOrders();
       } else {
         state.stats = recomputeStats();
         renderStats();
         renderList();
       }
-      NS.toast('저장되었습니다. (' + res.order.status + ')');
+      NS.toast(okMsg || ('저장되었습니다. (' + res.order.status + ')'));
     };
   }
 
   function recomputeStats() {
-    var stats = { total: 0, byStatus: {}, bySite: {} };
+    var stats = { total: 0, byStatus: {}, bySite: {}, coffeePending: 0, coffeeSent: 0 };
     state.orders.forEach(function (o) {
       stats.total++;
       stats.byStatus[o.status] = (stats.byStatus[o.status] || 0) + 1;
       stats.bySite[o.site] = (stats.bySite[o.site] || 0) + 1;
+      if (o.coffee_coupon_eligible) {
+        if (o.coffee_coupon_status === '발송 대기') stats.coffeePending++;
+        else if (o.coffee_coupon_status === '발송 완료') stats.coffeeSent++;
+      }
     });
     return stats;
   }

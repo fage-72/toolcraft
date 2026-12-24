@@ -252,6 +252,7 @@
       '<div class="summary-row"><span>배송비</span><span>' + shipLabel + '</span></div>' +
       (d.shipping > 0 ? '<div class="summary-row" style="font-size:11.5px;color:var(--accent)"><span></span><span>' + won(freeThreshold - d.subtotal) + ' 더 담으면 무료배송</span></div>' : '') +
       '<div class="summary-row total"><span>결제 예정 금액</span><span>' + won(d.total) + '</span></div>' +
+      '<p class="drawer-benefit">💬 리뷰 작성 시 2,000원 재구매 쿠폰 즉시 발급<br>☕ 5만 원 이상 구매확정 시 아메리카노 기프티콘 증정</p>' +
       '<a class="btn btn-block" href="checkout.html">주문서 작성하기</a>';
 
     body.querySelectorAll('[data-qty]').forEach(function (b) {

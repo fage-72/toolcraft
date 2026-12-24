@@ -61,6 +61,29 @@
     },
     adminCsvUrl: function (params) {
       return BASE + '/api/admin/orders.csv' + qs(params);
+    },
+
+    /* ── 게시판: 기술자 찾기 · 도와주세요 ── */
+    boardList: function (params) {
+      return call('/board/posts' + qs(params), 'GET');
+    },
+    boardGet: function (id) {
+      return call('/board/posts/' + encodeURIComponent(id), 'GET');
+    },
+    boardCreate: function (payload, adminKey) {
+      return call('/board/posts', 'POST', payload, adminKey ? { 'X-Admin-Key': adminKey } : null);
+    },
+    boardUpdate: function (id, payload, adminKey) {
+      return call('/board/posts/' + encodeURIComponent(id), 'PATCH', payload, adminKey ? { 'X-Admin-Key': adminKey } : null);
+    },
+    boardDelete: function (id, payload, adminKey) {
+      return call('/board/posts/' + encodeURIComponent(id), 'DELETE', payload || {}, adminKey ? { 'X-Admin-Key': adminKey } : null);
+    },
+    boardCommentCreate: function (postId, payload) {
+      return call('/board/posts/' + encodeURIComponent(postId) + '/comments', 'POST', payload);
+    },
+    boardCommentDelete: function (id, payload, adminKey) {
+      return call('/board/comments/' + encodeURIComponent(id), 'DELETE', payload || {}, adminKey ? { 'X-Admin-Key': adminKey } : null);
     }
   };
 })();

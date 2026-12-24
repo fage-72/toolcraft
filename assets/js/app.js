@@ -109,6 +109,8 @@
     var navHtml = cats.map(function (c) {
       return '<a href="index.html?cat=' + encodeURIComponent(c.id) + '#collection">' + c.name + '</a>';
     }).join('');
+    var onBoard = document.body.getAttribute('data-page') === 'board';
+    navHtml += '<a href="board.html" class="nav-board' + (onBoard ? ' active' : '') + '">기술자 찾기·도와주세요</a>';
 
     host.innerHTML =
       '<div class="announcement">' + (brand.announcement || '') + '</div>' +
@@ -168,6 +170,7 @@
       '    </ul></div>' +
       '  </div>' +
       '  <div class="footer-policy-links">' +
+      '    <a href="board.html">기술자 찾기·도와주세요</a>' +
       '    <a href="#" data-policy="terms">이용약관</a>' +
       '    <a href="#" data-policy="privacy">개인정보처리방침</a>' +
       '    <a href="#" data-policy="refund">해외직구 교환/환불 규정</a>' +

@@ -6,7 +6,7 @@
   <title>관리자 — 주문·발주·송장 관리 | TOOLCRAFT</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316233a'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='38' fill='%23e8590c' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261224f">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261224g">
 </head>
 <body data-page="admin">
   <header class="site-header" id="site-header"></header>
@@ -15,6 +15,7 @@
     <h1 class="section-title">사장님 관리자</h1>
     <nav class="admin-tabs" id="admin-tabs">
       <button type="button" data-tab="orders">📦 실시간 주문·발주 관리</button>
+      <button type="button" data-tab="board">🛠️ 게시판 관리</button>
       <button type="button" data-tab="price">💰 판매가·마진 편집</button>
     </nav>
 
@@ -22,6 +23,12 @@
       <h2 class="admin-sec-title">실시간 주문·발주 관리</h2>
       <p class="section-desc" style="margin-top:8px">주문 저장 → 입금확인 → 테무 발주 → 송장 입력 → 고객 조회 노출까지 한 화면에서 처리합니다. 테무 원문 링크는 <code>data/products.json</code>의 <code>temuUrl</code>을 사용합니다.</p>
       <div id="order-admin-root"></div>
+    </section>
+
+    <section class="admin-tab-panel hidden" id="tab-board">
+      <h2 class="admin-sec-title">기술자 찾기 · 도와주세요 게시판 관리</h2>
+      <p class="section-desc" style="margin-top:8px">관리자 비밀번호로 로그인한 상태에서 게시글을 마감(<strong>해결완료</strong> ↔ <strong>모집중</strong>)하거나 삭제할 수 있고, 댓글을 확인·관리할 수 있습니다. 게시판 글 자체는 <a href="board.html" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">board.html</a>에서 확인하세요.</p>
+      <div id="board-admin-root"></div>
     </section>
 
     <section class="admin-tab-panel hidden" id="tab-price">
@@ -60,9 +67,9 @@
   </main>
   <footer class="site-footer" id="site-footer"></footer>
 
-  <script src="assets/js/app.js?v=20261224f"></script>
-  <script src="assets/js/policy.js?v=20261224f"></script>
-  <script src="assets/js/orders-api.js?v=20261224f"></script>
-  <script src="assets/js/admin.js?v=20261224f"></script>
+  <script src="assets/js/app.js?v=20261224g"></script>
+  <script src="assets/js/policy.js?v=20261224g"></script>
+  <script src="assets/js/orders-api.js?v=20261224g"></script>
+  <script src="assets/js/admin.js?v=20261224g"></script>
 </body>
 </html>

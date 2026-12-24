@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>기술자 찾기 · 도와주세요 | TOOLCRAFT — 툴크래프트</title>
+  <meta name="description" content="시공이 필요한 고객과 기술자(시공자)가 직접 글을 남기는 툴크래프트 커뮤니티 게시판. 기술자 찾기, 도와주세요, 기술자 PR.">
+  <meta property="og:title" content="기술자 찾기 · 도와주세요 | TOOLCRAFT">
+  <meta property="og:description" content="시공이 필요하면 기술자를 찾고, 직접 해보다 막히면 물어보세요. 시공자라면 전문 분야를 소개할 수 있습니다.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316233a'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='38' fill='%23e8590c' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261224g">
+</head>
+<body data-page="board">
+  <header class="site-header" id="site-header"></header>
+
+  <main class="wrap board-wrap">
+    <section class="board-hero">
+      <p class="section-eyebrow">TOOLCRAFT COMMUNITY</p>
+      <h1 class="board-hero-title">기술자 찾기 · 도와주세요</h1>
+      <p class="board-hero-desc">시공이 필요하면 지역과 분야를 적어 기술자를 찾고, 직접 해보다 막히면 여기에 물어보세요. 현장에서 일하는 기술자·시공자도 전문 분야와 작업 사례를 소개할 수 있습니다.</p>
+      <div class="board-hero-chips">
+        <span><b>기술자 찾기</b> 시공 의뢰 · 기술자 소개</span>
+        <span><b>도와주세요</b> 공구 사용법 · 시공 Q&amp;A</span>
+        <span><b>기술자 PR</b> 시공자 전문 분야 홍보</span>
+      </div>
+    </section>
+
+    <div class="board-disclaimer" role="note">
+      <strong>직거래 면책 고지</strong>
+      툴크래프트는 정보 공유 공간만 제공하며, 회원·기술자 간 직거래·시공·결제에 대한 책임은 당사자에게 있습니다. 개인정보 노출에 주의해 주세요.
+    </div>
+
+    <div class="board-toolbar">
+      <div class="bd-tabs" id="bd-tabs" role="tablist" aria-label="글 구분">
+        <button type="button" class="category-tab active" data-cat="">전체</button>
+        <button type="button" class="category-tab" data-cat="기술자 찾기">기술자 찾기</button>
+        <button type="button" class="category-tab" data-cat="도와주세요">도와주세요</button>
+        <button type="button" class="category-tab" data-cat="기술자 PR">기술자 등록(PR)</button>
+      </div>
+      <button type="button" class="btn btn-sm" id="bd-write-btn">✎ 글쓰기</button>
+    </div>
+
+    <div class="board-filters">
+      <div class="field">
+        <label for="bd-field">분야</label>
+        <select id="bd-field"><option value="">전체 분야</option></select>
+      </div>
+      <div class="field">
+        <label for="bd-region">지역</label>
+        <select id="bd-region"><option value="">전체 지역</option></select>
+      </div>
+      <div class="field">
+        <label for="bd-status">상태</label>
+        <select id="bd-status">
+          <option value="">전체 상태</option>
+          <option value="모집중">모집중</option>
+          <option value="해결완료">해결완료</option>
+        </select>
+      </div>
+      <div class="field board-search-field">
+        <label for="bd-q">검색</label>
+        <input id="bd-q" type="search" placeholder="제목 · 내용 · 작성자 검색" enterkeyhint="search">
+      </div>
+      <button type="button" class="btn btn-sm" id="bd-search-btn">검색</button>
+    </div>
+
+    <div class="board-count-row">
+      <p class="board-count" id="bd-count" aria-live="polite"></p>
+      <button type="button" class="bd-reset-btn hidden" id="bd-reset-btn">필터 초기화</button>
+    </div>
+
+    <div id="bd-list" class="bd-list-box" aria-live="polite"></div>
+    <div id="bd-pager" class="bd-pager"></div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- 글쓰기 · 수정 모달 -->
+  <div class="bd-modal" id="bd-write-modal" aria-hidden="true">
+    <div class="bd-backdrop" data-close="write"></div>
+    <div class="bd-dialog" role="dialog" aria-modal="true" aria-labelledby="bd-write-title">
+      <div class="bd-dialog-head">
+        <h2 class="bd-dialog-title" id="bd-write-title">글쓰기</h2>
+        <button type="button" class="bd-close" data-close="write" aria-label="닫기">×</button>
+      </div>
+      <div class="bd-dialog-body">
+        <form id="bd-write-form" autocomplete="off" novalidate>
+          <p class="bd-form-note" id="bd-write-note">글 구분을 고르고 내용을 적어 주세요. 작성할 때 정한 비밀번호로 나중에 수정·삭제할 수 있습니다.</p>
+          <div class="form-grid">
+            <div class="field">
+              <label for="wf-category">글 구분 <em>*</em></label>
+              <select id="wf-category" required>
+                <option value="기술자 찾기">기술자 찾기 — 시공 의뢰 · 기술자 소개</option>
+                <option value="도와주세요">도와주세요 — 질문 · 공구 사용 팁</option>
+                <option value="기술자 PR">기술자 PR — 시공자 홍보</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="wf-field">분야 <em>*</em></label>
+              <select id="wf-field"></select>
+            </div>
+            <div class="field">
+              <label for="wf-region">지역 <em>*</em></label>
+              <select id="wf-region"></select>
+            </div>
+            <div class="field">
+              <label for="wf-author">작성자명 <em>*</em></label>
+              <input id="wf-author" type="text" maxlength="30" placeholder="예: 일원동 주민 / 홍길동 전기">
+            </div>
+            <div class="field full">
+              <label for="wf-title">제목 <em>*</em></label>
+              <input id="wf-title" type="text" maxlength="80" placeholder="한 줄로 요약해 주세요 (2~80자)">
+            </div>
+            <div class="field full">
+              <label for="wf-contact">연락 수단 <span class="bd-opt">(선택 · 상세 화면에 공개)</span></label>
+              <input id="wf-contact" type="text" maxlength="80" placeholder="예: 카카오톡 오픈채팅 링크, 이메일, 전화번호">
+            </div>
+            <div class="field full">
+              <label for="wf-content">내용 <em>*</em></label>
+              <textarea id="wf-content" rows="8" maxlength="5000" placeholder="지역 · 증상 · 원하는 시공 내용, 또는 사용한 공구와 상황을 자세히 적어 주세요. (5자 이상)"></textarea>
+            </div>
+            <div class="field full">
+              <label for="wf-password">비밀번호 <em>*</em> <span class="bd-opt">(수정 · 삭제용 · 4자 이상)</span></label>
+              <input id="wf-password" type="password" maxlength="40" placeholder="작성자가 기억할 수 있는 비밀번호 (4자 이상)">
+            </div>
+          </div>
+          <p class="bd-write-warn">⚠ 연락처와 글 내용은 누구나 볼 수 있는 공개 글로 노출됩니다. 주민등록번호 · 계좌 비밀번호 · 상세 주소 같은 민감한 개인정보는 적지 마세요.</p>
+          <p class="bd-form-error" id="wf-error" role="alert"></p>
+          <div class="bd-form-actions">
+            <button type="button" class="btn btn-soft btn-sm" data-close="write">취소</button>
+            <button type="submit" class="btn btn-sm" id="wf-submit">등록하기</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- 글 상세 모달 -->
+  <div class="bd-modal" id="bd-detail-modal" aria-hidden="true">
+    <div class="bd-backdrop" data-close="detail"></div>
+    <div class="bd-dialog" role="dialog" aria-modal="true" aria-labelledby="bd-detail-title">
+      <div class="bd-dialog-head">
+        <h2 class="bd-dialog-title" id="bd-detail-title">게시글</h2>
+        <button type="button" class="bd-close" data-close="detail" aria-label="닫기">×</button>
+      </div>
+      <div class="bd-dialog-body" id="bd-detail-body"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js?v=20261224g"></script>
+  <script src="assets/js/policy.js?v=20261224g"></script>
+  <script src="assets/js/orders-api.js?v=20261224g"></script>
+  <script src="assets/js/csbot.js?v=20261224g"></script>
+  <script src="assets/js/board.js?v=20261224g"></script>
+</body>
+</html>

@@ -63,10 +63,11 @@
       });
       buttons.forEach(function (b) { b.classList.toggle('active', b.dataset.tab === tab); });
       try { history.replaceState(null, '', '#' + tab); } catch (e) {}
+      if (tab === 'board') loadBoardAdmin();
     }
     buttons.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.tab); }); });
     var initial = (location.hash || '').replace('#', '');
-    show(initial === 'price' ? 'price' : 'orders');
+    show(['price', 'board'].indexOf(initial) >= 0 ? initial : 'orders');
   }
 
   /* ── 주문 관리 ───────────────────────────────────── */
@@ -351,6 +352,165 @@
       NS.toast('CSV를 내려받았습니다.');
     }).catch(function () {
       NS.toast('CSV 다운로드에 실패했습니다. 다시 로그인해 주세요.');
+    });
+  }
+
+  /* ── 게시판 관리 (기술자 찾기 · 도와주세요) ─────────── */
+  var boardState = { posts: [], loading: false };
+
+  function bRoot() { return document.getElementById('board-admin-root'); }
+
+  function loadBoardAdmin() {
+    var rootEl = bRoot();
+    if (!rootEl) return;
+    if (!rootEl._boardBound) {
+      rootEl._boardBound = true;
+      rootEl.addEventListener('click', onBoardAdminClick);
+    }
+    if (!state.key) {
+      rootEl.innerHTML =
+        '<div class="panel" style="max-width:520px;margin-top:20px">' +
+        '  <h2 class="panel-title">관리자 로그인 필요</h2>' +
+        '  <p style="font-size:13px;color:var(--ink-soft);margin-bottom:14px">게시판 관리는 관리자 비밀번호로 로그인한 뒤 사용할 수 있습니다.</p>' +
+        '  <button class="btn btn-sm" type="button" id="bd-admin-goto-login">주문 관리 탭에서 로그인하기</button>' +
+        '</div>';
+      var go = document.getElementById('bd-admin-goto-login');
+      if (go) go.addEventListener('click', function () {
+        var b = document.querySelector('#admin-tabs [data-tab="orders"]');
+        if (b) b.click();
+      });
+      return;
+    }
+    if (boardState.loading) return;
+    boardState.loading = true;
+    rootEl.innerHTML = '<p class="ord-empty">게시글을 불러오는 중…</p>';
+    API.boardList({ limit: 50 }).then(function (res) {
+      boardState.loading = false;
+      if (!res.ok) {
+        rootEl.innerHTML = '<p class="ord-empty">' + esc(res.error || '게시글을 불러오지 못했습니다.') + '</p>';
+        return;
+      }
+      boardState.posts = res.posts || [];
+      renderBoardAdmin();
+    });
+  }
+
+  function renderBoardAdmin() {
+    var rootEl = bRoot();
+    if (!rootEl) return;
+    var rows = boardState.posts;
+    var stat = { total: rows.length, open: 0, done: 0, comments: 0 };
+    rows.forEach(function (p) {
+      if (p.status === '해결완료') stat.done++; else stat.open++;
+      stat.comments += (p.comment_count || 0);
+    });
+
+    var table = rows.length ? (
+      '<div style="overflow-x:auto;margin-top:16px"><table class="admin-table">' +
+      '<thead><tr><th style="width:52px">ID</th><th style="width:110px">구분</th><th style="min-width:250px">제목</th><th style="width:96px">작성자</th>' +
+      '<th style="width:88px">상태</th><th style="width:56px">댓글</th><th style="width:110px">작성일</th><th style="width:230px">관리</th></tr></thead><tbody>' +
+      rows.map(function (p) {
+        var done = p.status === '해결완료';
+        return '<tr data-bid="' + p.id + '">' +
+          '<td>' + p.id + '</td>' +
+          '<td>' + esc(p.category) + (p.is_notice ? ' · <b>공지</b>' : '') + '</td>' +
+          '<td><a href="board.html?id=' + p.id + '" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline;text-underline-offset:2px">' + esc(p.title) + '</a>' +
+          '  <div style="font-size:11px;color:var(--muted);margin-top:2px">' + esc(p.field || '') + (p.region ? ' · ' + esc(p.region) : '') + '</div></td>' +
+          '<td>' + esc(p.author) + '</td>' +
+          '<td><span class="status-badge ' + (done ? 'st-done' : 'st-wait') + '">' + esc(p.status) + '</span></td>' +
+          '<td>' + (p.comment_count || 0) + '</td>' +
+          '<td>' + esc(fmtDate(p.created_at)) + '</td>' +
+          '<td><div style="display:flex;gap:4px;flex-wrap:wrap">' +
+            '<button class="btn btn-sm btn-soft" type="button" data-bact="toggle" data-id="' + p.id + '">' + (done ? '모집중으로' : '완료 처리') + '</button>' +
+            '<button class="btn btn-sm btn-soft" type="button" data-bact="comments" data-id="' + p.id + '">댓글 보기</button>' +
+            '<button class="btn btn-sm btn-soft bd-danger" type="button" data-bact="delete" data-id="' + p.id + '">삭제</button>' +
+          '</div></td>' +
+        '</tr>' +
+        '<tr class="hidden" data-crow="' + p.id + '"><td colspan="8" style="background:var(--surface-2)"></td></tr>';
+      }).join('') + '</tbody></table></div>'
+    ) : '<p class="ord-empty">등록된 게시글이 없습니다.</p>';
+
+    rootEl.innerHTML =
+      '<div class="ord-toolbar">' +
+      '  <div class="ord-stats">' +
+      '    <span class="ord-stat-chip">전체 <b>' + stat.total + '</b></span>' +
+      '    <span class="ord-stat-chip st-wait">모집중 <b>' + stat.open + '</b></span>' +
+      '    <span class="ord-stat-chip st-done">해결완료 <b>' + stat.done + '</b></span>' +
+      '    <span class="ord-stat-chip">댓글 <b>' + stat.comments + '</b></span>' +
+      '  </div>' +
+      '  <div class="ord-tool-actions"><button class="btn btn-sm btn-soft" type="button" id="bd-admin-refresh">새로고침</button></div>' +
+      '</div>' + table;
+
+    var rf = document.getElementById('bd-admin-refresh');
+    if (rf) rf.addEventListener('click', loadBoardAdmin);
+  }
+
+  function findBoardPost(id) {
+    for (var i = 0; i < boardState.posts.length; i++) if (boardState.posts[i].id === id) return boardState.posts[i];
+    return null;
+  }
+
+  function onBoardAdminClick(e) {
+    var btn = e.target.closest('[data-bact], [data-cact]');
+    if (!btn || !state.key) return;
+
+    if (btn.dataset.cact === 'del-comment') {
+      var cid = Number(btn.dataset.cid);
+      var pid = Number(btn.dataset.pid);
+      if (!confirm('이 댓글을 삭제할까요? 되돌릴 수 없습니다.')) return;
+      API.boardCommentDelete(cid, {}, state.key).then(function (res) {
+        if (!res.ok) { NS.toast(res.error || '댓글 삭제에 실패했습니다.'); return; }
+        NS.toast('댓글이 삭제되었습니다.');
+        loadBoardComments(pid, true);
+      });
+      return;
+    }
+
+    var act = btn.dataset.bact;
+    var id = Number(btn.dataset.id);
+    var p = findBoardPost(id);
+    if (!p) return;
+
+    if (act === 'toggle') {
+      var next = p.status === '해결완료' ? '모집중' : '해결완료';
+      btn.disabled = true;
+      API.boardUpdate(id, { status: next }, state.key).then(function (res) {
+        btn.disabled = false;
+        if (!res.ok) { NS.toast(res.error || '상태 변경에 실패했습니다.'); return; }
+        p.status = res.post.status;
+        NS.toast('게시글 #' + id + '을(를) ' + next + '(으)로 바꿨습니다.');
+        renderBoardAdmin();
+      });
+    } else if (act === 'delete') {
+      if (!confirm('#' + id + ' 게시글을 삭제할까요? 댓글도 함께 삭제되며 되돌릴 수 없습니다.')) return;
+      API.boardDelete(id, {}, state.key).then(function (res) {
+        if (!res.ok) { NS.toast(res.error || '삭제에 실패했습니다.'); return; }
+        NS.toast('게시글이 삭제되었습니다.');
+        loadBoardAdmin();
+      });
+    } else if (act === 'comments') {
+      loadBoardComments(id, false);
+    }
+  }
+
+  function loadBoardComments(pid, forceOpen) {
+    var row = document.querySelector('[data-crow="' + pid + '"]');
+    if (!row) return;
+    var cell = row.querySelector('td');
+    var isOpen = !row.classList.contains('hidden');
+    if (isOpen && !forceOpen) { row.classList.add('hidden'); cell.innerHTML = ''; return; }
+    row.classList.remove('hidden');
+    cell.innerHTML = '<p style="font-size:12px;color:var(--muted)">댓글을 불러오는 중…</p>';
+    API.boardGet(pid).then(function (res) {
+      if (!res.ok) { cell.innerHTML = '<p style="font-size:12px;color:var(--sale)">' + esc(res.error || '댓글을 불러오지 못했습니다.') + '</p>'; return; }
+      var list = res.comments || [];
+      cell.innerHTML = list.length ? list.map(function (c) {
+        return '<div style="display:flex;gap:10px;align-items:flex-start;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line);font-size:12.5px">' +
+          '<div><b>' + esc(c.author) + '</b> <span style="color:var(--muted);font-size:11px">' + esc(fmtDate(c.created_at)) + '</span>' +
+          '<div style="margin-top:2px;white-space:pre-wrap">' + esc(c.content) + '</div></div>' +
+          '<button class="btn btn-sm btn-soft bd-danger" type="button" data-cact="del-comment" data-cid="' + c.id + '" data-pid="' + pid + '">댓글 삭제</button>' +
+        '</div>';
+      }).join('') : '<p style="font-size:12px;color:var(--muted);padding:6px 0">댓글이 없습니다.</p>';
     });
   }
 

@@ -94,6 +94,7 @@
       .filter(function (t) { return t.length >= 2 && !STOP_WORDS.test(t); });
     var out = [];
     products().forEach(function (p) {
+      if (p.soldOut) return;
       var nameRaw = String(p.name || '').toLowerCase();
       var name = nameRaw.replace(/\s+/g, '');
       var hay = [p.name, p.subtitle, p.category, (p.options || []).join(' '), (p.colors || []).join(' '),

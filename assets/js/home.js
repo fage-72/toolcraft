@@ -46,7 +46,7 @@
   function init() {
     T.loadData().then(function (data) {
       var cfg = data.config;
-      var products = data.products.products;
+      var products = data.products.products.filter(function (p) { return !p.soldOut; });
       var cats = data.products.categories;
       var catMap = {};
       cats.forEach(function (c) { catMap[c.id] = c.name; });

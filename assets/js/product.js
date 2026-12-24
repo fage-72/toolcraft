@@ -31,6 +31,7 @@
         return;
       }
       document.title = p.name + ' — TOOLCRAFT';
+      var soldOut = !!p.soldOut;
 
       var state = {
         image: p.images[0],
@@ -67,6 +68,7 @@
         '    </div>' +
         '    <p class="pdp-summary">' + esc(p.summary) + '</p>' +
         '    <p class="pdp-notice">' + esc(shipNote) + '</p>' +
+        (soldOut ? '    <p class="pdp-notice" style="color:#b23b2e;font-weight:700">현재 품절된 상품입니다. 재입고 시 다시 판매됩니다.</p>' : '') +
         '    <div class="opt-block">' +
         '      <div class="opt-label">' + esc(p.optionLabel || '옵션') + ' <span id="option-selected">' + esc(state.option) + '</span></div>' +
         '      <div class="opt-chips" id="option-chips"></div>' +
@@ -77,8 +79,11 @@
         '    </div>' +
         '    <div class="pdp-total"><span>총 상품 금액 <small style="color:var(--muted)">(전 상품 무료배송)</small></span><strong id="pdp-total">' + T.won(p.price * state.qty) + '</strong></div>' +
         '    <div class="pdp-buy-row">' +
-        '      <button class="btn btn-outline" type="button" id="add-cart-btn">장바구니 담기</button>' +
-        '      <button class="btn" type="button" id="buy-now-btn">바로 주문하기</button>' +
+        (soldOut
+          ? '      <button class="btn btn-outline" type="button" disabled>장바구니 담기</button>' +
+            '      <button class="btn" type="button" disabled>품절된 상품입니다</button>'
+          : '      <button class="btn btn-outline" type="button" id="add-cart-btn">장바구니 담기</button>' +
+            '      <button class="btn" type="button" id="buy-now-btn">바로 주문하기</button>') +
         '    </div>' +
         '    <div class="pdp-accordion">' +
         '      <details open><summary>상품 정보</summary><div class="accordion-body">' +
@@ -146,18 +151,20 @@
       function addCurrent() {
         T.addToCart(p.id, state.option, state.qty);
       }
-      document.getElementById('add-cart-btn').addEventListener('click', function () {
-        addCurrent();
-        T.openDrawer();
-        T.toast('장바구니에 담았습니다.');
-      });
-      document.getElementById('buy-now-btn').addEventListener('click', function () {
-        addCurrent();
-        location.href = 'checkout.html';
-      });
+      if (!soldOut) {
+        document.getElementById('add-cart-btn').addEventListener('click', function () {
+          addCurrent();
+          T.openDrawer();
+          T.toast('장바구니에 담았습니다.');
+        });
+        document.getElementById('buy-now-btn').addEventListener('click', function () {
+          addCurrent();
+          location.href = 'checkout.html';
+        });
+      }
 
       /* related */
-      var others = products.filter(function (x) { return x.id !== p.id; });
+      var others = products.filter(function (x) { return x.id !== p.id && !x.soldOut; });
       var same = others.filter(function (x) { return x.category === p.category; });
       var rest = others.filter(function (x) { return x.category !== p.category; });
       var rel = same.concat(rest).slice(0, 3);

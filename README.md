@@ -3,7 +3,7 @@
 공구·DIY 셀렉트샵 개인 쇼핑몰 사이트입니다.
 순수 정적 사이트(HTML/CSS/JS)라 **GitHub Pages**에서 바로 동작하며, 상품과 상점 정보는 JSON 파일로 분리되어 있어 코드를 몰라도 직접 수정할 수 있습니다.
 
-- 배포 주소: https://fage-72.github.io/toolcraft/
+- 배포 주소: https://toolcraftmall.com/ (기본 GitHub Pages 주소: https://fage-72.github.io/toolcraft/ → 301)
 - 저장소: https://github.com/fage-72/toolcraft
 - 로컬 미리보기: 저장소 폴더에서 `python3 -m http.server 8000` 후 `http://localhost:8000` 접속
   (JSON을 불러오는 방식이라 `file://`로 열면 상품이 보이지 않습니다.)

@@ -12325,6 +12325,1406 @@
       "sourceTitle": "7피스 공구 부품 보관 상자 세트: 6개의 작은 상자 + 1개의 큰 상자, 가정용 다중 수납칸 투명 휴대용 공구 정리함, 나사, 렌치 및 하드웨어 액세서리용 분류 상자, 소품 정리함, 휴대용 분할 분류 상자",
       "mallName": "Aron Hang",
       "mallId": "634418213962547"
+    },
+    {
+      "id": "qtg-auto-lock-tape-measure",
+      "category": "measure",
+      "name": "QTG 고정밀 자동 잠금 형광 줄자 (3m·5m)",
+      "subtitle": "0.1mm 정밀 눈금 · 자동 잠금 오토락 · 형광 코팅 테이프 · ABS 케이스",
+      "badge": "가성비 추천",
+      "price": 4900,
+      "originalPrice": 6900,
+      "costPrice": 2387,
+      "rating": 4.9,
+      "reviewCount": 894,
+      "soldCount": "4.02만",
+      "summary": "QTG의 자동 잠금 형광 줄자입니다. 0.1mm 정밀 눈금과 형광 코팅 테이프로 어두운 실내·현장에서도 눈금이 또렷하게 보이고, 테이프를 밀어 넣으면 잠기는 오토락 방식이라 혼자서도 길이를 재기 편합니다. 투명 ABS 케이스에 낙하 충격을 줄여 주는 버퍼와 벨트 클립이 들어 있어 목공·인테리어·셀프 시공에 두고 쓰기 좋습니다. 3m와 5m 중 필요한 길이를 고르세요.",
+      "highlights": [
+        "0.1mm 정밀 눈금의 고휘도 형광 코팅 테이프 — 어두운 곳에서도 읽기 쉬움",
+        "자동 잠금(오토락) 방식 — 테이프를 잡지 않아도 길이가 고정됨",
+        "투명 ABS 케이스 + 낙하 방지 충격 완충 버퍼",
+        "벨트에 걸 수 있는 메탈 클립 + 손목 스트랩",
+        "3m / 5m 두 가지 길이 선택",
+        "실사용 포인트: “자동으로 들어오고 편리하게 유용하게 잘 쓰겠습니다. 가성비 좋아요.”",
+        "실사용 포인트: “눈금이 선명해서 보기 편하고 가볍습니다.”"
+      ],
+      "info": [
+        {
+          "label": "측정 길이",
+          "value": "3m / 5m (옵션 선택)"
+        },
+        {
+          "label": "눈금 정확도",
+          "value": "0.1mm"
+        },
+        {
+          "label": "테이프",
+          "value": "형광 코팅 강철 테이프"
+        },
+        {
+          "label": "소재",
+          "value": "ABS 수지 + 스틸 테이프"
+        },
+        {
+          "label": "기능",
+          "value": "자동 잠금(오토락) · 벨트 클립 · 충격 완충 버퍼"
+        },
+        {
+          "label": "케이스 크기",
+          "value": "약 6.5 × 6.5cm (5m 기준)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "길이",
+      "options": [
+        "3m",
+        "5m"
+      ],
+      "images": [
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-01.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-02.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-03.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-04.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-05.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-06.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-07.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-08.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-09.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-10.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-11.jpg"
+      ],
+      "detailImages": [
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-02.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-03.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-04.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-05.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-06.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-07.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-08.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-09.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-10.jpg",
+        "assets/products/qtg-auto-lock-tape-measure/qtg-auto-lock-tape-measure-11.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "벨트 클립을 이용해 허리에 걸거나 손에 쥐고, 테이프를 원하는 길이만큼 뽑습니다.",
+        "자동 잠금 방식이라 손을 떼도 테이프가 멈춘 상태로 유지됩니다.",
+        "테이프 끝 고리를 측정할 지점에 걸고, 케이스의 기준선을 다른 쪽 끝에 맞춰 눈금을 읽습니다.",
+        "잠금 버튼을 누르거나 테이프를 가볍게 밀어 넣으면 자동으로 감겨 들어갑니다."
+      ],
+      "temuId": "601103526936800",
+      "temuUrl": "https://www.temu.com/kr/g-601103526936800.html",
+      "sourceTitle": "1개 고정밀 자동 잠금 형광 줄자 - 3M/5M, 레이저 잉크젯 코드 박스 디자인, ABS 수지, 0.1mm 정확도, 건설 및 기타 작업을 위한 선명한 디스플레이",
+      "mallName": "XDJ Tools"
+    },
+    {
+      "id": "fodwet-pocket-scale-001g",
+      "category": "measure",
+      "name": "FODWET 0.01g 정밀 포켓 전자저울 (200g·500g)",
+      "subtitle": "0.01g 정밀도 · 7가지 단위 · 계수·영점 기능 · LCD 백라이트 · 접이식 뚜껑",
+      "badge": "인기",
+      "price": 6900,
+      "originalPrice": 9900,
+      "costPrice": 4009,
+      "rating": 4.9,
+      "reviewCount": 347,
+      "soldCount": "1.25만",
+      "summary": "FODWET의 0.01g 정밀도 포켓 전자저울입니다. 200g/0.01g, 500g/0.01g, 500g/0.1g 세 가지 모델을 고를 수 있고, 계량 트레이로 쓸 수 있는 접이식 뚜껑과 LCD 백라이트가 들어 있습니다. g·oz·ct·gn·ozt·dwt·tl 등 7가지 단위 전환, 영점(TARE)과 계수 기능을 지원해 보석·금속 부품·향료·커피 원두·공구 소량 부품 계량에 좋습니다. 건전지(AAA 2개)는 별매입니다.",
+      "highlights": [
+        "0.01g 단위 고정밀 계량 (200g/0.01g · 500g/0.01g 모델)",
+        "200g / 500g / 500g·0.1g 세 가지 모델 선택",
+        "접이식 뚜껑이 계량 트레이로 변신 · LCD 백라이트",
+        "7가지 단위 전환(g·oz·ct·gn·ozt·dwt·tl) + 영점(TARE)·계수 기능",
+        "98g 경량 · 13×7×2cm 포켓 사이즈",
+        "AAA 배터리 2개 사용 (별매)"
+      ],
+      "info": [
+        {
+          "label": "최대 계량",
+          "value": "200g / 500g (모델 선택)"
+        },
+        {
+          "label": "정밀도",
+          "value": "0.01g (500g·0.1g 모델은 0.1g)"
+        },
+        {
+          "label": "단위",
+          "value": "g / oz / ct / gn / ozt / dwt / tl (7단위)"
+        },
+        {
+          "label": "기능",
+          "value": "영점(TARE) · 계수 · LCD 백라이트 · 자동 꺼짐"
+        },
+        {
+          "label": "전원",
+          "value": "AAA 배터리 2개 (미포함)"
+        },
+        {
+          "label": "크기·무게",
+          "value": "약 13×7×2cm · 98g"
+        },
+        {
+          "label": "재질",
+          "value": "플라스틱"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "모델",
+      "options": [
+        "200g / 0.01g",
+        "500g / 0.01g",
+        "500g / 0.1g"
+      ],
+      "images": [
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-01.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-02.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-03.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-04.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-05.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-06.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-07.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-08.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-09.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-02.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-03.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-04.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-05.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-06.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-07.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-08.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-09.jpg",
+        "assets/products/fodwet-pocket-scale-001g/fodwet-pocket-scale-001g-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "뒤쪽 덮개를 열고 AAA 건전지 2개를 +/−를 맞춰 넣습니다.",
+        "평평한 곳에 올린 뒤 전원 버튼을 눌러 켜고, 단위 버튼으로 원하는 단위(g 등)를 고릅니다.",
+        "계량 트레이(뚜껑)를 올리고 아무것도 올리지 않은 상태에서 영점(TARE) 버튼을 누릅니다.",
+        "재려는 물건을 트레이 가운데에 올려 숫자를 읽고, 뚜껑을 닫아 보관합니다."
+      ],
+      "temuId": "605777418892805",
+      "temuUrl": "https://www.temu.com/kr/g-605777418892805.html",
+      "sourceTitle": "FODWET 500g 디지털 포켓 저울, 0.01g 정밀도, 500g X 0.01g 미니 디지털 그램 저울, 소형 식품 저울, 보석류 저울, 온스 곡물 저울, 휴대폰 스타일 고급 전자 저울, 핸드헬드 전자 저울, AAA 배터리 2개(미포함)",
+      "mallName": "shining helper"
+    },
+    {
+      "id": "water-test-strips-16in1",
+      "category": "measure",
+      "name": "16항목 식수·우물물 수질 테스트 스트립 (100매 키트)",
+      "subtitle": "pH·경도·염소·납·철·구리 등 16항목 · 100회 검사 · 검사관·스포이드 포함",
+      "badge": "가성비",
+      "price": 16900,
+      "originalPrice": 24900,
+      "costPrice": 5909,
+      "rating": 4.9,
+      "reviewCount": 187,
+      "soldCount": "1.15만",
+      "summary": "식수·우물물·수돗물·수영장 물의 오염도를 한 번에 확인하는 16항목 수질 테스트 스트립 100매 키트입니다. pH, 총경도, 유리염소, 총염소, 철, 구리, 납, 아질산염, 질산염, 총알칼리도 등 16가지 지표를 한 장으로 검사할 수 있습니다. 스트립을 2초 담갔다가 꺼내 15~60초 뒤 병에 인쇄된 색상표와 맞춰 보면 됩니다. 검사관과 스포이드가 함께 들어 있어 처음 쓰는 분도 바로 검사할 수 있습니다.",
+      "highlights": [
+        "pH·총경도·유리/총염소·철·구리·납·질산염 등 16항목 동시 검사",
+        "100회 분량 스트립 + 검사관 + 스포이드 풀세트",
+        "물에 2초 담그고 꺼내 15초(질산염·아질산염·황산염은 60초) 후 색상표와 비교",
+        "식수·수돗물·우물물·수영장·스파·어항까지 폭넓게 사용",
+        "병에 결과 판독표가 인쇄되어 별도 앱 없이 확인 가능",
+        "정밀 계측기 수준이 아닌 간이 검사용 — 이상 징후 발견용으로 권장"
+      ],
+      "info": [
+        {
+          "label": "검사 항목",
+          "value": "16종 (pH, 총경도, 유리염소, 총염소, 철, 구리, 납, 아질산염, 질산염 등)"
+        },
+        {
+          "label": "구성",
+          "value": "테스트 스트립 100매 + 검사관 + 스포이드"
+        },
+        {
+          "label": "판독 시간",
+          "value": "15초 (질산염·아질산염·황산염 60초)"
+        },
+        {
+          "label": "포장 크기",
+          "value": "약 15×5×5cm · 98g"
+        },
+        {
+          "label": "보관",
+          "value": "직사광선을 피해 건냉한 곳 · 소비기한 약 24개월"
+        },
+        {
+          "label": "용도",
+          "value": "식수·우물물·수돗물·수영장·스파·어항 간이 수질 확인"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "100매 키트 (스트립 100 + 검사관 + 스포이드)"
+      ],
+      "images": [
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-01.jpg",
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-02.jpg",
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-03.jpg",
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-04.jpg",
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-05.jpg",
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-06.jpg",
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-07.jpg",
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-02.jpg",
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-03.jpg",
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-04.jpg",
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-05.jpg",
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-06.jpg",
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-07.jpg",
+        "assets/products/water-test-strips-16in1/water-test-strips-16in1-08.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "검사할 물을 검사관에 적당량 담습니다(스포이드로 옮겨도 됩니다).",
+        "테스트 스트립 한 장을 2초간 담갔다가 바로 꺼냅니다. 물기를 털어내지 마세요.",
+        "스트립을 수평으로 들고 15초 후 대부분 항목을, 60초 후 질산염·아질산염·황산염 항목을 판독합니다.",
+        "병에 인쇄된 색상표와 비교해 결과를 확인하고, 사용한 스트립은 버립니다."
+      ],
+      "temuId": "601099771564867",
+      "temuUrl": "https://www.temu.com/kr/g-601099771564867.html",
+      "sourceTitle": "100개의 테스트 스트립이 포함된 16개 항목의 식수 및 우수 테스트 키트, pH 값, 경도, 염소, 납, 철, 구리, 질산염 및 질산염을 정확하게 감지하여 물의 안전성을 종합적으로 보장합니다",
+      "mallName": "TrueResult Test Strips"
+    },
+    {
+      "id": "turbo-blower-130000rpm",
+      "category": "power",
+      "name": "NOPNOG 130000RPM 무선 터보 송풍기 (4단계)",
+      "subtitle": "브러시리스 130000RPM · 최대 52m/s · 4단 풍량 · Type-C 충전 · LED 표시",
+      "badge": "인기",
+      "price": 24900,
+      "originalPrice": 34900,
+      "costPrice": 17395,
+      "rating": 4.7,
+      "reviewCount": 2450,
+      "soldCount": "13.9만",
+      "summary": "NOPNOG의 130000RPM 무선 터보 송풍기입니다. 브러시리스 고속 모터로 최대 52m/s의 강한 바람을 4단계로 조절할 수 있어 자동차 세차 후 물기 제거, 키보드·PC 먼지 청소, 캠핑 불 피우기와 바람 내기, 낙엽·가벼운 눈 제거까지 폭넓게 쓸 수 있습니다. 18650 리튬배터리를 내장해 Type-C로 충전하고, LED 디스플레이로 배터리 잔량을 확인할 수 있습니다. 439g 경량 핸디형입니다.",
+      "highlights": [
+        "130000RPM 브러시리스 모터 · 최대 약 52m/s 강풍",
+        "4단계 풍량 조절 (미풍·중풍·강풍·터보)",
+        "Type-C USB 충전 · 18650 리튬배터리 내장 · 배터리 잔량 LED 표시",
+        "여러 형태의 노즐 포함 — 세차 물기 제거·키보드 먼지·캠핑 불 피우기",
+        "ABS 바디 · 439g 경량 · 20×17×6cm 포켓 사이즈",
+        "CE-RoHS / UKCA-EMC / CE-EMC 인증"
+      ],
+      "info": [
+        {
+          "label": "모터",
+          "value": "브러시리스 130000RPM"
+        },
+        {
+          "label": "풍속",
+          "value": "4단계 (터보 최대 약 52m/s)"
+        },
+        {
+          "label": "전원",
+          "value": "USB Type-C 충전 · 18650 리튬배터리 내장"
+        },
+        {
+          "label": "표시",
+          "value": "LED 디스플레이 (배터리 잔량 등)"
+        },
+        {
+          "label": "구성",
+          "value": "본체 + 멀티 노즐 + 충전 케이블"
+        },
+        {
+          "label": "크기·무게",
+          "value": "약 20×17×6cm · 439g"
+        },
+        {
+          "label": "재질·인증",
+          "value": "ABS · CE-RoHS / UKCA-EMC / CE-EMC"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "검은색 진공 세트",
+        "검정"
+      ],
+      "images": [
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-01.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-02.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-03.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-04.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-05.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-06.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-07.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-08.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-09.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-02.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-03.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-04.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-05.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-06.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-07.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-08.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-09.jpg",
+        "assets/products/turbo-blower-130000rpm/turbo-blower-130000rpm-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "제공된 Type-C 케이블로 충전합니다. LED 표시로 충전 상태와 배터리 잔량을 확인할 수 있습니다.",
+        "용도에 맞는 노즐을 앞쪽에 끼웁니다(넓은 노즐은 물기 제거, 좁은 노즐은 틈새 먼지용).",
+        "전원 버튼을 눌러 켜고, 버튼을 다시 눌러 1~4단계 풍량을 원하는 세기로 맞춥니다.",
+        "사용 후 전원을 끄고, 키보드·카시트처럼 민감한 곳은 약한 단계부터 사용합니다."
+      ],
+      "temuId": "601101236392840",
+      "temuUrl": "https://www.temu.com/kr/g-601101236392840.html",
+      "sourceTitle": "130000RPM 무선 핸디형 진공 청소기, Type-C 충전 청소 블로어 차량용 블로우 스노우, 실내 먼지 제거, 마당 스노우 블로어 4단 조절 가능 휴대용 제트 팬, 크리스마스 선물",
+      "mallName": "CarLover"
+    },
+    {
+      "id": "cordless-circular-saw-5in",
+      "category": "power",
+      "name": "ELECTRIC GODDESS 5인치 무선 원형톱 1000W (베어툴)",
+      "subtitle": "브러시리스 1000W · 12000RPM · 125mm · 마키타 18V 호환 · 톱날 포함",
+      "badge": "프로 추천",
+      "price": 86900,
+      "originalPrice": 119000,
+      "costPrice": 60526,
+      "rating": 4.9,
+      "reviewCount": 7,
+      "soldCount": "112",
+      "summary": "ELECTRIC GODDESS 5인치(125mm) 무선 원형톱입니다. 1000W 브러시리스 모터와 12000RPM 무부하 회전수로 목재·합판·플라스틱 절단에 힘이 좋고, 절단 각도는 0~45도까지 조절됩니다. 일체형 베이스 플레이트와 가이드 눈금으로 직선 절단이 깔끔하며, 안전 잠금 스위치가 있어 오작동을 막아 줍니다. 마키타 18V 스타일 배터리와 호환되며(배터리·충전기 별매), 톱날이 포함된 베어툴 구성입니다.",
+      "highlights": [
+        "1000W 브러시리스 모터 · 무부하 회전수 12000RPM",
+        "5인치(125mm) 날 · 절단 깊이 약 33~48mm",
+        "0~45도 각도 절단 조절 · 일체형 베이스 플레이트",
+        "정밀 가이드 눈금 레일 + 안전 잠금 스위치",
+        "마키타 18V 스타일 배터리 호환 (배터리·충전기 별매)",
+        "톱날 포함 베어툴 구성 · CE-RoHS / CE-EMC / CE-MD"
+      ],
+      "info": [
+        {
+          "label": "출력",
+          "value": "1000W"
+        },
+        {
+          "label": "무부하 회전수",
+          "value": "12000RPM"
+        },
+        {
+          "label": "날 규격",
+          "value": "125mm (5인치)"
+        },
+        {
+          "label": "절단 깊이",
+          "value": "약 33~48mm (1.3~1.9인치)"
+        },
+        {
+          "label": "절단 각도",
+          "value": "0~45도"
+        },
+        {
+          "label": "모터",
+          "value": "브러시리스"
+        },
+        {
+          "label": "전원",
+          "value": "마키타 18V 스타일 배터리 (배터리·충전기 별매)"
+        },
+        {
+          "label": "구성",
+          "value": "베어툴 (톱날 포함)"
+        },
+        {
+          "label": "크기·무게",
+          "value": "약 32×28×21cm · 2.72kg"
+        },
+        {
+          "label": "인증",
+          "value": "CE-RoHS · CE-EMC · CE-MD"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "배터리 없는 베어툴 (톱날 포함)"
+      ],
+      "images": [
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-01.jpg",
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-02.jpg",
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-03.jpg",
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-04.jpg",
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-05.jpg",
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-06.jpg",
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-07.jpg",
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-02.jpg",
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-03.jpg",
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-04.jpg",
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-05.jpg",
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-06.jpg",
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-07.jpg",
+        "assets/products/cordless-circular-saw-5in/cordless-circular-saw-5in-08.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "방전된 배터리를 분리하고, 125mm 톱날을 날 축에 끼운 뒤 날 방향(화살표)을 확인해 고정합니다.",
+        "절단 깊이와 각도를 조절 나사로 맞추고, 자를 재료를 단단히 고정합니다.",
+        "안전 잠금 버튼을 누른 상태에서 트리거를 당겨 시동을 걸고, 절단선을 따라 천천히 밀어 자릅니다.",
+        "절단 후 모터가 완전히 멈춘 것을 확인하고, 배터리를 분리한 뒤 청소·보관합니다."
+      ],
+      "temuId": "606096672572805",
+      "temuUrl": "https://www.temu.com/kr/g-606096672572805.html",
+      "sourceTitle": "5인치 1000W 브러시리스 무선 원형 톱, 12000RPM 무부하 속도, 가정 개조 및 목공 프로젝트용 휴대용 전동 톱, 톱날 포함, 마키타 스타일 배터리 호환, 배터리 미포함",
+      "mallName": "Jueyi Metal Electric Tools Factory"
+    },
+    {
+      "id": "cordless-ratchet-wrench-foiki",
+      "category": "power",
+      "name": "Foiki 1/2인치 브러시리스 무선 라쳇 렌치 (베어툴)",
+      "subtitle": "0~85N·m · 0~350RPM · 1/2인치 드라이브 · LED 작업등 · 마키타 18V 호환",
+      "badge": "무선",
+      "price": 59900,
+      "originalPrice": 84900,
+      "costPrice": 41263,
+      "rating": 5.0,
+      "reviewCount": 4,
+      "soldCount": "170",
+      "summary": "Foiki의 1/2인치(12.7mm) 브러시리스 무선 라쳇 렌치입니다. 최대 토크 0~85N·m, 회전수 0~350RPM 가변 속도로 좁은 공간의 볼트·너트를 빠르게 풀고 조일 수 있습니다. 전진·후진 스위치와 일체형 LED 작업등이 있어 어두운 엔진룸·차체 아래에서도 작업이 편합니다. 마키타 18V 스타일 배터리와 호환되며 본체만 포함된 베어툴입니다(배터리·충전기 별매).",
+      "highlights": [
+        "1/2인치(12.7mm) 사각 드라이브 · 0~85N·m 토크",
+        "0~350RPM 가변 속도 · 전진/후진 스위치",
+        "브러시리스 모터로 발열·마모가 적고 수명이 김",
+        "일체형 LED 작업등 · 컴팩트한 각도 있는 헤드",
+        "마키타 18V 스타일 배터리 호환 (배터리·충전기 별매)",
+        "자동차 정비·엔진룸·차체 패널·가구 조립 등에 적합"
+      ],
+      "info": [
+        {
+          "label": "최대 토크",
+          "value": "0~85N·m"
+        },
+        {
+          "label": "회전수",
+          "value": "0~350RPM (가변 속도)"
+        },
+        {
+          "label": "드라이브",
+          "value": "1/2인치 (12.7mm) 사각"
+        },
+        {
+          "label": "모터",
+          "value": "브러시리스"
+        },
+        {
+          "label": "기능",
+          "value": "전진/후진 스위치 · LED 작업등"
+        },
+        {
+          "label": "전원",
+          "value": "마키타 18V 스타일 배터리 (별매)"
+        },
+        {
+          "label": "구성",
+          "value": "베어툴 (배터리·충전기 미포함)"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "1/2인치 (배터리 미포함)"
+      ],
+      "images": [
+        "assets/products/cordless-ratchet-wrench-foiki/cordless-ratchet-wrench-foiki-01.jpg",
+        "assets/products/cordless-ratchet-wrench-foiki/cordless-ratchet-wrench-foiki-02.jpg",
+        "assets/products/cordless-ratchet-wrench-foiki/cordless-ratchet-wrench-foiki-03.jpg",
+        "assets/products/cordless-ratchet-wrench-foiki/cordless-ratchet-wrench-foiki-04.jpg",
+        "assets/products/cordless-ratchet-wrench-foiki/cordless-ratchet-wrench-foiki-05.jpg",
+        "assets/products/cordless-ratchet-wrench-foiki/cordless-ratchet-wrench-foiki-06.jpg"
+      ],
+      "detailImages": [
+        "assets/products/cordless-ratchet-wrench-foiki/cordless-ratchet-wrench-foiki-02.jpg",
+        "assets/products/cordless-ratchet-wrench-foiki/cordless-ratchet-wrench-foiki-03.jpg",
+        "assets/products/cordless-ratchet-wrench-foiki/cordless-ratchet-wrench-foiki-04.jpg",
+        "assets/products/cordless-ratchet-wrench-foiki/cordless-ratchet-wrench-foiki-05.jpg",
+        "assets/products/cordless-ratchet-wrench-foiki/cordless-ratchet-wrench-foiki-06.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "충전된 마키타 18V 스타일 배터리를 본체 하단에 끼워 잠급니다.",
+        "사용할 소켓(1/2인치)을 사각 드라이브에 끼우고, 전후진 스위치로 조임/풀림 방향을 정합니다.",
+        "트리거를 살짝 눌러 저속으로 볼트에 맞춘 뒤, 서서히 속도를 올려 작업합니다.",
+        "토크가 큰 볼트는 힘을 무리하게 주지 말고, 작업 후 배터리를 분리해 보관합니다."
+      ],
+      "temuId": "607497737830840",
+      "temuUrl": "https://www.temu.com/kr/g-607497737830840.html",
+      "sourceTitle": "Foiki 브러시리스 무선 라쳇 렌치 베어 툴, 1/2인치 사각 드라이브, 전후진 스위치, 마키타 18V 배터리 호환 (배터리 별도 판매), 자동차 차체 작업, 엔진 공간 패스너 및 일반 기계 수리 작업용",
+      "mallName": "Foiki Tools"
+    },
+    {
+      "id": "putty-knife-set-4pcs",
+      "category": "site",
+      "name": "45탄소강 퍼티 나이프 4종 세트 (5·7.6·10·12.7cm)",
+      "subtitle": "2/3/4/5인치 4개 · 45 탄소강 날 · 퍼티·석고·벽지·페인트 긁기",
+      "badge": "가성비 추천",
+      "price": 5900,
+      "originalPrice": 8900,
+      "costPrice": 1711,
+      "rating": 4.6,
+      "reviewCount": 85,
+      "soldCount": "3,761",
+      "summary": "2인치(5.08cm)부터 5인치(12.7cm)까지 4가지 크기가 들어 있는 45 탄소강 퍼티 나이프 세트입니다. 좁은 모서리 퍼티는 작은 날로, 넓은 면 마감은 큰 날로 나눠 쓸 수 있습니다. 석고 보드 이음매 퍼티, 벽지·시트지 부착과 제거, 페인트·접착제 긁어내기, 벽면 보수 작업에 두루 쓰기 좋은 기본 세트입니다.",
+      "highlights": [
+        "2·3·4·5인치(5.08 / 7.62 / 10.16 / 12.7cm) 4가지 사이즈",
+        "45 탄소강 날 — 휘어지지 않고 단단함",
+        "석고 보드 퍼티·벽지 부착·페인트 제거·벽면 보수용",
+        "작은 날(모서리) ~ 큰 날(넓은 면)까지 작업별 선택",
+        "가벼운 플라스틱 손잡이 · 4개 한 세트로 경제적"
+      ],
+      "info": [
+        {
+          "label": "구성",
+          "value": "4개 (5.08 / 7.62 / 10.16 / 12.7cm)"
+        },
+        {
+          "label": "재질",
+          "value": "45 탄소강 날 + 플라스틱 손잡이"
+        },
+        {
+          "label": "용도",
+          "value": "퍼티·석고 보드·벽지·페인트 스크레이핑"
+        },
+        {
+          "label": "포장 크기",
+          "value": "약 17×13×1cm"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "4종 세트 (2/3/4/5인치)"
+      ],
+      "images": [
+        "assets/products/putty-knife-set-4pcs/putty-knife-set-4pcs-01.jpg",
+        "assets/products/putty-knife-set-4pcs/putty-knife-set-4pcs-02.jpg",
+        "assets/products/putty-knife-set-4pcs/putty-knife-set-4pcs-03.jpg",
+        "assets/products/putty-knife-set-4pcs/putty-knife-set-4pcs-04.jpg",
+        "assets/products/putty-knife-set-4pcs/putty-knife-set-4pcs-05.jpg",
+        "assets/products/putty-knife-set-4pcs/putty-knife-set-4pcs-06.jpg",
+        "assets/products/putty-knife-set-4pcs/putty-knife-set-4pcs-07.jpg"
+      ],
+      "detailImages": [
+        "assets/products/putty-knife-set-4pcs/putty-knife-set-4pcs-02.jpg",
+        "assets/products/putty-knife-set-4pcs/putty-knife-set-4pcs-03.jpg",
+        "assets/products/putty-knife-set-4pcs/putty-knife-set-4pcs-04.jpg",
+        "assets/products/putty-knife-set-4pcs/putty-knife-set-4pcs-05.jpg",
+        "assets/products/putty-knife-set-4pcs/putty-knife-set-4pcs-06.jpg",
+        "assets/products/putty-knife-set-4pcs/putty-knife-set-4pcs-07.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "작업면에 맞는 크기의 퍼티 나이프를 고릅니다(모서리는 작은 날, 넓은 면은 큰 날).",
+        "날에 퍼티를 적당량 덜어 벽면·이음매에 고루 펴 바릅니다.",
+        "날을 벽면에 눕히듯 각도를 잡고 길게 밀어 표면을 매끄럽게 마감합니다.",
+        "사용 후 날의 퍼티를 닦아내고 마른 뒤 보관하면 오래 쓸 수 있습니다."
+      ],
+      "temuId": "606369319106399",
+      "temuUrl": "https://www.temu.com/kr/g-606369319106399.html",
+      "sourceTitle": "4개 퍼티 나이프 세트, 45 탄소강 스크레이퍼, 페인트 도구, 크기 5.08/7.62/10.16/12.7cm, 벽지/석고 보드 수평 조절/장식, 석고 스크레이퍼에 적합",
+      "mallName": "little baby one"
+    },
+    {
+      "id": "paint-scraper-15in1",
+      "category": "site",
+      "name": "15-in-1 멀티툴 페인트 스크레이퍼 (20.5cm)",
+      "subtitle": "15가지 기능 · 스테인리스 톱니날 · 인체공학 그립 · 못뽑이·캔따개·렌치",
+      "badge": "베스트",
+      "price": 7900,
+      "originalPrice": 11900,
+      "costPrice": 2166,
+      "rating": 5.0,
+      "reviewCount": 9,
+      "soldCount": "1,855",
+      "summary": "스크레이퍼·퍼티 헤라·못뽑이·캔따개·병따개·스크루드라이버·렌치까지 한 자루에 모은 15-in-1 멀티툴 페인트 스크레이퍼입니다. 스테인리스 톱니날로 굳은 페인트와 퍼티를 긁어내고, 넓은 헤라 날로 퍼티를 펴 바릅니다. 인체공학적 그립으로 오래 쥐어도 손이 덜 아프며, 페인트칠 준비·석고 보드 보수·벽지 제거·간단한 수리에 한 자루면 충분합니다.",
+      "highlights": [
+        "15가지 기능을 한 자루에 (스크레이퍼·헤라·못뽑이·캔/병따개·스크루드라이버·렌치 등)",
+        "톱니 모양 스테인리스 날 — 굳은 페인트·퍼티 긁기",
+        "넓은 날로 퍼티 펴 바르기·표면 매끄럽게 정리",
+        "인체공학적 손잡이로 미끄럼 방지·장시간 사용 편함",
+        "20.5×7.5cm 크기로 공구함·공구 벨트에 수납 간편"
+      ],
+      "info": [
+        {
+          "label": "기능",
+          "value": "15-in-1 멀티툴"
+        },
+        {
+          "label": "길이·폭",
+          "value": "약 20.5×7.5cm"
+        },
+        {
+          "label": "재질",
+          "value": "스테인리스 날 + PP/TPR 손잡이"
+        },
+        {
+          "label": "용도",
+          "value": "페인트 제거·퍼티·석고 보드·벽지·간단 수리"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "15-in-1 (20.5cm)"
+      ],
+      "images": [
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-01.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-02.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-03.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-04.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-05.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-06.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-07.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-08.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-09.jpg"
+      ],
+      "detailImages": [
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-02.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-03.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-04.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-05.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-06.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-07.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-08.jpg",
+        "assets/products/paint-scraper-15in1/paint-scraper-15in1-09.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "작업에 맞는 기능을 고릅니다(스크레이핑은 톱니 날, 퍼티 펴기에는 넓은 날).",
+        "날 끝을 벽면에 눕히듯 대고 밀어 페인트·퍼티를 긁어냅니다.",
+        "못뽑이 홈으로 못을 걸어 뽑거나, 렌치·스크루드라이버 부분으로 볼트·나사를 풉니다.",
+        "사용 후 날의 이물질을 닦아내고 마른 뒤 보관합니다."
+      ],
+      "temuId": "607584039848920",
+      "temuUrl": "https://www.temu.com/kr/g-607584039848920.html",
+      "sourceTitle": "15-In-1 멀티 툴 페인트 스크레이퍼 (톱니 모양 날카로운 날, 인체공학적 손잡이 및 금속 날, 효과적인 페인트 제거를 위한 내구성 있는 구조, 프로젝트 및 전문가용으로 적합, 페인트 스크레이퍼 도구)",
+      "mallName": "kingbay"
+    },
+    {
+      "id": "stainless-putty-knife-curved",
+      "category": "site",
+      "name": "스테인리스 곡선형 퍼티 나이프 (대형·소형)",
+      "subtitle": "곡선(아크) 스테인리스 날 · 미끄럼 방지 그립 · 석고·퍼티 마감",
+      "badge": "프로 추천",
+      "price": 12900,
+      "originalPrice": 18400,
+      "costPrice": 3146,
+      "rating": 4.8,
+      "reviewCount": 307,
+      "soldCount": "1.64만",
+      "summary": "곡선(아크) 모양의 스테인리스 날을 가진 퍼티 나이프입니다. 평평한 날과 달리 곡면 벽면과 넓은 면적을 한 번에 매끄럽게 마감할 수 있어 석고 보드 미장, 퍼티·퍼티칠, 벽면 보수, 스크레이핑에 좋습니다. 미끄럼 방지 홈이 있는 그립 손잡이로 힘을 주어 밀어도 손이 미끄러지지 않습니다. 대형과 소형 중 작업 면적에 맞게 고르세요.",
+      "highlights": [
+        "곡선(아크) 스테인리스 날 — 넓은 면을 한 번에 매끄럽게 마감",
+        "스테인리스 스틸 날로 부식에 강하고 탄성이 좋음",
+        "미끄럼 방지 홈 그립 손잡이 — 오래 밀어도 손이 편함",
+        "대형·소형 2사이즈 선택 (면적·작업 부위에 맞춰 사용)",
+        "석고 보드 미장·퍼티·벽면 보수·스크레이핑에 적합"
+      ],
+      "info": [
+        {
+          "label": "재질",
+          "value": "스테인리스 스틸 날 + 플라스틱 손잡이"
+        },
+        {
+          "label": "사이즈",
+          "value": "대형 / 소형 (옵션 선택)"
+        },
+        {
+          "label": "날 모양",
+          "value": "곡선(아크) 날"
+        },
+        {
+          "label": "용도",
+          "value": "석고 미장·퍼티·벽면 보수·스크레이핑"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "사이즈",
+      "options": [
+        "대형",
+        "소형"
+      ],
+      "images": [
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-01.jpg",
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-02.jpg",
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-03.jpg",
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-04.jpg",
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-05.jpg",
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-06.jpg",
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-07.jpg",
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-02.jpg",
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-03.jpg",
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-04.jpg",
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-05.jpg",
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-06.jpg",
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-07.jpg",
+        "assets/products/stainless-putty-knife-curved/stainless-putty-knife-curved-08.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "작업할 면적에 맞는 크기(대형/소형)를 고릅니다.",
+        "날 가운데에 퍼티를 덜고, 넓은 면은 날을 눕혀 길게 한 번에 밀어 펴 바릅니다.",
+        "모서리·이음매는 날 끝을 세워 퍼티를 채운 뒤 다시 눕혀 매끄럽게 정리합니다.",
+        "사용 후 날을 깨끗이 닦아 건조시키고 보관합니다."
+      ],
+      "temuId": "601100418130931",
+      "temuUrl": "https://www.temu.com/kr/g-601100418130931.html",
+      "sourceTitle": "스테인리스 스틸 퍼티 나이프 - 곡선형 블레이드, 내구성, 녹방, 효율적인 퍼티 및 표면 매끄러움을 위한 에르고닉 핸들, 벽 퍼티용 퍼티 나이프, 건식 벽판 및 스파이트 절단에 이상적",
+      "mallName": "Yijie select direct supply"
+    },
+    {
+      "id": "auto-center-punch",
+      "category": "hand",
+      "name": "자동 센터 펀치 (스프링식 드릴 위치 마킹 도구)",
+      "subtitle": "망치 없이 한 손 타격 · 조절식 스프링 · 탄소강 · 보호캡 포함",
+      "badge": "인기",
+      "price": 4900,
+      "originalPrice": 6900,
+      "costPrice": 1387,
+      "rating": 4.8,
+      "reviewCount": 2422,
+      "soldCount": "9.79만",
+      "summary": "스프링이 내장된 자동 센터 펀치입니다. 망치 없이 손으로 누르기만 하면 스프링이 터지며 드릴 날이 미끄러지지 않을 자리를 정확히 찍어 줍니다. 스프링 강도를 조절할 수 있어 금속·목재·플라스틱·유리 등 재질에 맞춰 타격 세기를 바꿀 수 있고, 탄소강 헤드와 미끄럼 방지 손잡이로 오래 쓸 수 있습니다. 보호캡이 들어 있어 가방에 넣어 다니기에도 안전합니다.",
+      "highlights": [
+        "망치 없이 한 손으로 누르면 자동 타격 — 드릴 위치 마킹",
+        "조절식 스프링 강도 — 금속·목재·플라스틱·유리에 맞춤",
+        "탄소강 헤드 · 미끄럼 방지 그립 손잡이",
+        "보호캡 포함으로 보관·휴대 안전",
+        "1개(펀치+보호캡) / 6개 세트 / 1pc 센터 펀치 옵션",
+        "실사용 포인트: “이 가격대에 이렇게 좋은 품질이라니 정말 놀랍네요. 구매를 강력 추천합니다.”",
+        "실사용 포인트: “제품에 만족하고 있으며, 배송도 빨랐습니다.^^”"
+      ],
+      "info": [
+        {
+          "label": "소재",
+          "value": "탄소강"
+        },
+        {
+          "label": "헤드 스타일",
+          "value": "둥근 천장형"
+        },
+        {
+          "label": "사용 재질",
+          "value": "단단한 바닥·목재·플라스틱·유리·금속"
+        },
+        {
+          "label": "특징",
+          "value": "스프링 조절식 · 탈착식 보호캡 · 미끄럼 방지 손잡이"
+        },
+        {
+          "label": "크기·무게",
+          "value": "약 13×3×1cm · 142g"
+        },
+        {
+          "label": "옵션",
+          "value": "1개(펀치+보호캡) / 6개 세트 / 1pc 센터 펀치"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "1개 (펀치 1 + 보호캡 1)",
+        "6개 세트",
+        "1pc 센터 펀치"
+      ],
+      "images": [
+        "assets/products/auto-center-punch/auto-center-punch-01.jpg",
+        "assets/products/auto-center-punch/auto-center-punch-02.jpg",
+        "assets/products/auto-center-punch/auto-center-punch-03.jpg",
+        "assets/products/auto-center-punch/auto-center-punch-04.jpg",
+        "assets/products/auto-center-punch/auto-center-punch-05.jpg",
+        "assets/products/auto-center-punch/auto-center-punch-06.jpg",
+        "assets/products/auto-center-punch/auto-center-punch-07.jpg",
+        "assets/products/auto-center-punch/auto-center-punch-08.jpg"
+      ],
+      "detailImages": [
+        "assets/products/auto-center-punch/auto-center-punch-02.jpg",
+        "assets/products/auto-center-punch/auto-center-punch-03.jpg",
+        "assets/products/auto-center-punch/auto-center-punch-04.jpg",
+        "assets/products/auto-center-punch/auto-center-punch-05.jpg",
+        "assets/products/auto-center-punch/auto-center-punch-06.jpg",
+        "assets/products/auto-center-punch/auto-center-punch-07.jpg",
+        "assets/products/auto-center-punch/auto-center-punch-08.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "보호캡을 벗기고, 드릴로 뚫을 위치에 펀치 끝을 똑바로 댑니다.",
+        "손잡이를 아래로 천천히 누르면 스프링이 압축되다 '딸깍' 소리와 함께 자국이 찍힙니다.",
+        "재질에 따라 후면 조절부로 스프링 강도를 맞춰 자국 세기를 조절합니다.",
+        "사용 후 보호캡을 끼워 보관합니다."
+      ],
+      "temuId": "601099546810780",
+      "temuUrl": "https://www.temu.com/kr/g-601099546810780.html",
+      "sourceTitle": "자동 센터 펀치 일반 목공용 금속 드릴 조절식 스프링식 자동 펀치 수공구 금속 목재 유리용",
+      "mallName": "MARIKON POWER TOOLS"
+    },
+    {
+      "id": "rivet-gun-adapter-set",
+      "category": "hand",
+      "name": "전동 드릴용 리벳 건 어댑터 세트 (리벳 4종 포함)",
+      "subtitle": "2.4/3.2/4/4.8mm 리벳 포함 · 육각 샤프트 · 알루미늄 합금 · 1세트",
+      "badge": "베스트",
+      "price": 15500,
+      "originalPrice": 22900,
+      "costPrice": 8780,
+      "rating": 4.8,
+      "reviewCount": 94,
+      "soldCount": "3,413",
+      "summary": "가정용 전동 드릴에 끼워 리벳 건으로 바꿔 주는 어댑터 세트입니다. 2.4 / 3.2 / 4.0 / 4.8mm 네 가지 규격의 리벳이 함께 들어 있고, 알루미늄 합금 바디와 3발 클램프로 리벳을 단단히 물고 빠르게 당겨 줍니다. 가구 조립, 자동차 부품, 금속 판재·판넬 고정 등 리벳 작업이 필요한 곳에 별도 리벳 건 없이 드릴만으로 작업할 수 있습니다.",
+      "highlights": [
+        "가정용 전동 드릴을 리벳 건으로 변환 (육각 샤프트)",
+        "2.4 / 3.2 / 4.0 / 4.8mm 4규격 리벳 포함",
+        "알루미늄 합금 바디 · 3발 클램프로 미끄러짐 없이 고정",
+        "수직 그립으로 힘을 주기 쉽고 회전이 빠름",
+        "가구·자동차 부품·금속 판재·판넬 리벳 작업용"
+      ],
+      "info": [
+        {
+          "label": "소재",
+          "value": "알루미늄 합금"
+        },
+        {
+          "label": "적용",
+          "value": "범용 육각 샤프트 전동 드릴"
+        },
+        {
+          "label": "리벳 규격",
+          "value": "2.4 / 3.2 / 4.0 / 4.8mm"
+        },
+        {
+          "label": "구성",
+          "value": "리벳 건 어댑터 + 리벳 세트"
+        },
+        {
+          "label": "용도",
+          "value": "가구·자동차 부품·금속 판재 리벳 작업"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "어댑터 + 리벳 세트"
+      ],
+      "images": [
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-01.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-02.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-03.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-04.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-05.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-06.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-07.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-08.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-09.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-10.jpg"
+      ],
+      "detailImages": [
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-02.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-03.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-04.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-05.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-06.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-07.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-08.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-09.jpg",
+        "assets/products/rivet-gun-adapter-set/rivet-gun-adapter-set-10.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "전동 드릴에 어댑터 육각 샤프트를 끼우고 척으로 단단히 조입니다.",
+        "리벳 규격에 맞는 노즈를 어댑터에 끼웁니다.",
+        "리벳을 노즈 끝에 끼우고 리벳 구멍에 넣은 뒤 드릴을 정회전으로 돌려 당깁니다.",
+        "리벳이 고정되면 드릴을 역회전시켜 어댑터를 뺍니다(사이즈가 맞지 않으면 무리하게 힘을 주지 마세요)."
+      ],
+      "temuId": "601100928743757",
+      "temuUrl": "https://www.temu.com/kr/g-601100928743757.html",
+      "sourceTitle": "1 세트 전문가용 리벳 건 어댑터 (2.4/3.2/4/4.8mm 리벳 포함), 육각 샤프트 포함, 가구, 자동차 부품, 금속 판 리벳 작업용 리벳 건 도구",
+      "mallName": "Decwls Woodworker"
+    },
+    {
+      "id": "trim-removal-tool-set-10pcs",
+      "category": "hand",
+      "name": "자동차 트림 탈거 공구 10종 세트 (플라스틱 헤라)",
+      "subtitle": "10종 · 스크래치 방지 PP · 도어 패널·클립 탈거 · 레드/블루 선택",
+      "badge": "가성비 추천",
+      "price": 6900,
+      "originalPrice": 9900,
+      "costPrice": 2516,
+      "rating": 4.8,
+      "reviewCount": 771,
+      "soldCount": "1.83만",
+      "summary": "자동차 실내 트림과 패널을 흠집 없이 탈거하는 플라스틱 헤라 10종 세트입니다. 도어 패널, 대시보드, 범퍼 클립, 몰딩, 내장재 패스너를 손상 없이 떼어낼 수 있어 실내 튜닝·방음·수리 작업에 꼭 필요한 도구입니다. PP 소재로 유연하면서 단단해 차량 표면에 자국이 덜 나며, 오토바이·가전 분해에도 활용할 수 있습니다. 빨간색·파란색 중 고르세요.",
+      "highlights": [
+        "헤라·리무버·클립 제거 도구 등 10종 세트",
+        "스크래치 방지 PP 소재 — 차량 내장재 흠집 최소화",
+        "도어 패널·대시보드·범퍼 클립·몰딩 탈거용",
+        "오토바이·가전 분해·내부 수리에도 사용",
+        "빨간색 / 파란색 색상 선택",
+        "23×7×3cm 컴팩트 케이스 수납"
+      ],
+      "info": [
+        {
+          "label": "구성",
+          "value": "10종 세트"
+        },
+        {
+          "label": "재질",
+          "value": "PP (플라스틱)"
+        },
+        {
+          "label": "용도",
+          "value": "자동차 실내 트림·패널·클립 탈거, 가전 분해"
+        },
+        {
+          "label": "색상",
+          "value": "빨간색 / 파란색"
+        },
+        {
+          "label": "부피",
+          "value": "약 23×7×3cm"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "색상",
+      "options": [
+        "빨간색",
+        "파란색"
+      ],
+      "images": [
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-01.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-02.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-03.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-04.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-05.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-06.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-07.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-08.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-09.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-10.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-11.jpg"
+      ],
+      "detailImages": [
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-02.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-03.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-04.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-05.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-06.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-07.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-08.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-09.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-10.jpg",
+        "assets/products/trim-removal-tool-set-10pcs/trim-removal-tool-set-10pcs-11.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "탈거할 부품의 틈새에 맞는 형태의 헤라를 고릅니다.",
+        "헤라 끝을 패널과 차체 사이 틈에 얇게 밀어 넣습니다.",
+        "지레처럼 천천히 비틀어 클립을 하나씩 띄우며 넓은 헤라로 옮겨 갑니다.",
+        "클립이 풀리면 패널을 부드럽게 들어내고, 작업 후 플라스틱 도구를 깨끗이 닦아 보관합니다."
+      ],
+      "temuId": "605781932004665",
+      "temuUrl": "https://www.temu.com/kr/g-605781932004665.html",
+      "sourceTitle": "자동차 트림 탈거 공구 세트 10개, 스크래치 방지 플라스틱 클립형 지레 공구 세트, 자동차 도어 패널 리벳 플라이어 공구 세트, 자동차 내장재 패스너 제거기 차체 수리 키트",
+      "mallName": "Xin Weilong"
+    },
+    {
+      "id": "heat-shrink-kit-580pcs",
+      "category": "electro",
+      "name": "UMLIFE 열수축 튜브 키트 580개 (11사이즈·2:1)",
+      "subtitle": "580피스 · 11가지 규격 · 2:1 수축 · -55~125℃ · 가방/상자 선택",
+      "badge": "베스트",
+      "price": 7900,
+      "originalPrice": 11900,
+      "costPrice": 2618,
+      "rating": 4.9,
+      "reviewCount": 8157,
+      "soldCount": "29.7만",
+      "summary": "UMLIFE의 580피스 열수축 튜브 키트입니다. 1.0mm부터 10mm까지 11가지 직경이 6가지 색상으로 나뉘어 들어 있고, 열을 가하면 원래 직경의 절반(2:1)까지 수축합니다. 폴리올레핀 소재로 -55~125℃에서 견디며, 전선 절연·배선 수리·케이블 보호·납땜 부위 감싸기에 두루 씁니다. 보관 가방형과 상자형 중 원하는 구성을 고르세요.",
+      "highlights": [
+        "580피스 · 11가지 직경(1.0~10mm) · 6색 혼합",
+        "2:1 수축률 (원래 직경의 1/2까지 수축)",
+        "폴리올레핀 소재 · 작동 온도 -55~125℃ · 수축 온도 70~110℃",
+        "전선 절연·배선 수리·케이블 보호·납땜 부위 마감용",
+        "보관 가방형 / 상자형 두 가지 구성 선택",
+        "실사용 포인트: “다양한 색상과 사이즈가 한 세트로 구성되어 있어서 정말 실용적이에요.”",
+        "실사용 포인트: “잘 줄어들고 용도에 맞습니다. 아주 마음에 드는데요.”"
+      ],
+      "info": [
+        {
+          "label": "수량",
+          "value": "580개"
+        },
+        {
+          "label": "규격",
+          "value": "11종 (직경 1.0 ~ 10.0mm)"
+        },
+        {
+          "label": "재질",
+          "value": "폴리올레핀"
+        },
+        {
+          "label": "수축 비율",
+          "value": "2:1"
+        },
+        {
+          "label": "작동 온도",
+          "value": "-55℃ ~ +125℃"
+        },
+        {
+          "label": "수축 온도",
+          "value": "최소 70℃ / 최대 110℃"
+        },
+        {
+          "label": "구성",
+          "value": "가방형 580개 / 상자형 580개"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "가방형 580개",
+        "상자형 580개"
+      ],
+      "images": [
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-01.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-02.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-03.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-04.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-05.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-06.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-07.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-08.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-09.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-10.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-11.jpg"
+      ],
+      "detailImages": [
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-02.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-03.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-04.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-05.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-06.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-07.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-08.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-09.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-10.jpg",
+        "assets/products/heat-shrink-kit-580pcs/heat-shrink-kit-580pcs-11.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "전선 직경보다 한 단계 굵은 열수축 튜브를 잘라 끼웁니다.",
+        "열풍기·라이터 불꽃을 멀리서 골고루 대면 튜브가 줄어들며 전선에 밀착됩니다.",
+        "수축이 끝나면 열을 떼고 식힌 뒤 절연이 잘 되었는지 확인합니다.",
+        "남는 튜브는 규격·색상별로 케이스나 가방에 정리해 보관합니다."
+      ],
+      "temuId": "601099619938113",
+      "temuUrl": "https://www.temu.com/kr/g-601099619938113.html",
+      "sourceTitle": "UMLIFE 580개 열수축 케이블 슬리브 키트, 2:1 수축률 열수축 랩핑 키트, 전문가용 전선 절연재, 전기 연결선 케이블 절연 슬리빙",
+      "mallName": "UMLIFE Official Shop"
+    },
+    {
+      "id": "solder-seal-sleeves-50pcs",
+      "category": "electro",
+      "name": "열수축 납땜 슬리브 50개입 (방수 전선 커넥터)",
+      "subtitle": "납땜링 내장 · 열수축 방수·절연 · 1박스 50개 · 전선 연결",
+      "badge": "가성비",
+      "price": 4900,
+      "originalPrice": 7900,
+      "costPrice": 1938,
+      "rating": 4.8,
+      "reviewCount": 3085,
+      "soldCount": "6.75만",
+      "summary": "납땜링과 접착제가 들어 있는 열수축 납땜 슬리브 50개입입니다. 전선 두 가닥을 슬리브에 넣고 열풍기로 가열하면 안쪽 납땜링이 녹아 연결되고, 동시에 튜브가 수축하며 접착제가 발라져 방수·절연까지 한 번에 끝납니다. 납땜 인두 없이 배선을 잇거나 자동차·오토바이 하네스를 수리할 때 특히 편합니다. 박스 포장으로 50개가 들어 있습니다.",
+      "highlights": [
+        "납땜링 + 접착제 내장 — 열풍기 하나로 납땜·수축·방수·절연 한 번에",
+        "50개입 1박스 포장",
+        "PE(폴리에틸렌) 소재 · 열수축 절연",
+        "자동차·오토바이·보트 배선 보수와 전선 연결에 적합",
+        "납땜 인두 없이 현장에서 빠르게 배선 연결",
+        "실사용 포인트: “완벽하게 잘 작동해요! 오토바이와 자동차 하네스 수리하는 데 사용하는데 아무런 문제도 없었어요.”",
+        "실사용 포인트: “물건 잘 받았으며, 사용하게 된다면 여러모로 편할 거 같아요.”"
+      ],
+      "info": [
+        {
+          "label": "수량",
+          "value": "50개입 (1박스)"
+        },
+        {
+          "label": "접점 재질",
+          "value": "땜납 (납땜링 내장)"
+        },
+        {
+          "label": "절연 유형",
+          "value": "열수축 절연"
+        },
+        {
+          "label": "소재",
+          "value": "PE(폴리에틸렌)"
+        },
+        {
+          "label": "사용 방법",
+          "value": "열풍기 또는 라이터로 가열해 납땜·수축"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "구성",
+      "options": [
+        "50개입 (1박스)"
+      ],
+      "images": [
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-01.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-02.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-03.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-04.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-05.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-06.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-07.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-08.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-09.jpg"
+      ],
+      "detailImages": [
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-02.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-03.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-04.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-05.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-06.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-07.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-08.jpg",
+        "assets/products/solder-seal-sleeves-50pcs/solder-seal-sleeves-50pcs-09.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "이을 전선 두 가닥의 피복을 적당히 벗겨 슬리브 양쪽에 각각 넣습니다.",
+        "슬리브 가운데 납땜링이 전선이 겹치는 자리에 오도록 위치를 맞춥니다.",
+        "열풍기(또는 라이터)로 슬리브가 수축하고 납땜이 녹아 전선이 잡힐 때까지 골고루 가열합니다.",
+        "식힌 뒤 전선을 가볍게 당겨 연결과 절연이 잘 되었는지 확인합니다."
+      ],
+      "temuId": "605596577268081",
+      "temuUrl": "https://www.temu.com/kr/g-605596577268081.html",
+      "sourceTitle": "열수축형 납땜 슬리브 50개입, 고밀도 납땜 링 수축 튜브, 박스가 포함된 전선 접속 단자 커넥터, PE 소재, 케이블 관리 용품",
+      "mallName": "SY QUILARIS Official Shop"
+    },
+    {
+      "id": "usb-c-tester-kws-1902l",
+      "category": "electro",
+      "name": "KWS-1902L Type-C 전압·전류 테스터 (0.96인치 TFT)",
+      "subtitle": "4~30V · 0~8A(피크 12A) · 양방향 측정 · 전원 차단 저장 · 검정/흰색",
+      "badge": "인기",
+      "price": 12900,
+      "originalPrice": 18900,
+      "costPrice": 6755,
+      "rating": 4.9,
+      "reviewCount": 366,
+      "soldCount": "8,771",
+      "summary": "KWS-1902L Type-C 테스터는 충전 중인 기기의 전압(V)·전류(A)·전력(W)·용량·에너지·시간을 0.96인치 TFT 컬러 화면에 실시간으로 보여 줍니다. 4~30V, 0~8A(피크 12A)까지 양방향으로 측정하고 전압 해상도는 0.002V로 정밀합니다. 전원이 꺼져도 용량·에너지 데이터를 저장해 두어 보조배터리·충전기 품질 확인에 유용합니다. 검정·흰색 중 고르세요.",
+      "highlights": [
+        "0.96인치 TFT 컬러 화면 — V·A·W·용량·에너지·시간 실시간 표시",
+        "전압 4~30V · 전류 0~8A (피크 12A) · 전력 0~240W (피크 360W)",
+        "양방향 측정 · 해상도 0.002V / 0.002A(최소 0.05A)",
+        "전원 차단 시 데이터 저장 — 보조배터리·충전기 용량 확인",
+        "Type-C 24핀 · 40×20×10mm · 약 12g 초소형",
+        "버튼으로 화면 전환·표시 방향 회전(더블 클릭)·데이터 초기화(길게 누름)",
+        "실사용 포인트: “V, A, W가 실시간으로 보여서 충전 상태를 확인하기 정말 편해요.”",
+        "실사용 포인트: “정확한 측정이 좋아요.”"
+      ],
+      "info": [
+        {
+          "label": "모델",
+          "value": "KWS-1902L"
+        },
+        {
+          "label": "전압",
+          "value": "4~30V (해상도 0.002V)"
+        },
+        {
+          "label": "전류",
+          "value": "0~8A (피크 12A, 해상도 0.002A·최소 0.05A)"
+        },
+        {
+          "label": "전력",
+          "value": "0~240W (피크 360W)"
+        },
+        {
+          "label": "디스플레이",
+          "value": "0.96인치 TFT 컬러"
+        },
+        {
+          "label": "커넥터",
+          "value": "Type-C 24핀 · 양방향 측정"
+        },
+        {
+          "label": "크기·무게",
+          "value": "약 40×20×10mm · 12g"
+        },
+        {
+          "label": "재질·인증",
+          "value": "ABS · CE-RoHS / CE-EMC"
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "색상",
+      "options": [
+        "검정",
+        "흰색"
+      ],
+      "images": [
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-01.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-02.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-03.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-04.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-05.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-06.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-07.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-08.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-09.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-10.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-11.jpg"
+      ],
+      "detailImages": [
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-02.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-03.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-04.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-05.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-06.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-07.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-08.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-09.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-10.jpg",
+        "assets/products/usb-c-tester-kws-1902l/usb-c-tester-kws-1902l-11.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "Type-C 케이블 사이(충전기와 기기 사이)에 테스터를 끼워 연결합니다.",
+        "화면에 표시되는 V·A·W·용량·시간을 확인합니다. 버튼을 누르면 표시 페이지가 바뀝니다.",
+        "버튼을 두 번 누르면 표시 방향이 돌아가고, 3초 정도 길게 누르면 기록된 데이터가 초기화됩니다.",
+        "일부 충전기는 부하를 감지해야 전압이 나오므로, 기기를 연결한 상태에서 확인하세요."
+      ],
+      "temuId": "601101235549741",
+      "temuUrl": "https://www.temu.com/kr/g-601101235549741.html",
+      "sourceTitle": "KWS-1902L NEW Type-C 전류 & 전압 모니터 4-30V 0-8A 최대 12A 전력 측정기 테스터 다기능 USB Type-C 테스터 0.96 TFT 디지털 컬러 스크린 전력 측정기 (전원 차단 저장 전압 암페어 전력 측정기, 노트북 휴대폰 충전기용)",
+      "mallName": "METISTONE"
     }
   ]
 }

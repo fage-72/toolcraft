@@ -25,6 +25,10 @@
     {
       "id": "electro",
       "name": "전기·작업등·보관"
+    },
+    {
+      "id": "clean",
+      "name": "청소·살균"
     }
   ],
   "products": [
@@ -15087,6 +15091,125 @@
       "temuUrl": "https://www.temu.com/kr/g-601100932689256.html",
       "sourceTitle": "HOTU 2개 충전식 LED 작업등 (자석 받침대 & 걸이 후크 포함), 휴대용 핸드헬드 LED 램프, 내구성 ABS 소재, 다중 모드 비상 작업등 (장비 유지 보수, 작업장 & 현장 검사용)",
       "mallName": "HOTU Premium Warehouse"
+    },
+    {
+      "id": "handheld-steam-cleaner-350ml",
+      "category": "clean",
+      "name": "핸디 고압 스팀청소기 350ml (고온 스팀·다용도 노즐 키트)",
+      "subtitle": "350ml · 900~1050W급 · 220V EU 플러그 · 약 3m 전원 코드 · 고온 고압 스팀",
+      "badge": "신박템",
+      "price": 28900,
+      "originalPrice": 39900,
+      "costPrice": 18400,
+      "rating": 4.9,
+      "reviewCount": 58,
+      "soldCount": "500+",
+      "summary": "핸디형 고압 스팀청소기입니다. 물만 채워 넣으면 고온 고압 스팀이 나와 주방 기름때, 욕실 물때, 창문·거울, 자동차 실내와 에어컨 사이까지 불려 닦아 낼 수 있습니다. 350ml 물탱크에 900~1050W급 출력, 약 3m(9.8ft) 전원 코드라 싱크대 위나 욕실, 차량 안에서도 전원을 옮겨 가며 쓰기 편합니다. 220V-240V EU 플러그 제품이지만 한국 220V 콘센트에 그대로 꽂아 사용할 수 있습니다. 연장 호스와 용도별 노즐·브러시, 창문 스퀴지, 천 커버, 깔때기·계량컵 등 액세서리가 함께 들어갑니다. 원산지: 중국 (해외 구매대행 직배송) · 이 제품은 구매대행을 통해 유통되는 제품으로, 전기용품 및 생활용품 안전관리법에 따른 안전관리대상제품(KC 미인증)입니다.",
+      "highlights": [
+        "350ml 물탱크 — 물만 넣으면 고온 고압 스팀으로 찌든 때·기름때 불리기",
+        "900~1050W급 출력 · 약 110°C 고온 스팀",
+        "약 3m(9.8ft) 롱 전원 코드 — 주방·욕실·차량에서 이동이 편리",
+        "220V-240V EU 플러그 — 한국 220V 콘센트 사용 가능 (핀 두께 차이로 헐거울 경우 어댑터 권장)",
+        "연장 호스 + 용도별 노즐·브러시·창문 스퀴지로 구석구석",
+        "세제 없이 물로만 사용 — 가스레인지·후드·욕실·창문·자동차 실내까지",
+        "안전캡 + 압력 확인 후 개폐 — 고온 증기 화상 주의",
+        "실사용 포인트: “작지만 제 역할을 잘 해내네요. 만족스럽고, 잘 활용할 수 있기를 바랍니다.”",
+        "구매대행 안내: 전기용품 및 생활용품 안전관리법에 따른 안전관리대상제품(KC 미인증)"
+      ],
+      "info": [
+        {
+          "label": "모델",
+          "value": "DF-A001 (중국 OEM 모델)"
+        },
+        {
+          "label": "물탱크",
+          "value": "350ml (권장 급수량 약 250ml)"
+        },
+        {
+          "label": "출력",
+          "value": "900~1050W급"
+        },
+        {
+          "label": "전원",
+          "value": "220V · 50/60Hz · EU 플러그"
+        },
+        {
+          "label": "전원 코드",
+          "value": "약 3m (9.8ft)"
+        },
+        {
+          "label": "스팀 압력",
+          "value": "약 0.3MPa (약 3bar)"
+        },
+        {
+          "label": "예열 시간",
+          "value": "약 3~5분"
+        },
+        {
+          "label": "소재",
+          "value": "내열 플라스틱"
+        },
+        {
+          "label": "크기·무게",
+          "value": "약 250×130×220mm · 약 1.4kg"
+        },
+        {
+          "label": "구성",
+          "value": "본체 + 연장 호스 + 용도별 노즐·브러시 + 창문 스퀴지 + 천 커버 + 깔때기 + 계량컵"
+        },
+        {
+          "label": "플러그 안내",
+          "value": "220V-240V EU 플러그 · 한국 220V 콘센트 사용 가능 (핀 두께 차이가 있어 헐거울 경우 어댑터 권장)"
+        },
+        {
+          "label": "사용 주의",
+          "value": "고온 증기 화상 주의 — 안전캡은 전원을 끄고 압력이 완전히 빠진 뒤(사용 후 충분히 식힌 뒤) 천천히 여세요. 어린이·반려동물 가까이에서 사용하지 마세요."
+        },
+        {
+          "label": "안전관리 고지",
+          "value": "이 제품은 구매대행을 통해 유통되는 제품으로, 전기용품 및 생활용품 안전관리법에 따른 안전관리대상제품(KC 미인증)입니다."
+        },
+        {
+          "label": "원산지",
+          "value": "중국 (해외 구매대행 직배송)"
+        },
+        {
+          "label": "배송",
+          "value": "해외 직배송(구매대행) · 평균 영업일 기준 5~10일"
+        }
+      ],
+      "optionLabel": "색상",
+      "options": [
+        "옐로우"
+      ],
+      "images": [
+        "assets/products/handheld-steam-cleaner-350ml/handheld-steam-cleaner-350ml-01.jpg",
+        "assets/products/handheld-steam-cleaner-350ml/handheld-steam-cleaner-350ml-02.jpg",
+        "assets/products/handheld-steam-cleaner-350ml/handheld-steam-cleaner-350ml-03.jpg",
+        "assets/products/handheld-steam-cleaner-350ml/handheld-steam-cleaner-350ml-04.jpg",
+        "assets/products/handheld-steam-cleaner-350ml/handheld-steam-cleaner-350ml-05.jpg",
+        "assets/products/handheld-steam-cleaner-350ml/handheld-steam-cleaner-350ml-06.jpg"
+      ],
+      "detailImages": [
+        "assets/products/handheld-steam-cleaner-350ml/handheld-steam-cleaner-350ml-02.jpg",
+        "assets/products/handheld-steam-cleaner-350ml/handheld-steam-cleaner-350ml-03.jpg",
+        "assets/products/handheld-steam-cleaner-350ml/handheld-steam-cleaner-350ml-04.jpg",
+        "assets/products/handheld-steam-cleaner-350ml/handheld-steam-cleaner-350ml-05.jpg",
+        "assets/products/handheld-steam-cleaner-350ml/handheld-steam-cleaner-350ml-06.jpg"
+      ],
+      "reviews": [],
+      "usage": [
+        "안전캡을 열고 깔때기로 물을 붓습니다. 350ml 물탱크에 권장 급수량(약 250ml)만큼 채운 뒤 안전캡을 꼭 닫으세요.",
+        "전원 플러그를 220V 콘센트에 꽂고 전원을 켜 약 3~5분 예열합니다. EU 플러그 핀이 헐거우면 어댑터를 끼워 사용하세요.",
+        "용도에 맞는 노즐·브러시를 끼운 뒤 스팀 버튼을 눌러 고온 스팀을 분사합니다. 주방 기름때·욕실·창문·소파·자동차 실내 등에 사용하세요.",
+        "사용 후 전원을 끄고 압력이 완전히 빠질 때까지 충분히 식힌 뒤 안전캡을 천천히 엽니다. 사용 중·예열 중에는 안전캡을 열지 말고, 고온 증기 화상에 주의하세요."
+      ],
+      "temuId": "",
+      "temuUrl": "https://ko.aliexpress.com/item/1005009806668786.html",
+      "sourceTitle": "휴대용 220V 고압 스팀 청소기, 가정용 주방 및 자동차 에어컨 깊숙한 곳까지 청소할 수 있는 고온 분사식 휴대용 세척기",
+      "mallName": "Shop1105438240 Store",
+      "sourceSite": "aliexpress",
+      "sourceItemId": "1005009806668786"
     }
   ]
 }

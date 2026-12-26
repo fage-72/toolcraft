@@ -205,6 +205,12 @@
     return 'https://www.temu.com/kr/search_result.html?search_key=' + encodeURIComponent(it.name || '');
   }
 
+  function orderLinkLabel(it) {
+    var u = it.temuUrl || '';
+    if (/aliexpress\./i.test(u)) return '알리 발주 열기';
+    return '테무 발주 열기';
+  }
+
   function renderList() {
     var host = document.getElementById('ord-list');
     if (!host) return;
@@ -221,7 +227,7 @@
           '<div class="ord-item-nums">판매 ' + won(it.price) + ' · 매입 ' + won(it.costPrice) + ' · 수량 ' + it.qty + ' → <b>' + won((it.price || 0) * it.qty) + '</b></div>' +
           '</div>' +
           '<div class="ord-item-actions">' +
-          '<a class="btn btn-sm" href="' + esc(temuHref(it)) + '" target="_blank" rel="noopener">테무 발주 열기</a>' +
+          '<a class="btn btn-sm" href="' + esc(temuHref(it)) + '" target="_blank" rel="noopener">' + orderLinkLabel(it) + '</a>' +
           '<button class="btn btn-sm btn-soft" type="button" data-act="copy-name" data-id="' + esc(o.order_id) + '" data-i="' + (o.items || []).indexOf(it) + '">상품명 복사</button>' +
           '</div></div>';
       }).join('');

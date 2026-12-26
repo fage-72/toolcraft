@@ -53,7 +53,7 @@
 | 필드 | 의미 |
 |---|---|
 | `id` | 상품 주소에 쓰는 영문 ID (예: `cordless-driver-3-6v`) — 겹치지 않게 |
-| `category` | `measure` · `power` · `site` · `hand` · `electro` 중 하나 |
+| `category` | `measure` · `power` · `site` · `hand` · `electro` · `clean` 중 하나 |
 | `name` / `subtitle` | 상품명 / 한 줄 소개 |
 | `price` / `originalPrice` | 판매가 / 정가(취소선 표시용, 없으면 지워도 됨) |
 | `costPrice` | 매입 원가 — **사이트에는 표시되지 않고 `admin.html` 마진 계산에만 사용** |

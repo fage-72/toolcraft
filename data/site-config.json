@@ -38,6 +38,19 @@
     "smsNumber": "",
     "apiBase": "https://orders-api.shootjh.workers.dev"
   },
+  "payment": {
+    "provider": "portone",
+    "testMode": true,
+    "storeId": "store-a32a0689-bbc4-4634-af7b-eded113ca0d1",
+    "channelKey": "channel-key-bab5641c-0cd4-4b9a-ac7d-83c3baed6a82",
+    "pgName": "KG이니시스",
+    "testChannels": [
+      { "id": "inicis", "name": "KG이니시스", "provider": "inicis_v2", "mid": "INIpayTest", "channelKey": "channel-key-bab5641c-0cd4-4b9a-ac7d-83c3baed6a82" },
+      { "id": "kicc", "name": "이지페이(KICC)", "provider": "kicc_v2", "mid": "T0022470", "channelKey": "channel-key-98e6da8e-3877-4cc5-981b-2b199a958817" }
+    ],
+    "testNotice": "현재 신용카드 결제는 포트원(PortOne)·KG이니시스·이지페이(KICC) PG 입점 심사 진행을 위한 테스트 모드로만 운영됩니다. 테스트 결제는 실제 과금·발주 대상이 아니며 PG 정책에 따라 당일 23:00~23:50 사이 자동 취소됩니다.",
+    "liveNotice": "카드 결제는 준비 중입니다. PG 계약 완료 후 오픈됩니다."
+  },
   "business": {
     "companyName": "돈 프리미어",
     "representative": "이장희",

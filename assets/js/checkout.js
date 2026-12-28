@@ -27,6 +27,103 @@
     return (it.product.colorImages && it.product.colorImages[it.color]) || it.product.images[0];
   }
 
+  /* ---------- 포트원(PortOne) 테스트 결제 도우미 ---------- */
+  function byteLen(s) {
+    var n = 0;
+    for (var i = 0; i < s.length; i++) {
+      var c = s.charCodeAt(i);
+      n += c < 128 ? 1 : (c < 2048 ? 2 : 3);
+    }
+    return n;
+  }
+
+  function cutBytes(s, max) {
+    var out = '', n = 0;
+    for (var i = 0; i < s.length; i++) {
+      var c = s.charCodeAt(i);
+      var b = c < 128 ? 1 : (c < 2048 ? 2 : 3);
+      if (n + b > max) break;
+      out += s[i]; n += b;
+    }
+    return out;
+  }
+
+  // KG이니시스 orderName 40바이트 제한에 맞춘 주문명
+  function makeOrderName(cur, brandName) {
+    var items = cur.items || [];
+    var first = items.length ? (items[0].product.name || '') : '';
+    var suffix = items.length > 1 ? ' 외 ' + (items.length - 1) + '건' : '';
+    var room = 40 - byteLen(suffix);
+    var head = cutBytes(first || brandName || 'TOOLCRAFT 주문', room);
+    return (head + suffix).trim() || 'TOOLCRAFT 주문';
+  }
+
+  // KG이니시스·KICC 공통 허용(40자 이하 ASCII 영문/숫자/-) 결제 ID
+  function newPaymentId() {
+    var d = new Date();
+    function p(n) { return String(n).padStart(2, '0'); }
+    var tail = Math.random().toString(36).slice(2, 7).toUpperCase();
+    return 'TC' + String(d.getFullYear()).slice(2) + p(d.getMonth() + 1) + p(d.getDate()) + '-' + Date.now().toString(36).toUpperCase().slice(-5) + tail;
+  }
+
+  function payRow(k, v) {
+    return '<div class="pay-result-row"><span class="k">' + esc(k) + '</span><span class="v">' + esc(v) + '</span></div>';
+  }
+
+  function payBoxHtml(payCfg) {
+    var pc = payCfg || {};
+    var chs = pc.testChannels || [];
+    var hasCard = !!(pc.storeId && (pc.channelKey || chs.length));
+    if (!hasCard) return '';
+    var radios = chs.map(function (ch, i) {
+      return '<label class="pay-pg-opt"><input type="radio" name="testpg" value="' + esc(ch.id) + '"' + (i === 0 ? ' checked' : '') + '> ' + esc(ch.name) + '</label>';
+    }).join('');
+    return '<div class="pay-box" id="pay-box">' +
+      '<p class="pay-box-title">결제 방법 <em>*</em></p>' +
+      '<label class="pay-opt"><input type="radio" name="paymethod" value="bank" checked><span class="pay-opt-body"><b>무통장 입금</b><span class="pay-opt-desc">주문 접수 후 안내 계좌로 입금 (기본)</span></span></label>' +
+      '<label class="pay-opt"><input type="radio" name="paymethod" value="card"><span class="pay-opt-body"><b>신용카드 결제</b><span class="pay-badge">PG 심사 중 · 테스트 모드</span><span class="pay-opt-desc">포트원(PortOne) 테스트 결제창 호출 · 실제 과금·발주 없음</span></span></label>' +
+      '<div class="pay-card-detail" id="pay-card-detail" hidden>' +
+      '<div class="pay-test-note">⚠ ' + esc(pc.testNotice || '현재 신용카드 결제는 PG 입점 심사용 테스트 모드입니다. 실제 과금·발주는 진행되지 않습니다.') + '</div>' +
+      (radios ? '<div class="pay-pg-row"><span class="pay-pg-label">테스트 PG 선택</span>' + radios + '</div>' : '') +
+      '</div>' +
+      '</div>';
+  }
+
+  function testPaySheetHtml(kind, info) {
+    var ok = kind === 'success';
+    var rows = '';
+    if (ok) {
+      rows += payRow('결제 상태', '테스트 결제 완료 (PG 정책에 따라 당일 23:00~23:50 자동 취소 예정)');
+      rows += payRow('결제번호 (paymentId)', info.paymentId || '-');
+      if (info.txId) rows += payRow('거래번호 (txId)', info.txId);
+      if (info.pgName) rows += payRow('결제대행사 (PG)', info.pgName + ' 테스트 채널');
+      if (info.amount != null) rows += payRow('결제 금액', NS.won(info.amount));
+      if (info.orderName) rows += payRow('주문명', info.orderName);
+    } else {
+      if (info.paymentId) rows += payRow('결제번호 (paymentId)', info.paymentId);
+      if (info.code) rows += payRow('오류 코드', info.code);
+      if (info.message) rows += payRow('안내', info.message);
+      if (info.pgCode) rows += payRow('PG 오류 코드', info.pgCode);
+      if (info.pgMessage) rows += payRow('PG 안내', info.pgMessage);
+    }
+    return tabsHtml('checkout') +
+      '<nav class="crumbs" style="margin-top:18px"><a href="index.html">홈</a> &nbsp;/&nbsp; <span>' + (ok ? '테스트 결제 완료' : '테스트 결제 실패') + '</span></nav>' +
+      '<div class="panel" style="margin-top:18px">' +
+      '  <div class="order-complete">' +
+      '    <p class="section-eyebrow">' + (ok ? 'TEST PAYMENT COMPLETE' : 'TEST PAYMENT FAILED') + '</p>' +
+      '    <h2>' + (ok ? '테스트 결제가 완료되었습니다' : '테스트 결제가 완료되지 않았습니다') + '</h2>' +
+      (ok
+        ? '    <p><span class="pay-badge">테스트 모드</span> 이 결제는 PG 입점 심사용 <b>테스트 결제</b>로, 실제 주문·발주가 생성되지 않았습니다.<br>장바구니는 그대로 유지되며, 실제 구매는 <b>무통장 입금</b>을 이용해 주세요.</p>'
+        : '    <p>결제가 취소되었거나 테스트 결제창에서 오류가 반환되었습니다. 다시 시도해 주세요.</p>') +
+      '    <div class="pay-result">' + rows + '</div>' +
+      '    <div class="order-actions">' +
+      '      <a class="btn" href="checkout.html">주문서로 돌아가기</a>' +
+      '      <a class="btn btn-outline" href="index.html#collection">쇼핑 계속하기</a>' +
+      '    </div>' +
+      '  </div>' +
+      '</div>';
+  }
+
   function renderSummaryHtml(d, coupon) {
     var discount = coupon ? Math.min(Number(coupon.discount) || 0, d.subtotal) : 0;
     var total = Math.max(0, d.subtotal + d.shipping - discount);
@@ -64,7 +161,34 @@
       var bank = cfg.bankAccount || {};
       var cs = cfg.contact || {};
       var orderCfg = cfg.order || {};
+      var payCfg = cfg.payment || {};
       var root = document.getElementById('checkout-root');
+
+      /* 포트원 리디렉션(모바일) 복귀: ?paymentId=...&txId=... (또는 &code=...) */
+      var qp = new URLSearchParams(location.search);
+      if (qp.get('paymentId') && (qp.get('txId') || qp.get('code'))) {
+        var rPayId = qp.get('paymentId') || '';
+        var storedPay = null;
+        try {
+          var rawStored = sessionStorage.getItem('tc_portone_test_' + rPayId);
+          if (rawStored) { storedPay = JSON.parse(rawStored); sessionStorage.removeItem('tc_portone_test_' + rPayId); }
+        } catch (e) {}
+        var rCode = qp.get('code') || '';
+        root.innerHTML = testPaySheetHtml(rCode ? 'fail' : 'success', {
+          paymentId: rPayId,
+          txId: qp.get('txId') || '',
+          code: rCode,
+          message: qp.get('message') || '',
+          pgCode: qp.get('pgCode') || '',
+          pgMessage: qp.get('pgMessage') || '',
+          pgName: storedPay ? storedPay.pgName : '',
+          amount: storedPay ? storedPay.amount : null,
+          orderName: storedPay ? storedPay.orderName : ''
+        });
+        try { history.replaceState(null, '', location.pathname); } catch (e) {}
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
 
       var d = NS.cartDetailed();
       if (!d.items.length) {
@@ -92,7 +216,7 @@
         '        <div class="field full"><label for="f-address">배송 주소 <em>*</em></label><input id="f-address" name="address" type="text" required placeholder="도로명 주소, 동·호수까지"></div>' +
         '        <div class="field full"><label for="f-address2">상세 주소</label><input id="f-address2" name="address2" type="text" placeholder="층 / 호수 등 (선택)"></div>' +
         '        <div class="field full"><label for="f-customs">개인통관고유부호 <em>*</em></label><input id="f-customs" name="customs" type="text" required maxlength="13" placeholder="P로 시작하는 13자리 (P + 숫자 12자리)" autocomplete="off" autocapitalize="characters" style="text-transform:uppercase;letter-spacing:0.06em"></div>' +
-        '        <div class="field"><label for="f-email">이메일</label><input id="f-email" name="email" type="email" placeholder="선택 입력"></div>' +
+        '        <div class="field"><label for="f-email">이메일 <em id="f-email-req" hidden>*</em></label><input id="f-email" name="email" type="email" placeholder="선택 입력"></div>' +
         '        <div class="field"><label for="f-depositor">입금자명</label><input id="f-depositor" name="depositor" type="text" placeholder="주문자명과 다를 경우 입력"></div>' +
         '        <div class="field full"><label for="f-memo">배송 메모</label><textarea id="f-memo" name="memo" placeholder="문 앞에 놓아주세요 / 배송 전 연락 부탁드려요 등"></textarea></div>' +
         '      </div>' +
@@ -100,7 +224,8 @@
         '        <strong>해외 직배송(구매대행) 상품 안내</strong>' +
         '        <p>본 상품은 해외 구매대행 상품으로 <b>입금 확인 후 현지 발주</b>되어 고객님 주소로 직배송됩니다. <b>평균 영업일 기준 5~10일</b> 소요되며 현지 물류·세관 통관 사정에 따라 일부 변동될 수 있습니다.<br>수령인 명의의 <b>개인통관고유부호(P + 숫자 12자리)</b> 입력이 필수이며, 1회 미화 150달러 이하 자가사용 목적은 관·부가세가 면제됩니다.</p>' +
         '      </div>' +
-        '      <label class="check-line"><input type="checkbox" id="f-agree" required><span>주문 상품 및 금액을 확인했으며, 해외 직배송(구매대행) 안내와 무통장 입금 안내에 동의합니다.</span></label>' +
+        '      ' + payBoxHtml(payCfg) +
+        '      <label class="check-line"><input type="checkbox" id="f-agree" required><span id="f-agree-text">주문 상품 및 금액을 확인했으며, 해외 직배송(구매대행) 안내와 무통장 입금 안내에 동의합니다.</span></label>' +
         '      <p class="pol-consent">주문하시면 <a href="#" data-policy="terms" onclick="return false">이용약관</a> · <a href="#" data-policy="privacy" onclick="return false">개인정보처리방침</a> · <a href="#" data-policy="refund" onclick="return false">해외직구 교환/환불 규정</a>에 동의한 것으로 봅니다. · <a href="#" data-policy="faq" onclick="return false">자주 묻는 질문(FAQ)</a></p>' +
         '      <div style="margin-top:22px"><button class="btn btn-block" type="submit" id="submit-order">주문서 작성 완료</button></div>' +
         '    </div>' +
@@ -178,6 +303,108 @@
       });
 
       var form = document.getElementById('order-form');
+      var submitBtn = document.getElementById('submit-order');
+      var cardDetail = document.getElementById('pay-card-detail');
+      var agreeText = document.getElementById('f-agree-text');
+      var emailReq = document.getElementById('f-email-req');
+      var emailInput = document.getElementById('f-email');
+
+      function payMethod() {
+        var c = form.querySelector('input[name="paymethod"]:checked');
+        return c ? c.value : 'bank';
+      }
+      function refreshPayUi() {
+        var isCard = payMethod() === 'card';
+        if (cardDetail) cardDetail.hidden = !isCard;
+        if (submitBtn) submitBtn.textContent = isCard ? '신용카드 테스트 결제하기' : '주문서 작성 완료';
+        if (agreeText) agreeText.textContent = isCard
+          ? '주문 상품 및 금액을 확인했으며, 해외 직배송(구매대행) 안내와 신용카드 테스트 결제(실제 과금 없음)에 동의합니다.'
+          : '주문 상품 및 금액을 확인했으며, 해외 직배송(구매대행) 안내와 무통장 입금 안내에 동의합니다.';
+        if (emailReq) emailReq.hidden = !isCard;
+        if (emailInput) emailInput.placeholder = isCard ? '카드 결제 시 필수 입력' : '선택 입력';
+      }
+      var payBox = document.getElementById('pay-box');
+      if (payBox) payBox.addEventListener('change', refreshPayUi);
+      refreshPayUi();
+
+      /* 포트원 V2 테스트모드 카드 결제창 호출 (실제 주문 DB에는 저장하지 않음) */
+      function startPortoneTestPayment(ctx) {
+        var pc = payCfg || {};
+        var chs = pc.testChannels || [];
+        var pgSel = form.querySelector('input[name="testpg"]:checked');
+        var pgId = pgSel ? pgSel.value : (chs[0] ? chs[0].id : '');
+        var ch = null;
+        for (var i = 0; i < chs.length; i++) if (chs[i].id === pgId) { ch = chs[i]; break; }
+        var channelKey = ch ? ch.channelKey : (pc.channelKey || '');
+        var storeId = pc.storeId || '';
+        if (!storeId || !channelKey) { NS.toast('결제 채널 설정이 없어 결제창을 열 수 없습니다.'); return; }
+        if (!window.PortOne || typeof window.PortOne.requestPayment !== 'function') {
+          NS.toast('포트원 결제 모듈을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.');
+          return;
+        }
+        var cur = ctx.cur;
+        var amount = Math.max(0, cur.total - (ctx.discount || 0));
+        if (!amount) { NS.toast('결제 금액이 0원입니다.'); return; }
+        var paymentId = newPaymentId();
+        var orderName = makeOrderName(cur, ctx.brandName);
+        var pgName = ch ? ch.name : (pc.pgName || '테스트 PG');
+        var btn = document.getElementById('submit-order');
+        btn.disabled = true;
+        btn.textContent = '결제창 여는 중…';
+        try {
+          sessionStorage.setItem('tc_portone_test_' + paymentId, JSON.stringify({ pgName: pgName, amount: amount, orderName: orderName }));
+        } catch (e) {}
+        var req = {
+          storeId: storeId,
+          channelKey: channelKey,
+          paymentId: paymentId,
+          orderName: orderName,
+          totalAmount: amount,
+          currency: 'KRW',
+          payMethod: 'CARD',
+          customer: {
+            fullName: ctx.customer.name,
+            phoneNumber: ctx.customer.phone,
+            email: ctx.customer.email
+          },
+          customData: { site: 'toolcraft', mode: 'test', testPayment: true },
+          windowType: { pc: 'IFRAME', mobile: 'REDIRECTION' },
+          redirectUrl: location.origin + location.pathname
+        };
+        window.PortOne.requestPayment(req).then(function (res) {
+          btn.disabled = false;
+          refreshPayUi();
+          if (!res) { NS.toast('결제 결과를 받지 못했습니다. 다시 시도해 주세요.'); return; }
+          if (res.code) {
+            if (res.code === 'USER_CANCEL' || /취소/.test(res.message || '')) {
+              NS.toast('결제가 취소되었습니다.');
+              return;
+            }
+            root.innerHTML = testPaySheetHtml('fail', {
+              paymentId: res.paymentId || paymentId,
+              code: res.code,
+              message: res.message,
+              pgCode: res.pgCode,
+              pgMessage: res.pgMessage
+            });
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            return;
+          }
+          root.innerHTML = testPaySheetHtml('success', {
+            paymentId: res.paymentId || paymentId,
+            txId: res.txId || '',
+            pgName: pgName,
+            amount: amount,
+            orderName: orderName
+          });
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }, function (err) {
+          btn.disabled = false;
+          refreshPayUi();
+          NS.toast('결제창을 열지 못했습니다. ' + ((err && err.message) || '잠시 후 다시 시도해 주세요.'));
+        });
+      }
+
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         var name = form.name.value.trim();
@@ -203,6 +430,16 @@
           depositor: form.depositor.value.trim() || name,
           memo: form.memo.value.trim()
         };
+        if (payMethod() === 'card') {
+          if (!customer.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(customer.email)) {
+            NS.toast('신용카드 결제 시 이메일을 입력해 주세요.');
+            form.email.focus();
+            return;
+          }
+          var cardDiscount = appliedCoupon ? Math.min(Number(appliedCoupon.discount) || 0, cur.subtotal) : 0;
+          startPortoneTestPayment({ customer: customer, cur: cur, discount: cardDiscount, brandName: brandName });
+          return;
+        }
         var payload = {
           customer_name: customer.name,
           customer_phone: customer.phone,

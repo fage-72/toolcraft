@@ -1,6 +1,6 @@
 {
   "currency": "KRW",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "categories": [
     {
       "id": "all",
@@ -4038,7 +4038,7 @@
       "badge": "",
       "price": 11900,
       "originalPrice": 16000,
-      "costPrice": 6175,
+      "costPrice": 8170,
       "rating": 4.9,
       "reviewCount": 15,
       "soldCount": "1,677",
@@ -5236,9 +5236,9 @@
       "name": "600N·m 브러시리스 임팩트 렌치 1/2인치 (마끼다 18V 호환)",
       "subtitle": "600N·m 고토크 · 브러시리스 모터 · 오토스탑 · 1/2인치 · 베어툴(배터리 미포함)",
       "badge": "하이토크",
-      "price": 44900,
+      "price": 51900,
       "originalPrice": 52900,
-      "costPrice": 30782,
+      "costPrice": 36020,
       "rating": 4.7,
       "reviewCount": 45,
       "soldCount": "660",
@@ -5792,7 +5792,8 @@
       ],
       "temuId": "601099543728613",
       "temuUrl": "https://www.temu.com/kr/g-601099543728613.html",
-      "sourceTitle": "TOPFORZA 열풍기 1개 1200W 열풍건 이중 온도 설정 열풍건 키트 과부하 온도 제어 빠른 가열 열풍건 (공예, PVC 수축, 페인트 제거, 차량 필름용) 4개의 노즐 포함"
+      "sourceTitle": "TOPFORZA 열풍기 1개 1200W 열풍건 이중 온도 설정 열풍건 키트 과부하 온도 제어 빠른 가열 열풍건 (공예, PVC 수축, 페인트 제거, 차량 필름용) 4개의 노즐 포함",
+      "soldOut": true
     },
     {
       "id": "heat-gun-hilda-cordless",
@@ -6862,7 +6863,8 @@
       ],
       "temuId": "601101067350276",
       "temuUrl": "https://www.temu.com/kr/g-601101067350276.html",
-      "sourceTitle": "SIKE 2025 신형 설치 망치, 비반동 고무 망치, 표면 손상 없는 설치 도구, 바닥 타일 설치 망치"
+      "sourceTitle": "SIKE 2025 신형 설치 망치, 비반동 고무 망치, 표면 손상 없는 설치 도구, 바닥 타일 설치 망치",
+      "soldOut": true
     },
     {
       "id": "screwdriver-set-43pcs",
@@ -7576,7 +7578,7 @@
       "badge": "",
       "price": 13900,
       "originalPrice": 17900,
-      "costPrice": 7518,
+      "costPrice": 8280,
       "rating": 4.8,
       "reviewCount": 240,
       "soldCount": "5,074",
@@ -7916,7 +7918,8 @@
       ],
       "temuId": "601099901555536",
       "temuUrl": "https://www.temu.com/kr/g-601099901555536.html",
-      "sourceTitle": "Philips USB 충전식 헤드램프, 야외 비상 헤드라이트, 다기능 감지등·작업등, 스마트 배터리 디스플레이, 비상 깜박이등 - 1851"
+      "sourceTitle": "Philips USB 충전식 헤드램프, 야외 비상 헤드라이트, 다기능 감지등·작업등, 스마트 배터리 디스플레이, 비상 깜박이등 - 1851",
+      "soldOut": true
     },
     {
       "id": "laser-tape-measure-4in1",
